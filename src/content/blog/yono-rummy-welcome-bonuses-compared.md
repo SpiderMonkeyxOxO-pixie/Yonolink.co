@@ -8,7 +8,7 @@ image: "/blogs/yono-rummy-welcome-bonuses-compared.webp"
 featured: true
 ---
 
-Rummy is the biggest category on this site by a wide margin — 25 apps, 21 of them with a confirmed welcome bonus already on record. ₹100 minimum deposit holds across every single one, which means the only real variable worth comparing is the bonus column, and it spans ₹30 to ₹500 depending on the app.
+Rummy is the biggest category on this site by a wide margin — 26 apps, 21 of them with a confirmed welcome bonus already on record. ₹100 minimum deposit holds across every one of those 21, which means the only real variable worth comparing is the bonus column, and it spans ₹30 to ₹500 depending on the app.
 
 ---
 
@@ -37,15 +37,15 @@ Rummy is the biggest category on this site by a wide margin — 25 apps, 21 of t
 | [Gogo Rummy](/app/gogo-rummy) | ₹100 | ₹50 |
 | [Joy Rummy](/app/joy-rummy) | ₹100 | ₹50 |
 | [Love Rummy](/app/love-rummy) | ₹100 | ₹30 |
-| Gold Rummy, Money Rummy, Jaiho Play, VIP Rummy | Not yet confirmed | Not yet announced |
+| Gold Rummy, Money Rummy, Jaiho Play, VIP Rummy, 123Rummy | Not yet confirmed | Not yet announced |
 
 Source for every row: the app's own confirmed listing on YonoLink. An unconfirmed figure gets marked as such here rather than filled in with a guess.
 
 ---
 
-## Four Apps Still Waiting on a Number
+## Five Apps Still Waiting on a Number
 
-Gold Rummy, Money Rummy, Jaiho Play, and VIP Rummy are the four entries in this table without a published bonus figure yet — all newer launches, and that's the reason. Bonus structures on this network tend to get announced some time after an app goes live rather than on day one, so an early gap here isn't unusual. Each row updates the moment its app confirms a figure.
+Gold Rummy, Money Rummy, Jaiho Play, VIP Rummy, and 123Rummy are the five entries in this table without a published bonus figure yet — all newer launches, and that's the reason. Bonus structures on this network tend to get announced some time after an app goes live rather than on day one, so an early gap here isn't unusual. Each row updates the moment its app confirms a figure.
 
 ---
 
@@ -57,7 +57,7 @@ A confirmed figure is what the app states for new users on a qualifying first de
 
 ## Where Rummy's Line Gets Drawn
 
-25 apps sit in this table, every one categorized Rummy specifically. Multi-game platforms like Yono Arcade or Yono Games that happen to include a rummy mode aren't counted here — bundling rummy as one feature among several makes a direct bonus comparison against a dedicated Rummy app misleading, so those stay in their own categories: [Arcade](/blog/yono-arcade-apps-compared), [Slots](/blog/yono-slots-apps-compared), [Spin](/blog/yono-spin-apps-compared).
+26 apps sit in this table, every one categorized Rummy specifically. Multi-game platforms like Yono Arcade or Yono Games that happen to include a rummy mode aren't counted here — bundling rummy as one feature among several makes a direct bonus comparison against a dedicated Rummy app misleading, so those stay in their own categories: [Arcade](/blog/yono-arcade-apps-compared), [Slots](/blog/yono-slots-apps-compared), [Spin](/blog/yono-spin-apps-compared).
 
 A bonus figure is still just one input among several worth weighing — withdrawal speed and an app's actual track record of honoring its stated terms carry real weight too. This table answers a narrow question well; it isn't a full recommendation on its own.
 
@@ -67,7 +67,7 @@ A bonus figure is still just one input among several worth weighing — withdraw
 
 Each figure traces to its app's live listing, and updates flow through here on the next pass whenever that listing changes. Trust the [individual app page](/app) over this table if the two ever disagree — summarizing those pages is this comparison's whole job, not replacing them.
 
-Prefer apps grouped by type instead of ranked by bonus size? See the [full games list by category](/blog/yono-games-list-by-category). Looking for a curated shortlist instead of the full 25? [Best Yono Rummy apps](/blog/best-yono-rummy-apps) takes that angle.
+Prefer apps grouped by type instead of ranked by bonus size? See the [full games list by category](/blog/yono-games-list-by-category). Looking for a curated shortlist instead of the full 26? [Best Yono Rummy apps](/blog/best-yono-rummy-apps) takes that angle.
 
 ---
 
@@ -79,8 +79,8 @@ Prefer apps grouped by type instead of ranked by bonus size? See the [full games
 **Same ₹100 deposit across the board?**
 Yes, for all 21 apps with a confirmed figure.
 
-**Why do 4 apps show no bonus figure?**
-Gold Rummy, Money Rummy, Jaiho Play, and VIP Rummy are newer launches that haven't announced one yet — this table updates as each does.
+**Why do 5 apps show no bonus figure?**
+Gold Rummy, Money Rummy, Jaiho Play, VIP Rummy, and 123Rummy are newer launches that haven't announced one yet — this table updates as each does.
 
 **Is a confirmed bonus instantly withdrawable?**
 Not always — some apps attach a wagering condition first. Check that app's own page for specifics.
