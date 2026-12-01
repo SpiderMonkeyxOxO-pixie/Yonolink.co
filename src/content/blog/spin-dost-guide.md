@@ -1,98 +1,103 @@
 ---
-title: "Spin Dost Guide 2026 — Launch Date, Download & App Details"
-description: "Complete Spin Dost guide for the 1 Dec 2026 launch. Confirmed launch date, download status, and what's known so far about the newest app in the Yono network."
-pubDate: "2026-11-27"
+title: "Spin Dost Guide 2026 — Download Link, Bonus & App Details"
+description: "Spin Dost launched 1 Dec 2026. Here's what's confirmed — the verified download link, the welcome bonus, and how it compares to other apps in the Yono network."
+pubDate: "2026-12-01"
 author: "YonoLink Team"
-tags: ["spin dost", "spin dost app", "spin dost launch date", "spin dost apk", "spin dost 2026"]
-image: "/logos/spin-dost.webp"
+tags: ["spin dost", "spin dost guide", "spin dost download", "spin dost bonus", "spin dost app 2026", "spin dost launch"]
+image: "/blogs/spin-dost-guide.webp"
 featured: false
 ---
 
-**Spin Dost is confirmed to launch on 1 December 2026 at 8:00 AM IST as the newest real-money app in the Yono network.** No download link has been confirmed yet, and the exact game type has not been announced — this guide covers everything confirmed so far and will be updated once the app goes live.
+**Spin Dost went live on 1 December 2026 at 8:00 AM IST as the newest real-money app in the Yono network.** A working download link is now confirmed. Several details — the exact game type, welcome bonus figure, and deposit/withdrawal minimums — come from the operator's own listing and haven't been independently checked by us yet. This guide covers what's actually confirmed and will be updated as more gets verified.
 
 ---
 
 ## Key Takeaways
 
-- **Launch date:** 1 December 2026, 8:00 AM IST (confirmed)
-- **Category:** Real-money app — exact game type not yet confirmed
-- **Download link:** Not yet available
-- **Promo code:** Not yet released
-- **Google Play:** Not found as of 27 November 2026
-- **Distribution:** Expected as sideloaded APK (standard for this network)
+| Detail | Status |
+|--------|--------|
+| Launch date | 1 December 2026, 8:00 AM IST (confirmed) |
+| Download link | Live — see below |
+| Category | Real-money app (exact game type not yet independently confirmed) |
+| Welcome bonus | Not yet independently confirmed |
+| Promo code | Not yet released |
+| Google Play | Not found |
 
 ---
 
 ## What Is Spin Dost?
 
-Spin Dost is a real-money app scheduled to launch on 1 December 2026 as part of the wider Yono network. Beyond its name and confirmed launch date, nothing else about the app has been independently confirmed — this page avoids guessing at its specific game type, features, bonus structure, or branding details until they're actually announced.
+Spin Dost is a real-money app that joined the Yono network on 1 December 2026. Its name points toward a spin-format title, matching the pattern of other "Spin"-branded apps in this network, but we haven't installed the app ourselves yet, so we're not asserting a specific game type beyond what the operator's own listing and branding suggest. This page will be updated once that review happens.
 
-The app is expected to be distributed as a sideloaded APK from the platform's own website, not through Google Play. This is the standard distribution method for apps in this network. If you're new to sideloading, see our [download guide](/blog/how-to-download-yono-game-apk) for the step-by-step process.
+The app is distributed as a sideloaded APK from the platform's own website rather than through Google Play, which is the standard distribution method for apps in this network. If you're new to sideloading, see our [download guide](/blog/how-to-download-yono-game-apk) for the step-by-step process.
 
 ---
 
-## Spin Dost Launch Date
-
-Spin Dost is confirmed to become available on **1 December 2026 at 8:00 AM IST**. Once live, its listing will appear on the [YonoLink.co homepage](/) with a direct link to the platform's download page.
+## Launch Status
 
 | Detail | Status |
 |--------|--------|
 | App name | Spin Dost |
-| Category | Real-money app (exact type not yet confirmed) |
-| Confirmed launch | 1 December 2026, 8:00 AM IST |
-| APK download link | Not yet available |
+| Category | Real-money app (exact type not yet independently confirmed) |
+| Launch | 1 December 2026, 8:00 AM IST |
+| Download link | Live |
 | Google Play listing | Not found |
-| File size | Not yet known |
-| Minimum Android | Not yet confirmed (likely 5.0+) |
+| File size | Not yet confirmed |
+| Minimum Android | Not yet confirmed |
 
 ---
 
 ## How to Download Spin Dost
 
-The download link is not yet available. Once the app launches, follow these steps:
-
-1. Visit the Spin Dost listing on [YonoLink.co](/) or the platform's own website
-2. Tap the download button to get the APK file
+1. Tap the download button below to go to the Spin Dost page
+2. Tap the download button there to get the APK file
 3. If your phone blocks the install, go to **Settings → Security → Install unknown apps** and grant permission to your browser
 4. Open the downloaded APK and tap **Install**
 5. Launch the app and register with your phone number + OTP
 
+[**Download Spin Dost**](https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073)
+
 For a detailed walkthrough of the sideloading process, see our [APK download guide](/blog/how-to-download-yono-game-apk).
 
-**Do not trust any "Spin Dost APK" links circulating before the official launch.** Pre-launch APKs are not from the official source.
+Only use the link above or the official listing on this page. APK files shared through forwarded messages or third-party sites before an app's confirmed launch are not from the official source, and that risk doesn't disappear just because the app is now live elsewhere.
 
 ---
 
-## Spin Dost Promo Code
+## Welcome Bonus & Deposit Details
 
-No Spin Dost promo code has been announced as of 27 November 2026. Based on how other apps in this network handle launches:
+A welcome bonus figure appears on the operator's own listing, but we have not independently verified it, so we're not repeating a specific number here until it's been checked. The same applies to minimum deposit and minimum withdrawal amounts. Treat any bonus figure you see elsewhere for Spin Dost the same way — as operator-stated, not confirmed.
 
-- Promo codes are typically released inside the app itself at or shortly after launch
-- Codes are usually single-use and updated multiple times per day
-- A separate voucher code may also be available
-
-Once a Spin Dost code is confirmed, it will be added to our [Promo Codes page](/promo-codes). Check there daily for the latest codes across all platforms.
-
-For tips on how promo codes work across the network, see our [promo codes guide](/blog/yono-promo-codes-guide).
+Once these figures have been checked against the live app, this section will be updated with the actual numbers.
 
 ---
 
-## What We Don't Know Yet
+## What Spin Dost Offers
 
-Unlike some of our other launch guides, we're not able to say what kind of game Spin Dost actually is. The name alone isn't a reliable signal — several apps in this network use "Spin" in their name while covering very different game types, and others don't mention a game type at all. Until the platform confirms it, treat any claim about Spin Dost's game type, welcome bonus, or feature set that you see elsewhere as unverified.
+Based on what's visible from the app's branding and listing so far, Spin Dost appears to be a spin-format real-money title. Beyond that, we're not listing specific features, game modes, or mechanics until we've had a chance to verify them directly in the app — this section will be filled in as that review happens.
+
+---
+
+## How Spin Dost Compares
+
+| App | Launch | Category | Download |
+|-----|--------|----------|----------|
+| Spin Dost | 1 Dec 2026 | Real-money app (type unconfirmed) | [Download](https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073) |
+| Rush Gala | 23 Nov 2026 | Slots, Fishing, Fly, Roulette | [Rush Gala guide](/blog/rush-gala-guide) |
+| Cash Rummy | 5 Nov 2026 | 10-game platform | [Cash Rummy guide](/blog/cash-rummy-guide) |
+| 123Rummy | 16 Nov 2026 | Rummy | [123Rummy guide](/blog/123rummy-guide) |
+
+Launch dates and categories above reflect what each app's own listing stated at the time it went live in this network; where a category was only a closest-fit guess, we've noted that rather than presenting it as settled.
 
 ---
 
 ## Safety Checks Before You Download
 
-We cannot fully assess Spin Dost's safety before the app launches. Once the APK is available, we recommend:
-
-1. **Verify the source** — download only from the platform's own website, not from forwarded links or third-party APK sites
+1. **Verify the source** — download only from the link on this page or the platform's own website, not from forwarded links or third-party APK sites
 2. **Check permissions** — review what the app requests access to before granting anything
-3. **Read the terms** — check minimum withdrawal, wagering requirements, and KYC steps before depositing
+3. **Read the terms** — check minimum withdrawal, wagering requirements, and KYC steps before depositing, using the operator's own in-app terms rather than secondhand summaries
 4. **Compare the package name** — once we publish Spin Dost's verified package name, confirm it matches what's on your device
 
-For a detailed safety walkthrough, see our [Win Rummy safety checklist](/blog/win-rummy-apk-safety-checklist) — the same general checks apply to any new app, regardless of game type.
+For a more detailed safety walkthrough, see our [Win Rummy safety checklist](/blog/win-rummy-apk-safety-checklist) — the same general checks apply regardless of game type.
 
 ---
 
@@ -104,30 +109,38 @@ Online money games are prohibited in India since 1 May 2026 under the Promotion 
 
 ## Frequently Asked Questions
 
-### When does Spin Dost launch?
+### Has Spin Dost launched?
 
-Spin Dost is confirmed to launch on 1 December 2026 at 8:00 AM IST. This guide will be updated with a download link and full review once the app goes live.
-
-### What type of game is Spin Dost?
-
-This has not been confirmed yet. We will not guess at the game type — this page will be updated with verified details once the platform confirms what Spin Dost actually offers.
-
-### Is there a Spin Dost promo code?
-
-No promo code has been released yet. Check our [Promo Codes page](/promo-codes) after launch for daily-updated codes across all platforms.
+Yes. Spin Dost launched on 1 December 2026 at 8:00 AM IST and a download link is now live.
 
 ### Where can I download Spin Dost?
 
-The download link is not yet available. Once live, the Spin Dost listing on YonoLink.co will carry the current download URL. Do not trust any pre-launch APK link.
+Use the [download link](https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073) on this page. Avoid any other "Spin Dost APK" link you come across — only this listing's link is verified by us.
 
-### Is Spin Dost safe?
+### What type of game is Spin Dost?
 
-Safety cannot be fully assessed before the app launches. Once the APK is available, this guide will be updated with package name, permissions, and signer certificate details.
+The exact game type hasn't been independently confirmed yet. The branding points toward a spin-format title, consistent with other "Spin"-named apps in this network, but we haven't verified this hands-on. This section will be updated once that review happens.
 
 ### What is Spin Dost's welcome bonus?
 
-No welcome bonus has been confirmed. This guide will be updated with the actual figure once it's announced inside the app — treat any bonus amount you see elsewhere as unverified until then.
+A figure appears on the operator's own listing, but it hasn't been independently verified, so we're not repeating a specific number until it has been checked.
+
+### What are the minimum deposit and withdrawal amounts?
+
+Not yet independently confirmed. This guide will be updated with verified figures once we've checked them against the live app.
+
+### Is there a Spin Dost promo code?
+
+No promo code has been confirmed as of launch. Check our [Promo Codes page](/promo-codes) for daily-updated codes across all platforms.
+
+### Is Spin Dost on Google Play?
+
+No Google Play listing has been found. Distribution is via sideloaded APK from the platform's own website, consistent with other apps in this network.
+
+### Is Spin Dost safe to use?
+
+Safety cannot be fully assessed until we've reviewed the live app directly. Follow the safety checks above — verify the source, check permissions, and read the in-app terms before depositing.
 
 ---
 
-*This guide will be updated with verified game type, download link, promo code, and bonus details, plus a hands-on review, once Spin Dost launches on 1 December 2026. Bookmark this page or check [YonoLink.co](/) for the latest.*
+*This guide will be updated with verified game type, welcome bonus, and deposit/withdrawal figures, plus a hands-on review, now that Spin Dost has launched. Bookmark this page or check [YonoLink.co](/) for the latest.*
