@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import { apps } from '../data/apps';
 
 interface Props {
   title: string;
@@ -16,6 +17,7 @@ interface Props {
 const { title, slug, description, category, rating, tags, image, featured, href } = Astro.props;
 const cardHref = href ?? `/games/${slug}`;
 const stars = Math.round(rating);
+const downloadUrl = apps.find((a) => a.slug === slug)?.downloadUrl;
 
 const catBg: Record<string, { grad: string; glow: string; badge: string; accent: string }> = {
   Rummy:  { grad: 'from-blue-950 via-blue-900/50 to-[#05070A]',     glow: 'bg-blue-500/30',    badge: 'bg-blue-500/15 text-blue-300 border border-blue-500/25',     accent: '#3B82F6' },
@@ -32,9 +34,8 @@ const bg = catBg[category] ?? {
 };
 ---
 
-<a
-  href={cardHref}
-  class="glow-card glow-card-always group flex flex-col bg-[#0D1117] overflow-hidden border border-white/5"
+<div
+  class="relative glow-card glow-card-always group flex flex-col bg-[#0D1117] overflow-hidden border border-white/5"
 >
   <!-- ── Image area ── -->
   <div class={`relative h-36 sm:h-44 bg-gradient-to-b ${bg.grad} flex items-center justify-center overflow-hidden`}>
@@ -80,7 +81,7 @@ const bg = catBg[category] ?? {
 
     <!-- Title -->
     <h3 class="font-black text-white group-hover:text-gold transition-colors text-sm sm:text-base leading-tight mb-2 line-clamp-1">
-      {title}
+      <a href={cardHref} class="after:absolute after:inset-0 after:content-['']">{title}</a>
     </h3>
 
     <!-- Stars -->
@@ -101,13 +102,17 @@ const bg = catBg[category] ?? {
     <div class="flex-1"></div>
 
     <!-- Download button -->
-    <button
-      class="btn-shimmer btn-download-pulse w-full mt-3 py-2.5 rounded-xl bg-gradient-to-r from-yellow-400 via-amber-400 to-orange-500 text-gray-950 font-black text-xs sm:text-sm tracking-wide shadow-glow-gold group-hover:shadow-glow-gold-lg transition-shadow flex items-center justify-center gap-1.5"
+    <a
+      href={downloadUrl ?? cardHref}
+      target={downloadUrl ? "_blank" : undefined}
+      rel={downloadUrl ? "nofollow sponsored noopener" : undefined}
+      aria-label={`Download ${title}`}
+      class="relative z-30 btn-shimmer btn-download-pulse w-full mt-3 py-2.5 rounded-xl bg-gradient-to-r from-yellow-400 via-amber-400 to-orange-500 text-gray-950 font-black text-xs sm:text-sm tracking-wide shadow-glow-gold group-hover:shadow-glow-gold-lg transition-shadow flex items-center justify-center gap-1.5"
     >
       <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor">
         <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3" />
       </svg>
       Download Free
-    </button>
+    </a>
   </div>
-</a>
+</div>

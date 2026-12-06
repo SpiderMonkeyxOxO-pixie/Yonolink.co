@@ -48,12 +48,24 @@ const offersSchema = {
     url: `https://yonolink.co/app/${c.slug}`,
   })),
 };
----
 
+const promoFaq = [
+  ['What is the Yono promo code today?', `Today's Yono promo codes (${lastUpdated}) are on this page, one card per app. Tap AM, PM or Eve to see the morning, afternoon and evening code.`],
+  ['How do I redeem a Yono promo code?', 'Open the Yono app, go to Profile or Wallet, tap Gift Code or Redeem, paste the code and confirm. The bonus is added to your bonus balance.'],
+  ['Why is my Yono promo code not working?', 'Codes have a limited number of uses and expire within hours. If a code says invalid or used up, wait for the next release (morning, afternoon or evening).'],
+  ['Is a Yono gift code the same as a promo code?', 'Yes. Yono apps call them gift codes, redeem codes, bonus codes or promo codes. They all go in the same redeem box.'],
+  ['Does one Yono promo code work in every app?', 'No. Each code only works in the app it was released for, so use the code shown on that app\'s card.'],
+];
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: promoFaq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+};
+---
 <BaseLayout
-  title={`Yono Promo Codes ${monthYear} — Daily AM PM Eve Codes`}
-  description={`Daily Yono promo codes updated 3× a day — morning, afternoon and evening. Copy the latest code for ${codeCards.length} Yono apps instantly. Free bonus up to ₹100.`}
-  schema={[breadcrumbSchema, offersSchema]}
+  title={`Yono Promo Code Today (${lastUpdated}) — Daily AM PM Eve Codes`}
+  description={`Yono promo code today (${lastUpdated}): daily codes updated 3× a day — morning, afternoon and evening. Copy the latest code for ${codeCards.length} Yono apps instantly. Free bonus up to ₹100.`}
+  schema={[breadcrumbSchema, offersSchema, faqSchema]}
 >
   <Header slot="header" />
 
@@ -73,7 +85,7 @@ const offersSchema = {
         Live — Updated {lastUpdated}
       </div>
       <h1 class="text-3xl sm:text-4xl font-black text-white mb-3">
-        Yono Daily Promo Codes — All Apps
+        Yono Promo Code Today — All Apps ({lastUpdated})
       </h1>
       <p class="text-gray-400 text-base max-w-3xl">
         Codes below are entered manually up to three times a day — morning, afternoon, and evening — as each platform releases them. Tap <strong class="text-white">Copy</strong> to copy a code to your clipboard.
@@ -200,6 +212,26 @@ const offersSchema = {
         </div>
       </div>
 
+      <!-- FAQ -->
+      <div class="max-w-3xl border-t border-gray-800 pt-10 mt-10">
+        <h2 class="text-xl font-black text-white mb-4">How to Redeem a Yono Promo Code</h2>
+        <ol class="list-decimal pl-5 space-y-2 text-gray-400 text-sm mb-10">
+          <li>Download the Yono app with the Download button on its card and sign up.</li>
+          <li>Copy today's code (AM, PM or Eve) from the card.</li>
+          <li>Open the app and tap Gift Code / Redeem in the profile or wallet menu.</li>
+          <li>Paste the code, confirm, and check your bonus balance.</li>
+        </ol>
+        <h2 class="text-xl font-black text-white mb-4">Yono Promo Code FAQ</h2>
+        <div class="space-y-5">
+          {promoFaq.map(([q, a]) => (
+            <div>
+              <h3 class="font-bold text-white mb-1">{q}</h3>
+              <p class="text-gray-400 text-sm leading-relaxed">{a}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
     </div>
   </div>
 
@@ -286,7 +318,15 @@ const offersSchema = {
       });
     });
 
-    showSlot('am');
+    // Open on the newest slot that has a code (Eve, then PM, then AM)
+    const start = (['eve', 'pm', 'am'] as const).find(s => codes[s]) ?? 'am';
+    tabs.forEach(t => {
+      const on = t.dataset.slot === start;
+      t.classList.toggle('bg-yellow-400', on);
+      t.classList.toggle('text-gray-950', on);
+      t.classList.toggle('text-gray-500', !on);
+    });
+    showSlot(start);
   }
 
   // ── Fetch codes from /promo-codes.txt on every page load ─────────────────
