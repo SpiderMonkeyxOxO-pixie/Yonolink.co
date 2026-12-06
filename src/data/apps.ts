@@ -1366,6 +1366,24 @@ export const apps: AppData[] = [
     relatedPost: 'vip-rummy-referral-code',
   },
 
+  {
+    name: 'Spin Rummy', slug: 'spin-rummy', logo: '/logos/spin-rummy.webp', category: 'Rummy',
+    tagline: 'Spin Rummy — live since October 30, 2026',
+    description: 'Spin Rummy pairs a spin-wheel visual with standard real-money rummy gameplay, live since October 30, 2026. More than a month after launch, its welcome bonus, promo-code schedule, and minimum withdrawal still haven’t been independently confirmed — this listing will be updated once those details are verified.',
+    rating: 4.0, downloads: 'New', size: 'New', minDeposit: 'Not yet confirmed', bonus: 'Not yet announced',
+    features: [
+      'Real-money rummy gameplay',
+      'Live since October 30, 2026',
+    ],
+    downloadUrl: 'https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810',
+    faqs: [
+      { q: 'Is Spin Rummy available to download now?', a: 'Yes — Spin Rummy has been live since October 30, 2026. Tap the Download button above to get the current app link.' },
+      { q: 'What is the welcome bonus on Spin Rummy?', a: 'No welcome bonus has been independently confirmed. This page will be updated once bonus details are verified.' },
+      { q: 'What is the minimum withdrawal on Spin Rummy?', a: 'The minimum withdrawal has not yet been confirmed for Spin Rummy. Check back here as details are verified.' },
+    ],
+    suggestedApps: ['gold-rummy', 'money-rummy', 'win-rummy'],
+  },
+
 ];
 
 export const appsBySlug: Record<string, AppData> = Object.fromEntries(apps.map(a => [a.slug, a]));
