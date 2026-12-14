@@ -6,6 +6,8 @@ export interface AppData {
   features: string[]; downloadUrl: string; faqs: AppFaq[]; suggestedApps: string[];
   /** Slug of a deep-dive blog post (src/content/blog) that covers this app in detail. Optional. */
   relatedPost?: string;
+  /** Dated note about a known problem with the download link, shown above the description. Optional. */
+  linkNote?: string;
   /** Overrides the default "{name} Download APK — Bonus, Review & Guide 2026" page title. Optional. */
   seoTitle?: string;
 }
@@ -995,6 +997,7 @@ export const apps: AppData[] = [
       '24/7 live casino stream with Indian dealers',
     ],
     downloadUrl: 'https://www.777game0.com/?code=H53SKREANMZ&t=1782649361',
+    linkNote: 'Link check, 14 December 2026: this link redirects to the 123 Rummy site. We have found no announcement explaining why, so do not assume a 777 Game account or balance will work there.',
     faqs: [
       { q: 'How many games does 777Game actually have?', a: '777Game hosts exactly 777 verified games across slots (400+), table games (200+), live dealer rooms (100+), and special jackpot games (77). The number is audited quarterly.' },
       { q: 'Is live dealer available on 777Game?', a: 'Yes. 777Game has a dedicated live casino section with 100+ live dealer tables including Teen Patti, Roulette, Blackjack, Baccarat and Andar Bahar with Indian dealers speaking Hindi.' },
@@ -1101,7 +1104,8 @@ export const apps: AppData[] = [
       'Single wallet for all 101 games',
       'Game switch — move between games without closing the app',
     ],
-    downloadUrl: 'https://101zvip2.com/?code=398LS183AB2&t=1782032243',
+    downloadUrl: 'https://101z19.com/?code=398FMU1E4UC&t=1781948650',
+    linkNote: 'Link check, 14 December 2026: the old address, 101zvip2.com, is offline. The Download button now uses 101z19.com, which opened normally.',
     faqs: [
       { q: 'Does 101z really have over 101 games?', a: '101z currently hosts 120 games and adds new ones monthly. The "101" in the name refers to the founding set — the library has grown well beyond that.' },
       { q: 'What is Plinko on 101z?', a: 'Plinko is a popular instant game where you drop a ball through a peg board. The slot it lands on determines your prize multiplier — from 0.2x to 1,000x.' },
@@ -1210,6 +1214,7 @@ export const apps: AppData[] = [
       'Cash out feature — settle bets early before match ends',
     ],
     downloadUrl: 'https://www.bet213.cc/?code=2QT8E6SY5R3&t=1782033957',
+    linkNote: 'Link check, 14 December 2026: both recorded Bet 213 addresses are offline, so the Download button will not open. We have no confirmed replacement.',
     faqs: [
       { q: 'What is the 213 Combo Bet?', a: 'The Combo Bet lets you link a sports bet to a casino table. If your sports team wins, the system automatically doubles your buy-in on your chosen casino table — a compound win opportunity.' },
       { q: 'Can I bet on live matches in Bet 213?', a: 'Yes. Bet 213 offers in-play live betting with real-time odds that update ball-by-ball on cricket and minute-by-minute on football.' },

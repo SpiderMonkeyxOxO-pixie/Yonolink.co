@@ -39,6 +39,12 @@ const blog = defineCollection({
     author: z.string().default('YonoLink Team'),
     tags: z.array(z.string()).default([]),
     image: z.string().optional(),
+    /** Alt text for the hero image. Falls back to `title`. */
+    imageAlt: z.string().optional(),
+    /** <title> and social title, when it should differ from the H1. */
+    seoTitle: z.string().optional(),
+    /** Rendered as the visible FAQ and as FAQPage schema. */
+    faqs: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
     featured: z.boolean().default(false),
   }),
 });

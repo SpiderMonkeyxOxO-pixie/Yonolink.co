@@ -59,7 +59,7 @@ Anyone can buy an ad for a search term, including a competitor's or an impersona
 A legitimate download page shows you a file or a store-style button. If a page asks you to enter your phone number and OTP before showing a download link, install a second "helper" app to unlock the download, or pay anything before you receive a file — stop. None of those are things a real APK download page needs from you first.
 
 ### 6. Check how long the page has existed, if you can
-Operators of real-money gaming apps in India do rotate and add domains legitimately, so a new domain isn't proof of anything by itself. But a domain that was registered days ago, paired with urgent language ("link expires in 1 hour," "only 50 slots left"), is a combination worth treating with extra caution.
+Operators of real-money gaming apps in India do rotate and add domains legitimately, so a new domain isn't proof of anything by itself. But a domain that was registered days ago, paired with urgent language ("link expires in 1 hour," "only 50 slots left"), is a combination worth treating with extra caution. We [tested 142 recorded download addresses](/blog/why-yono-apps-have-many-download-links/) to see how often old ones still open.
 
 ## What a Working Link Does and Doesn't Prove
 A link that successfully serves you a file proves exactly one thing: a server responded. It proves nothing about who controls that server, whether the file matches the app's real version, or whether the operator behind it is the one the app claims to be.

@@ -17,7 +17,7 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content, headings } = await post.render();
-const { title, description, pubDate, author, tags, image } = post.data;
+const { title, seoTitle, description, pubDate, author, tags, image, imageAlt, faqs } = post.data;
 
 const date = new Date(pubDate).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
 const isoDate = new Date(pubDate).toISOString();
@@ -76,13 +76,23 @@ const articleSchema = {
   wordCount,
   timeRequired: `PT${readTime}M`,
 };
+
+const faqSchema = faqs && {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
 ---
 
 <BaseLayout
-  title={title}
+  title={seoTitle ?? title}
   description={description}
   image={image}
-  schema={[breadcrumbSchema, articleSchema]}
+  schema={[breadcrumbSchema, articleSchema, ...(faqSchema ? [faqSchema] : [])]}
 >
   <Header slot="header" />
 
@@ -144,7 +154,7 @@ const articleSchema = {
     {image && (
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="rounded-t-2xl overflow-hidden border border-gray-800 border-b-0">
-          <img src={image} alt={title} class="w-full h-auto block" loading="eager" />
+          <img src={image} alt={imageAlt ?? title} class="w-full h-auto block" loading="eager" />
         </div>
       </div>
     )}
@@ -193,6 +203,17 @@ const articleSchema = {
           prose-img:rounded-xl prose-img:border prose-img:border-gray-800
         ">
           <Content />
+          {faqs && (
+            <>
+              <h2>Frequently Asked Questions</h2>
+              {faqs.map((f) => (
+                <>
+                  <h3>{f.q}</h3>
+                  <p>{f.a}</p>
+                </>
+              ))}
+            </>
+          )}
         </div>
 
         <!-- ── SIMILAR GAMES SECTION ──────────────────────────────────────── -->
