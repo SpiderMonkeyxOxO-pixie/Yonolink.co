@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Icon from '../components/Icon.astro';
 import GameCard from '../components/GameCard.astro';
+import UpcomingGameCountdown from '../components/UpcomingGameCountdown.astro';
 import { getCollection } from 'astro:content';
 import { isPublished } from '../lib/published';
 import { apps } from '../data/apps';
@@ -204,6 +205,27 @@ const itemListSchema = {
         ))}
       </div>
     </div>
+  </section>
+
+  <!-- ── UPCOMING PLATFORM ─────────────────────────────────────────────────── -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12" aria-labelledby="upcoming-platform-kkk-rummy-heading">
+    <div class="flex items-center justify-between mb-5">
+      <h2 id="upcoming-platform-kkk-rummy-heading" class="font-display font-black text-xl sm:text-2xl text-white">Upcoming Platform</h2>
+      <div class="flex items-center gap-2 text-sm text-gray-500">
+        <span class="bg-gray-900 border border-gray-700 rounded-lg px-3 py-1 text-gray-300 text-xs">Coming Soon</span>
+      </div>
+    </div>
+
+    <UpcomingGameCountdown
+      name="KKK Rummy"
+      image="/logos/kkk-rummy.webp"
+      releaseIso="2026-12-21T08:00:00+05:30"
+      releaseLabel="21 Dec 2026, 8:00 AM IST"
+      heading="KKK Rummy goes live on 21 December"
+      description="The countdown is running for KKK Rummy, due at 8:00 AM IST on 21 December 2026. There is no download link yet, and the game list, bonus and promo codes are still unannounced. We will add them here once they can be checked."
+      detailsHref="/blog/kkk-rummy-guide/"
+      platformLabel="Game list not yet confirmed"
+    />
   </section>
 
   <!-- ── JUST LAUNCHED ─────────────────────────────────────────────────── -->

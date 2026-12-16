@@ -206,6 +206,27 @@ export const apps: AppData[] = [
     suggestedApps: ['yono-games', 'yono-777', 'yono-slots'],
   },
 
+  // ── PRE-LAUNCH (1) ───────────────────────────────────────────────────────────
+
+  {
+    name: 'KKK Rummy', slug: 'kkk-rummy', logo: '/logos/kkk-rummy.webp', category: 'Rummy',
+    tagline: 'KKK Rummy — launching 21 December 2026',
+    description: 'KKK Rummy is set to launch on 21 December 2026 at 8:00 AM IST. Until then it is a countdown listing only: there is no download link yet, and its game list, welcome bonus, promo codes and operator have not been confirmed. The word "Rummy" is in the name, but we will not say which games it carries until the app is live and we can check.',
+    rating: 0, downloads: 'New', size: 'New', minDeposit: 'Not yet confirmed', bonus: 'Not yet announced',
+    features: [
+      'Launch set for 21 December 2026, 8:00 AM IST',
+      'Game list not yet confirmed',
+    ],
+    downloadUrl: '',
+    faqs: [
+      { q: 'When will KKK Rummy go live?', a: 'The launch is set for 21 December 2026 at 8:00 AM IST. A download link will be added to this page once the app is actually available.' },
+      { q: 'Is KKK Rummy only a rummy app?', a: 'That is not confirmed. The name says Rummy, but no game list has been published, so we are not listing any games until we can check them after launch.' },
+      { q: 'Is there a KKK Rummy bonus or promo code?', a: 'Neither has been announced. Treat any bonus figure or code you see before launch as unverified.' },
+    ],
+    suggestedApps: ['spin-dost', '123rummy', 'cash-rummy'],
+    relatedPost: 'kkk-rummy-guide',
+  },
+
   // ── RUMMY (16) ──────────────────────────────────────────────────────────────
 
   {
