@@ -211,7 +211,7 @@ export const apps: AppData[] = [
   {
     name: 'KKK Rummy', slug: 'kkk-rummy', logo: '/logos/kkk-rummy.webp', category: 'Rummy',
     tagline: 'KKK Rummy — launching 21 December 2026',
-    description: 'KKK Rummy is set to launch on 21 December 2026 at 8:00 AM IST. Until then it is a countdown listing only: there is no download link yet, and its game list, welcome bonus, promo codes and operator have not been confirmed. The word "Rummy" is in the name, but we will not say which games it carries until the app is live and we can check.',
+    description: 'KKK Rummy opens on 21 December 2026, with 8:00 AM IST given as the start time. Until then it is a countdown listing only: there is no download link yet, and its game list, welcome bonus, promo codes and operator have not been confirmed. The word "Rummy" is in the name, but we will not say which games it carries until the app is live and we can check.',
     rating: 0, downloads: 'New', size: 'New', minDeposit: 'Not yet confirmed', bonus: 'Not yet announced',
     features: [
       'Launch set for 21 December 2026, 8:00 AM IST',
