@@ -120,7 +120,7 @@ The same checklist applies to any newly launched app in this network — our [Wi
 
 ## Legal Note
 
-Real-money online gaming has been prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Rush Gala operates on a real-money basis and falls within that prohibition. Check the rules that apply where you live before playing for stakes.
+Real-money online gaming has been prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Rush Gala operates on a real-money basis and falls within that prohibition.
 
 ---
 

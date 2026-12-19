@@ -57,7 +57,7 @@ Not every app offers every format.
 
 ## Skill and luck
 
-Memory, discarding strategy and probability help. But the cards you are dealt are random, and no strategy guarantees an outcome. That balance is why legal treatment of rummy has varied, and why rules for real-money versions in India have been changing. Check current law before playing for money, and note that players must be 18+.
+Memory, discarding strategy and probability help. But the cards you are dealt are random, and no strategy guarantees an outcome. That balance is why legal treatment of rummy varied for years. Since 1 May 2026, online money games, rummy included, are prohibited in India under the Promotion and Regulation of Online Gaming Act, 2025. Players must be 18+.
 
 ## Common beginner mistakes
 

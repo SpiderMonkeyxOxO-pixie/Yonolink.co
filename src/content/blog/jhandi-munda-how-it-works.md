@@ -58,7 +58,7 @@ Some apps present Jhandi Munda or similar dice games inside casual or arcade-sty
 
 ## The legal and personal side
 
-Rules for betting games differ across Indian states and have shifted in recent years. Check what applies where you live. Players must be 18 or older.
+Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Playing Jhandi Munda for money in an app falls under that prohibition. Players must be 18 or older.
 
 ## If you choose to play
 
@@ -97,7 +97,7 @@ No. It is chance-based.
 No. Each roll is independent.
 
 ### Is it legal?
-It depends on state law and format; check locally.
+Not as an online money game. Those are prohibited in India since 1 May 2026.
 
 ### Is it for minors?
 No. 18+ only.

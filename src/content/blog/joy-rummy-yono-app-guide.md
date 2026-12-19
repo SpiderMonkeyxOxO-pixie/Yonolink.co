@@ -40,7 +40,7 @@ You may see welcome figures quoted on other pages. Treat those as unverified unt
 
 ## About rummy itself
 
-Rummy mixes skill and luck. Whether a particular format counts as a game of skill, and whether paying to play is permitted, depends on law that has changed recently in India. Check current rules before you play for money. Players must be 18 or older.
+Rummy mixes skill and luck. Since 1 May 2026, online money games are prohibited in India under the Promotion and Regulation of Online Gaming Act, 2025, whether they are based on skill or chance. Players must be 18 or older.
 
 ## After you install
 

@@ -120,7 +120,7 @@ Promo codes are time-sensitive and replaced throughout the day. If a code fails,
 
 ### Is Dhan Game legal in India?
 
-Real-money gaming laws vary by Indian state. States including Telangana, Andhra Pradesh, and Assam currently restrict or ban online real-money games. Check your state's applicable laws before playing.
+No. Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, and Dhan Game is a real-money app.
 
 ---
 

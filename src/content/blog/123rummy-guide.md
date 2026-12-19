@@ -112,7 +112,7 @@ For a detailed safety walkthrough, see our [Win Rummy safety checklist](/blog/wi
 
 ## Legal Note
 
-Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. 123Rummy is a real-money app and falls under this prohibition. Players should confirm their state's specific regulations before playing.
+Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. 123Rummy is a real-money app and falls under this prohibition.
 
 ---
 

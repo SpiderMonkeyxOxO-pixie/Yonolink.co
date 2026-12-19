@@ -145,7 +145,7 @@ export const apps: AppData[] = [
   {
     name: 'Yono Rummy', slug: 'yono-rummy', logo: '/logos/yono-rummy.webp', category: 'Rummy',
     tagline: 'India\'s most-played Yono rummy with ₹1 crore daily prize pools',
-    description: 'Yono Rummy is the flagship card game of the Yono gaming platform, offering 13-card rummy in Points, Deals and Pool formats. With verified RNG shuffling and instant UPI payouts, it\'s trusted by over 5 million Indian players. Daily guaranteed tournaments run from ₹1 entry all the way to ₹10,000 high-roller tables.',
+    description: 'Yono Rummy is the flagship card game of the Yono gaming platform, offering 13-card rummy in Points, Deals and Pool formats. With instant UPI payouts, it\'s trusted by over 5 million Indian players. Daily guaranteed tournaments run from ₹1 entry all the way to ₹10,000 high-roller tables.',
     rating: 4.7, downloads: '5M+', size: '38 MB', minDeposit: '₹100', bonus: '₹200 Welcome Bonus',
     features: [
       '13-card rummy in Points, Deals and Pool formats',
@@ -156,7 +156,7 @@ export const apps: AppData[] = [
     ],
     downloadUrl: 'https://yonorummy042.com/?code=VIP3Z76MJCF&t=1782478473',
     faqs: [
-      { q: 'Is Yono Rummy safe and legal in India?', a: 'Yes. Rummy is classified as a skill-based game by Indian courts. Yono Rummy uses 256-bit SSL encryption and RBI-approved payment gateways for all transactions.' },
+      { q: 'Is Yono Rummy safe and legal in India?', a: 'No. Online money games, whether based on skill or chance, are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, and Yono Rummy is a real-money app. YonoLink.co has not checked its encryption or payment setup.' },
       { q: 'How do I download Yono Rummy on Android?', a: 'Visit the official Yono website and click "Download APK". Allow unknown sources in Settings, install the file, and you\'re ready. No Play Store needed.' },
       { q: 'Can I play Yono Rummy for free?', a: 'Yes. Yono Rummy has free practice tables with virtual chips so you can learn the game without risking real money.' },
     ],
@@ -381,20 +381,19 @@ export const apps: AppData[] = [
   {
     name: 'Jaiho Rummy', slug: 'jaiho-rummy', logo: '/logos/jaiho-rummy.webp', category: 'Rummy',
     tagline: 'Trusted rummy from the Jaiho gaming family — play with confidence',
-    description: 'Jaiho Rummy is part of the established Jaiho gaming ecosystem, trusted by Indian players across rummy, slots, and spin games. Cross-platform wallet means your balance is shared across all Jaiho apps. Points, Deals and Pool rummy are all available with automated cheat detection and RNG certification.',
+    description: 'Jaiho Rummy is part of the established Jaiho gaming ecosystem, trusted by Indian players across rummy, slots, and spin games. Cross-platform wallet means your balance is shared across all Jaiho apps. Points, Deals and Pool rummy are all available.',
     rating: 4.4, downloads: '900K+', size: '34 MB', minDeposit: '₹100', bonus: '₹75 Welcome Bonus',
     features: [
       'Shared wallet across all Jaiho gaming apps',
       'Points, Deals and Pool rummy formats',
       'Automated cheat detection system',
-      'RNG-certified random card dealing',
       'Regular Jaiho loyalty rewards for active players',
     ],
     downloadUrl: 'https://jaihorummy.vip/?code=3NPSEJRCPZW&t=1782363623',
     faqs: [
       { q: 'Does Jaiho Rummy share balance with other Jaiho apps?', a: 'Yes. If you have a Jaiho account, your wallet balance works across Jaiho Rummy, Jaiho Slot, Jaiho Spin and other Jaiho apps — no separate top-up needed.' },
       { q: 'How do I download Jaiho Rummy?', a: 'Visit the Jaiho official website, click Download for Android, install the APK. Your existing Jaiho login works immediately.' },
-      { q: 'Is Jaiho Rummy safe?', a: 'Yes. Jaiho uses bank-grade 256-bit SSL encryption and KYC verification for all withdrawal accounts. All transactions are monitored 24/7.' },
+      { q: 'Is Jaiho Rummy safe?', a: 'We cannot confirm it. YonoLink.co has not tested Jaiho Rummy\'s encryption, KYC checks or transaction monitoring. Online money games are also prohibited in India since 1 May 2026.' },
     ],
     suggestedApps: ['jaiho-arcade', 'jaiho-spin', 'jaiho-slot'],
   },
@@ -488,19 +487,18 @@ export const apps: AppData[] = [
   {
     name: 'Rummy 91', slug: 'rummy-91', logo: '/logos/rummy-91.webp', category: 'Rummy',
     tagline: '91% average payout rate — one of the highest RTP rummy platforms',
-    description: 'Rummy 91 is built around a single differentiator: the highest average payout rate in Indian online rummy. With a verified 91% RTP (return to player) audited by an independent third party, players win more on average compared to competing platforms. Monthly audit reports are published on the website for complete transparency.',
+    description: 'Rummy 91 is a rummy app that advertises a 91% average payout rate (RTP, or return to player). That figure is the app\'s own claim. YonoLink.co has not seen an audit report that supports it.',
     rating: 4.4, downloads: '800K+', size: '31 MB', minDeposit: '₹100', bonus: '₹91 Welcome Bonus',
     features: [
-      'Independently audited 91% average payout rate',
-      'Monthly RTP audit report published publicly',
+      'Advertises a 91% average payout rate (the app\'s own claim)',
       'Low rake structure — 2% maximum on all tables',
       'Guaranteed fair shuffling with blockchain timestamp',
       'Cash game + tournament lobby with one-tap join',
     ],
     downloadUrl: 'https://rummy91g.com/?code=UXT3ZZWQHX8&t=1782456098',
     faqs: [
-      { q: 'What does 91% RTP mean on Rummy 91?', a: 'RTP (Return to Player) of 91% means that for every ₹100 wagered across all players, ₹91 is returned as winnings on average. This is independently audited and publicly reported.' },
-      { q: 'How is Rummy 91 different from other apps?', a: 'Rummy 91 is one of the few platforms to publicly audit and publish its payout rate monthly. Most apps don\'t disclose this data at all.' },
+      { q: 'What does 91% RTP mean on Rummy 91?', a: 'RTP (Return to Player) of 91% means that for every ₹100 wagered across all players, ₹91 is returned as winnings on average. The 91% figure is the app\'s own claim, and we have not seen an independent audit of it.' },
+      { q: 'How is Rummy 91 different from other apps?', a: 'Its main claim is a 91% average payout rate. We have not seen an audit report behind that figure, so treat it as advertising, not a checked result.' },
       { q: 'Is Rummy 91 download free?', a: 'Yes. The app is free to download. You only spend money when you join a cash table or tournament with a real-money entry fee.' },
     ],
     suggestedApps: ['inr-rummy', 'game-rummy', 'okrummy'],
@@ -765,7 +763,7 @@ export const apps: AppData[] = [
     ],
     downloadUrl: 'https://spinwinner-y.com/?code=QVT2P3HKTUZ&t=1782474125',
     faqs: [
-      { q: 'Is the 70% win rate on Spin Winner accurate?', a: 'Yes. Spin Winner\'s wheel is independently audited to confirm that 70% of spins result in a return ≥ the bet amount. Full audit reports are on their website.' },
+      { q: 'Is the 70% win rate on Spin Winner accurate?', a: 'We cannot confirm it. The 70% figure is the app\'s own claim, and we have not seen an independent audit of the wheel.' },
       { q: 'What is Accumulator Mode on Spin Winner?', a: 'Instead of spinning one at a time, Accumulator Mode saves your daily free spins and combines them into a single high-value spin with a boosted prize pool.' },
       { q: 'How do I refer friends on Spin Winner?', a: 'Share your unique referral link from Profile → Refer & Earn. You earn ₹50 for each friend who makes their first deposit and completes 10 spins.' },
     ],
@@ -943,19 +941,18 @@ export const apps: AppData[] = [
   {
     name: 'Slots Winner', slug: 'slots-winner', logo: '/logos/slots-winner.webp', category: 'Slots',
     tagline: 'High-RTP slot machines selected for the best Indian payout rates',
-    description: 'Slots Winner is curated by payout rate — every slot machine listed maintains a minimum 95% RTP, with the top machines delivering over 97%. An independent audit badge on each game confirms the current RTP, so you always play the highest-paying slots. The platform also runs a daily ₹1 lakh High Roller Slots tournament.',
+    description: 'Slots Winner advertises a minimum 95% RTP (return to player) on its slot machines. That figure is the app\'s own claim, and YonoLink.co has not seen an audit report that supports it. The platform also runs a daily ₹1 lakh High Roller Slots tournament.',
     rating: 4.5, downloads: '1.4M+', size: '48 MB', minDeposit: '₹100', bonus: '₹350 Welcome Bonus',
     features: [
-      'All slot machines maintain 95%+ audited RTP',
-      'Independent audit badge displayed on every game',
+      'Advertises 95%+ RTP on its slot machines (the app\'s own claim)',
       'Daily ₹1 lakh High Roller Slots tournament',
       'Progressive jackpots on 10 featured machines',
       'No house edge on free spins — full RTP applies',
     ],
     downloadUrl: 'https://slotswinneragents.com/?code=PGVWTWRNB6F&t=1782470385',
     faqs: [
-      { q: 'What does 95% RTP mean on Slots Winner?', a: 'A 95% RTP means for every ₹100 wagered across all players, ₹95 is returned as prizes on average. Slots Winner guarantees no machine falls below this floor, audited monthly.' },
-      { q: 'Are the RTP badges on each game real?', a: 'Yes. All RTP badges are updated monthly by an independent auditing firm and the report is linked from each game page. You can verify the data yourself.' },
+      { q: 'What does 95% RTP mean on Slots Winner?', a: 'A 95% RTP means for every ₹100 wagered across all players, ₹95 is returned as prizes on average. The figure is the app\'s own claim, and we have not seen an audit of it.' },
+      { q: 'Are the RTP badges on each game real?', a: 'We cannot confirm them. We have not seen a report from an independent auditing firm for any Slots Winner game.' },
       { q: 'Can I play Slots Winner on my laptop or PC?', a: 'Yes. Slots Winner has a full web version that works on any desktop or laptop browser without downloading anything. The mobile app offers additional push notifications.' },
     ],
     suggestedApps: ['ind-slots', '567-slots', 'saga-slots'],
@@ -964,7 +961,7 @@ export const apps: AppData[] = [
   {
     name: 'Yono Slots', slug: 'yono-slots', logo: '/logos/yono-slots.webp', category: 'Slots',
     tagline: 'Premium Yono slots with HD themes and daily guaranteed prize drops',
-    description: 'Yono Slots is the official slots arm of the Yono gaming platform, featuring 100+ premium HD slot machines with certified RNG and seamless integration with the Yono wallet. Exclusive Yono-branded machines offer progressive jackpots tied to the wider Yono player base, meaning jackpots grow faster and pay larger. Use any Yono promo code directly inside Yono Slots.',
+    description: 'Yono Slots is a slots app in the Yono group, listing 100+ HD slot machines and a link to the Yono wallet. Exclusive Yono-branded machines offer progressive jackpots tied to the wider Yono player base, meaning jackpots grow faster and pay larger. Use any Yono promo code directly inside Yono Slots.',
     rating: 4.5, downloads: '1.8M+', size: '55 MB', minDeposit: '₹100', bonus: '₹300 Welcome Bonus',
     features: [
       '100+ HD slot machines with Yono platform branding',
@@ -1020,7 +1017,7 @@ export const apps: AppData[] = [
     downloadUrl: 'https://www.777game0.com/?code=H53SKREANMZ&t=1782649361',
     linkNote: 'Link check, 14 December 2026: this link redirects to the 123 Rummy site. We have found no announcement explaining why, so do not assume a 777 Game account or balance will work there.',
     faqs: [
-      { q: 'How many games does 777Game actually have?', a: '777Game hosts exactly 777 verified games across slots (400+), table games (200+), live dealer rooms (100+), and special jackpot games (77). The number is audited quarterly.' },
+      { q: 'How many games does 777Game actually have?', a: '777Game advertises 777 games across slots (400+), table games (200+), live dealer rooms (100+), and special jackpot games (77).' },
       { q: 'Is live dealer available on 777Game?', a: 'Yes. 777Game has a dedicated live casino section with 100+ live dealer tables including Teen Patti, Roulette, Blackjack, Baccarat and Andar Bahar with Indian dealers speaking Hindi.' },
       { q: 'What is the minimum deposit for 777Game VIP?', a: 'Standard VIP status starts at ₹10,000 cumulative deposits. Diamond VIP (with full concierge access) requires ₹1 lakh cumulative or ₹25,000 in one month.' },
     ],
@@ -1183,16 +1180,15 @@ export const apps: AppData[] = [
     description: 'Jaiho91 is the premium tier of the Jaiho ecosystem with 91 hand-picked games that all maintain at least 91% RTP. The number 91 is intentional — both the game count and minimum RTP are 91. A stricter game selection process means only top-performing titles make it into the Jaiho91 library.',
     rating: 4.5, downloads: '1.1M+', size: '50 MB', minDeposit: '₹100', bonus: '₹91 Welcome Bonus',
     features: [
-      '91 games all maintaining 91%+ audited RTP',
+      'Advertises 91 games with 91%+ RTP (the app\'s own claim)',
       'Premium game curation — only top performers included',
-      'Monthly game audit with removed/replaced underperformers',
       'High-tier Jaiho loyalty points (1.5x vs standard Jaiho apps)',
       'Jaiho91 exclusive weekly tournament: ₹91,000 prize pool',
     ],
     downloadUrl: 'https://91jaihoapp.com/?code=C4238P5H5G8&t=1782362450',
     faqs: [
-      { q: 'What makes Jaiho91 different from Jaiho Arcade?', a: 'Jaiho91 is a curated premium subset: only 91 games vs 120+ in Arcade, but all with verified 91%+ RTP. It\'s for players who prioritise payout quality over game variety.' },
-      { q: 'What happens to games that fall below 91% RTP on Jaiho91?', a: 'Any game whose monthly audit shows RTP below 91% is removed and replaced. The Jaiho91 team publishes the audit report and replacement announcement each month.' },
+      { q: 'What makes Jaiho91 different from Jaiho Arcade?', a: 'Jaiho91 is a curated premium subset: only 91 games vs 120+ in Arcade, and it advertises 91%+ RTP on each. We have not checked that figure. It\'s for players who prioritise payout quality over game variety.' },
+      { q: 'What happens to games that fall below 91% RTP on Jaiho91?', a: 'The app says such games are removed and replaced. We have not seen a published audit report that shows it.' },
       { q: 'Is Jaiho91 only available to existing Jaiho users?', a: 'No. You can register on Jaiho91 directly. However, if you already have a Jaiho account, the same credentials and wallet work immediately — no separate registration needed.' },
     ],
     suggestedApps: ['jaiho-arcade', 'jaiho-rummy', '777game'],

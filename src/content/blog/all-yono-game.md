@@ -207,7 +207,7 @@ All 56 Yono apps listed on YonoLink.co can be downloaded without an upfront cost
 Yono Game refers to a collection of gaming apps operating under the Yono brand ecosystem rather than a single application. There are currently 56 active apps across 5 categories.
 
 **Are Yono games legal in India?**
-Regulations vary by state and jurisdiction. Users should review local laws and applicable regulations before participating on any platform.
+No. Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether they are based on skill or chance.
 
 **How many Yono games are available in 2026?**
 There are 56 active Yono-branded applications across Rummy, Slots, Spin, Arcade and VIP categories.
