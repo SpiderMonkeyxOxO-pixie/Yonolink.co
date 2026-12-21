@@ -206,27 +206,6 @@ export const apps: AppData[] = [
     suggestedApps: ['yono-games', 'yono-777', 'yono-slots'],
   },
 
-  // ── PRE-LAUNCH (1) ───────────────────────────────────────────────────────────
-
-  {
-    name: 'KKK Rummy', slug: 'kkk-rummy', logo: '/logos/kkk-rummy.webp', category: 'Rummy',
-    tagline: 'KKK Rummy — launching 21 December 2026',
-    description: 'KKK Rummy opens on 21 December 2026, with 8:00 AM IST given as the start time. Until then it is a countdown listing only: there is no download link yet, and its game list, welcome bonus, promo codes and operator have not been confirmed. The word "Rummy" is in the name, but we will not say which games it carries until the app is live and we can check.',
-    rating: 0, downloads: 'New', size: 'New', minDeposit: 'Not yet confirmed', bonus: 'Not yet announced',
-    features: [
-      'Launch set for 21 December 2026, 8:00 AM IST',
-      'Game list not yet confirmed',
-    ],
-    downloadUrl: '',
-    faqs: [
-      { q: 'When will KKK Rummy go live?', a: 'The launch is set for 21 December 2026 at 8:00 AM IST. A download link will be added to this page once the app is actually available.' },
-      { q: 'Is KKK Rummy only a rummy app?', a: 'That is not confirmed. The name says Rummy, but no game list has been published, so we are not listing any games until we can check them after launch.' },
-      { q: 'Is there a KKK Rummy bonus or promo code?', a: 'Neither has been announced. Treat any bonus figure or code you see before launch as unverified.' },
-    ],
-    suggestedApps: ['spin-dost', '123rummy', 'cash-rummy'],
-    relatedPost: 'kkk-rummy-guide',
-  },
-
   // ── RUMMY (16) ──────────────────────────────────────────────────────────────
 
   {
@@ -682,6 +661,28 @@ export const apps: AppData[] = [
     ],
     suggestedApps: ['101z', '567-slots', '777game'],
     relatedPost: 'spin-dost-guide',
+  },
+
+  {
+    name: 'KKK Rummy', slug: 'kkk-rummy', logo: '/logos/kkk-rummy.webp', category: 'Real Money',
+    tagline: 'KKK Rummy — live since 21 December 2026',
+    description: 'Find the KKK Rummy download link here. The app joined the Yono lineup on 21 December 2026, at 8:00 AM IST. The link opens a page branded Saga Slots and offers a file named sagaslots; the operator confirmed it is the KKK Rummy link. Its icon shows slot reels with the word Rummy across them, so we have not filed it as a rummy-only app. Who runs it, which games are inside, the welcome bonus, promo codes and deposit limits are all still unconfirmed, and this listing will change once they have been checked.',
+    rating: 0, downloads: 'New', size: 'Not yet confirmed', minDeposit: 'Not yet confirmed', bonus: 'Not yet confirmed',
+    features: [
+      'Live since 21 December 2026, 8:00 AM IST',
+      'Slot-reel icon despite the Rummy name; game list unconfirmed',
+      'Download page is branded Saga Slots (operator-confirmed link)',
+    ],
+    downloadUrl: 'https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392',
+    faqs: [
+      { q: 'Can I download KKK Rummy now?', a: 'Yes. It launched at 8:00 AM IST on 21 December 2026. Use the Download Free button on this page; it goes to the link published at launch.' },
+      { q: 'Why does the KKK Rummy link open a Saga Slots page?', a: 'The download page on sagaslots22.com carries the Saga Slots name and its file is called sagaslots. We were not given a reason, but the operator confirmed it is the KKK Rummy link.' },
+      { q: 'What games does KKK Rummy have?', a: 'We have not confirmed that yet. The icon mixes slot reels with the word Rummy, so we are not naming any games until the lobby has been checked.' },
+      { q: 'Does KKK Rummy have a bonus or promo code?', a: 'Neither has been confirmed. If you see a bonus amount or code quoted for KKK Rummy elsewhere, treat it as unverified.' },
+    ],
+    suggestedApps: ['spin-dost', 'rush-gala', '123rummy'],
+    relatedPost: 'kkk-rummy-guide',
+    seoTitle: 'KKK Rummy APK Download: Live Since 21 Dec 2026 | YonoLink',
   },
 
   // ── SPIN / WHEEL (9) ─────────────────────────────────────────────────────────
