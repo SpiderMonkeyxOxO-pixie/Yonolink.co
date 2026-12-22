@@ -53,7 +53,7 @@ Rush Gala's rollout happened on schedule, at 8:00 AM IST on 23 November 2026. Th
 
 ## How to Download Rush Gala
 
-<a href="https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331" target="_blank" rel="noopener noreferrer sponsored">Download Rush Gala here</a>
+<a href="/go/rush-gala" target="_blank" rel="noopener noreferrer sponsored">Download Rush Gala here</a>
 
 Once you've tapped the link above:
 

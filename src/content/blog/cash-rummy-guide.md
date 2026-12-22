@@ -26,7 +26,7 @@ Most apps tracked here state one fixed bonus figure. Cash Rummy is a genuine exc
 
 ## Download Cash Rummy
 
-<a href="https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345" target="_blank" rel="noopener noreferrer sponsored">Download Cash Rummy here</a>
+<a href="/go/cash-rummy" target="_blank" rel="noopener noreferrer sponsored">Download Cash Rummy here</a>
 
 ---
 

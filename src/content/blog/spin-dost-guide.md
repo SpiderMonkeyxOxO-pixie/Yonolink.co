@@ -55,7 +55,7 @@ The app is distributed as a sideloaded APK from the platform's own website rathe
 4. Open the downloaded APK and tap **Install**
 5. Launch the app and register with your phone number + OTP
 
-[**Download Spin Dost**](https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073)
+<a href="/go/spindost" target="_blank" rel="nofollow sponsored noopener noreferrer"><strong>Download Spin Dost</strong></a>
 
 For a detailed walkthrough of the sideloading process, see our [APK download guide](/blog/how-to-download-yono-game-apk).
 
@@ -81,7 +81,7 @@ Based on what's visible from the app's branding and listing so far, Spin Dost ap
 
 | App | Launch | Category | Download |
 |-----|--------|----------|----------|
-| Spin Dost | 1 Dec 2026 | Real-money app (type unconfirmed) | [Download](https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073) |
+| Spin Dost | 1 Dec 2026 | Real-money app (type unconfirmed) | <a href="/go/spindost" target="_blank" rel="nofollow sponsored noopener noreferrer">Download</a> |
 | Rush Gala | 23 Nov 2026 | Slots, Fishing, Fly, Roulette | [Rush Gala guide](/blog/rush-gala-guide) |
 | Cash Rummy | 5 Nov 2026 | 10-game platform | [Cash Rummy guide](/blog/cash-rummy-guide) |
 | 123Rummy | 16 Nov 2026 | Rummy | [123Rummy guide](/blog/123rummy-guide) |
@@ -115,7 +115,7 @@ Yes. Spin Dost launched on 1 December 2026 at 8:00 AM IST and a download link is
 
 ### Where can I download Spin Dost?
 
-Use the [download link](https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073) on this page. Avoid any other "Spin Dost APK" link you come across — only this listing's link is verified by us.
+Use the <a href="/go/spindost" target="_blank" rel="nofollow sponsored noopener noreferrer">download link</a> on this page. Avoid any other "Spin Dost APK" link you come across — only this listing's link is verified by us.
 
 ### What type of game is Spin Dost?
 

@@ -62,7 +62,7 @@ If what you actually want is a jackpot that can land on any hand you play — ra
 
 Rummy888 isn't distributed through the Play Store — that's consistent with how most apps on this network operate. Our sponsored download link below carries a referral code that should apply automatically on install:
 
-<p><a href="https://rummy888vip31.com/?code=TPUK4VF51V9&t=1782456619" target="_blank" rel="sponsored noopener noreferrer">Download Rummy888 (sponsored link)</a></p>
+<p><a href="/go/rummy-888" target="_blank" rel="sponsored noopener noreferrer">Download Rummy888 (sponsored link)</a></p>
 
 As with the figures above, we can't confirm what this code specifically unlocks beyond standard registration — don't assume it guarantees any particular bonus tier or jackpot entry until you see it reflected in your account.
 

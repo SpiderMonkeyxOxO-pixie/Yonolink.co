@@ -56,7 +56,7 @@ If a capped, three-tier progressive jackpot is specifically what you're after, 7
 
 789 Jackpot isn't distributed through the Play Store — consistent with how most apps on this network operate. Our sponsored download link below carries a referral code that should apply automatically on install:
 
-<p><a href="https://join789jackpots1.com/?code=VJJGANTLPWB&t=1782033375" target="_blank" rel="sponsored noopener noreferrer">Download 789 Jackpot (sponsored link)</a></p>
+<p><a href="/go/789-jackpots" target="_blank" rel="sponsored noopener noreferrer">Download 789 Jackpot (sponsored link)</a></p>
 
 The live page behind this link currently shows a "Get 100 Bonus" button rather than the ₹200 figure in our catalog — don't assume either number until your account confirms it after registration.
 

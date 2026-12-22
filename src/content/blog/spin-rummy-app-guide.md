@@ -24,7 +24,7 @@ Confirmed: the app's name, its launch date and time (30 October 2026, 8:00 AM IS
 
 Spin Rummy isn't distributed through the Play Store — that's consistent with how most apps on this network operate. Our sponsored download link below carries a referral code that should apply automatically on install. As with the bonus amount, we can't confirm what this code specifically unlocks beyond standard registration — don't assume it guarantees any particular bonus tier until you see it reflected in your account.
 
-<p><a href="https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810" target="_blank" rel="sponsored noopener noreferrer">Download Spin Rummy (sponsored link)</a></p>
+<p><a href="/go/spin-rummy" target="_blank" rel="sponsored noopener noreferrer">Download Spin Rummy (sponsored link)</a></p>
 
 ## Why we're not giving you a bonus number
 

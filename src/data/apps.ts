@@ -45,7 +45,7 @@ export const apps: AppData[] = [
       'Newly launched — September 9, 2026',
       'Reported to be the 57th platform on the Yono network',
     ],
-    downloadUrl: 'https://moneyrummyff.com/?code=T1XR7S7YJ9T&t=1788922546',
+    downloadUrl: '/go/money-rummy',
     faqs: [
       { q: 'Is Money Rummy available to download now?', a: 'Yes — Money Rummy launched on September 9, 2026. Tap the Download button above to get the current app link.' },
       { q: 'What is the welcome bonus on Money Rummy?', a: 'No welcome bonus has been announced yet. This page will be updated once bonus details are confirmed.' },
@@ -67,7 +67,7 @@ export const apps: AppData[] = [
       'Instant UPI deposits and withdrawals',
       'Daily promo codes updated 3× per day',
     ],
-    downloadUrl: 'https://www.winrummy10.com/?code=8JT9D83WCC3&t=1785293043',
+    downloadUrl: '/go/winrummy',
     faqs: [
       { q: 'Is Win Rummy available to download now?', a: 'Yes — Win Rummy launched on July 29, 2026. Tap the Download button above to get the official APK from winrummy10.com.' },
       { q: 'What is the welcome bonus on Win Rummy?', a: 'New users receive a welcome bonus of ₹150–₹500 on their first deposit. Use the latest Win Rummy promo code from the YonoLink Promo Codes page to maximize your bonus.' },
@@ -89,7 +89,7 @@ export const apps: AppData[] = [
       'VIP tables with dedicated dealer for ₹5,000+ sessions',
       'Yono loyalty multiplier — earn 3x loyalty points in casino',
     ],
-    downloadUrl: 'https://yononewgames.vip/?code=SCHFQRY8DAS',
+    downloadUrl: '/go/yono-777',
     faqs: [
       { q: 'Can I use promo codes in Yono 777?', a: 'Yes. All Yono promo codes apply to Yono 777 via the Wallet → Promo Code section. The balance is credited to your shared Yono wallet instantly.' },
       { q: 'What are 777 specialty games on Yono 777?', a: 'These are Yono-exclusive games with 777 themes — Golden 777 Roulette, Triple 7 Baccarat, and 777 Crash — not found on any other platform.' },
@@ -133,7 +133,7 @@ export const apps: AppData[] = [
       'Advanced opponent stats to help sharpen your strategy',
       'Instant UPI withdrawal with zero processing fee',
     ],
-    downloadUrl: 'https://www.maxrummy11.com/?code=QUMG2BV9MQB&t=1783568316',
+    downloadUrl: '/go/max-rummy',
     faqs: [
       { q: 'What makes Max Rummy different from other rummy apps?', a: 'Max Rummy offers the largest daily guaranteed prize pools in the Yono ecosystem — up to ₹5 lakh per day — combined with multi-table support that lets experienced players run up to 4 simultaneous games.' },
       { q: 'How do I download Max Rummy on Android?', a: 'Tap the Download button on this page to get the Max Rummy APK. Enable Unknown Sources in your Android settings, open the downloaded file, and install. The whole process takes under 2 minutes.' },
@@ -154,7 +154,7 @@ export const apps: AppData[] = [
       'Free practice tables for beginners at zero cost',
       'Multi-table mode for experienced players',
     ],
-    downloadUrl: 'https://yonorummy042.com/?code=VIP3Z76MJCF&t=1782478473',
+    downloadUrl: '/go/yono-rummy',
     faqs: [
       { q: 'Is Yono Rummy safe and legal in India?', a: 'No. Online money games, whether based on skill or chance, are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, and Yono Rummy is a real-money app. YonoLink.co has not checked its encryption or payment setup.' },
       { q: 'How do I download Yono Rummy on Android?', a: 'Visit the official Yono website and click "Download APK". Allow unknown sources in Settings, install the file, and you\'re ready. No Play Store needed.' },
@@ -176,7 +176,7 @@ export const apps: AppData[] = [
       'Yono Games loyalty programme — the highest-earning tier',
       'Priority customer support for Yono Games users',
     ],
-    downloadUrl: 'https://youonogamesgift.com/?code=GK1EVT15SS7&t=1782476329',
+    downloadUrl: '/go/yono-games',
     faqs: [
       { q: 'Is Yono Games the main Yono platform?', a: 'Yes. Yono Games is the primary Yono app. Your account, wallet, KYC and loyalty points all live here. Other Yono apps (Yono Rummy, Yono Slots etc.) are extensions of this platform.' },
       { q: 'Do I need separate apps for each Yono game?', a: 'No. Yono Games gives access to all Yono titles from one app. Standalone Yono apps (Rummy, Slots, 777) are offered for players who prefer a focused experience.' },
@@ -197,7 +197,7 @@ export const apps: AppData[] = [
       'Cross-game daily missions with combined rewards',
       'All Yono promo codes valid across every Arcade game',
     ],
-    downloadUrl: 'https://yonoofficial2.com/?code=96LUT957MWS&t=1782476174',
+    downloadUrl: '/go/yono-arcade',
     faqs: [
       { q: 'What is the Yono Arcade Pass?', a: 'The Arcade Pass is a monthly subscription (₹99/month) that gives doubled daily bonuses, unlimited free-play table access, and early access to new Yono games before public release.' },
       { q: 'Is Yono Arcade the same as the Yono Games app?', a: 'They are related but different. Yono Games is the main Yono platform. Yono Arcade is a separate app with an arcade lobby feel and exclusive games not in the main Yono Games app.' },
@@ -220,7 +220,7 @@ export const apps: AppData[] = [
       'Auto-sort and auto-arrange hand feature',
       'Refer friends and earn ₹100 per successful referral',
     ],
-    downloadUrl: 'https://www.11abcrummy.com/?code=6X44DU7CVLN&t=1782033658',
+    downloadUrl: '/go/abc-rummy',
     faqs: [
       { q: 'Is ABC Rummy suitable for first-time players?', a: 'Absolutely. ABC Rummy was built for beginners — the tutorial mode and guided play feature make it easy to learn the rules in under 15 minutes.' },
       { q: 'How do I install ABC Rummy on my phone?', a: 'Download the APK from the official website, enable "Install from unknown sources" in your phone settings, and tap the downloaded file to install.' },
@@ -241,7 +241,7 @@ export const apps: AppData[] = [
       'Anti-cheat detection engine for fair competition',
       'Private table creation to play exclusively with friends',
     ],
-    downloadUrl: 'https://www.bossrummyr.com/?code=9HFJ28QUSPR&t=1782038197',
+    downloadUrl: '/go/boss-rummy',
     faqs: [
       { q: 'Can beginners play on Boss Rummy?', a: 'Boss Rummy has beginner tables at ₹1 entry, but the platform is optimised for intermediate to advanced players who want higher stakes and faster tables.' },
       { q: 'How do I download Boss Rummy APK?', a: 'Download directly from the official Boss Rummy website. Install via the APK file after enabling unknown sources in your Android settings.' },
@@ -263,7 +263,7 @@ export const apps: AppData[] = [
       'Zero-commission withdrawal model',
       'Points, Deals and Pool rummy in one clean interface',
     ],
-    downloadUrl: 'https://gamesrummy.club/?code=GAFDVUWWYBV&t=1782039543',
+    downloadUrl: '/go/game-rummy',
     faqs: [
       { q: 'Does Game Rummy work on older Android phones?', a: 'Yes. Game Rummy is optimised for Android 5.0+ and works on phones with just 1 GB RAM, making it accessible on budget devices.' },
       { q: 'How do I withdraw my winnings from Game Rummy?', a: 'Go to Wallet → Withdraw, enter the amount, and choose UPI or bank transfer. Withdrawals process in 30–60 minutes.' },
@@ -284,7 +284,7 @@ export const apps: AppData[] = [
       'Portrait and landscape mode supported',
       'Daily free chips for login streaks',
     ],
-    downloadUrl: 'https://www.gospin.bet/?code=V4U6SUHF9FZ&t=1782040515',
+    downloadUrl: '/go/gogo-rummy',
     faqs: [
       { q: 'What is Quick Rummy on Gogo Rummy?', a: 'Quick Rummy is Gogo\'s signature fast format. Each hand is capped at 3 minutes with a faster dealing speed and shorter decision timers, making it ideal for quick sessions.' },
       { q: 'Is Gogo Rummy available on iOS?', a: 'Gogo Rummy is primarily an Android app. iOS users can access the mobile web version through Safari with full functionality.' },
@@ -305,7 +305,7 @@ export const apps: AppData[] = [
       'Side pot tables for multi-prize formats',
       'Player statistics dashboard to track your progress',
     ],
-    downloadUrl: 'https://joinhirummy.top/?code=RX33WPMEYAX&t=1782361457',
+    downloadUrl: '/go/hi-rummy',
     faqs: [
       { q: 'How fast are withdrawals on Hi Rummy?', a: 'Hi Rummy guarantees same-day withdrawal for requests submitted before 11 PM IST. Most UPI withdrawals complete in under 15 minutes.' },
       { q: 'How do I enter the Hi Rummy daily jackpot?', a: 'The daily jackpot runs at 9 PM IST every day with ₹100 entry. You can pre-register up to 6 hours before the start from the Tournaments tab.' },
@@ -326,7 +326,7 @@ export const apps: AppData[] = [
       'UPI, Paytm, PhonePe and Google Pay deposit supported',
       'Dedicated customer support in regional languages',
     ],
-    downloadUrl: 'https://indrummyvip30.com/?code=R9ADC3HL1U6&t=1782361952',
+    downloadUrl: '/go/ind-rummy',
     faqs: [
       { q: 'Can I play Ind Rummy in Hindi?', a: 'Yes. Ind Rummy supports Hindi as a primary interface language along with Tamil, Telugu, Marathi and Bengali. Change language in Settings → Language.' },
       { q: 'Does Ind Rummy have festival tournaments?', a: 'Yes. Ind Rummy runs special tournaments during Diwali, Holi, Eid and other festivals with enhanced prize pools and themed table designs.' },
@@ -348,7 +348,7 @@ export const apps: AppData[] = [
       'Fraud protection with 24/7 transaction monitoring',
       'Rakeback rewards — earn back 10% of all rake paid',
     ],
-    downloadUrl: 'https://inrrummy.club/?code=JMQ6RYF5BT6&t=1782361577',
+    downloadUrl: '/go/inr-rummy',
     faqs: [
       { q: 'Does INR Rummy really charge zero withdrawal fees?', a: 'Yes. INR Rummy charges ₹0 on all withdrawals, regardless of the amount or method. There are no minimum withdrawal fees or processing charges.' },
       { q: 'How long do withdrawals take on INR Rummy?', a: 'UPI withdrawals complete in 5–15 minutes. IMPS bank transfers take 15–30 minutes. All withdrawals are processed 24/7.' },
@@ -389,7 +389,7 @@ export const apps: AppData[] = [
       'Redeem Joy Points for bonus cash and tournament tickets',
       'Weekly surprise prize drops for active players',
     ],
-    downloadUrl: 'https://www.joyrummyon.com/?code=J5KYGYLKSDD&t=1782365855',
+    downloadUrl: '/go/joy-rummy',
     faqs: [
       { q: 'What are Joy Points on Joy Rummy?', a: 'Joy Points are loyalty points earned on every hand you play. 100 Joy Points = ₹1 bonus cash. Points can also be redeemed for tournament tickets and Yono promo codes.' },
       { q: 'Does Joy Rummy have a social feature?', a: 'Yes. The Joy social lobby lets you set a profile, chat in the waiting room, and send emotes during the game — making it feel more like playing with friends.' },
@@ -411,7 +411,7 @@ export const apps: AppData[] = [
       'Monthly loyalty gift based on play frequency',
       'Friendly 24/7 customer support via WhatsApp',
     ],
-    downloadUrl: 'https://www.loverummy7.com/?code=R6KUXVMQEB1&t=1782366602',
+    downloadUrl: '/go/love-rummy',
     faqs: [
       { q: 'What is the Duo Tournament on Love Rummy?', a: 'Duo Tournament lets two players team up and compete as a pair. Your combined score across separate tables determines ranking, and you share the prize equally.' },
       { q: 'Is the Love Rummy daily bonus automatic?', a: 'Yes. The daily login bonus is credited to your bonus wallet automatically the moment you open the app each day. No code needed.' },
@@ -433,7 +433,7 @@ export const apps: AppData[] = [
       'Practice mode with unlimited virtual chips',
       'Weekly guaranteed ₹2 lakh tournament',
     ],
-    downloadUrl: 'https://www.okrummy42.com/?code=H2G24LRWC8L&t=1782450801',
+    downloadUrl: '/go/ok-rummy',
     faqs: [
       { q: 'What makes OkRUMMY different from other rummy apps?', a: 'OkRUMMY is completely transparent about its costs. Every table shows the rake percentage upfront, and there are zero hidden charges anywhere on the platform.' },
       { q: 'Can I play OkRUMMY without depositing?', a: 'Yes. OkRUMMY\'s practice mode gives unlimited virtual chips so you can play as long as you want without spending real money.' },
@@ -454,7 +454,7 @@ export const apps: AppData[] = [
       'Special bounty tables where eliminating a marked player earns a bonus',
       'Multi-table tournament registration for high-volume players',
     ],
-    downloadUrl: 'https://www.rumblerummy888.net/?code=82M21AWEVEV&t=1782451748',
+    downloadUrl: '/go/rumble-rummy',
     faqs: [
       { q: 'What is the Rumble Rummy satellite system?', a: 'Satellites are feeder tournaments where you play for a seat (ticket) to a bigger event. Win a ₹10 satellite and you get entry to a ₹1,000 championship — a 100x value.' },
       { q: 'How many tournaments run daily on Rumble Rummy?', a: 'Rumble Rummy runs 20–30 tournaments daily across all stake levels, from ₹5 micro events at 9 AM to ₹5,000 championship qualifiers at 10 PM.' },
@@ -516,7 +516,7 @@ export const apps: AppData[] = [
       'Lucky 8 table — only 8 players, higher prize per seat',
       '8x multiplier special tournament every 8th of the month',
     ],
-    downloadUrl: 'https://rummy888vip31.com/?code=TPUK4VF51V9&t=1782456619',
+    downloadUrl: '/go/rummy-888',
     relatedPost: 'rummy888-app-guide',
     faqs: [
       { q: 'What is the Rummy888 jackpot?', a: 'The 888 Jackpot Pool collects 0.5% of every hand\'s rake and pays it in full to any player who wins with a 13-card Pure Sequence. It can reach ₹10 lakh+ before triggering.' },
@@ -559,7 +559,7 @@ export const apps: AppData[] = [
       'Family mode with controlled spend limits',
       'Daily rummy + ludo challenge for double daily bonus',
     ],
-    downloadUrl: 'https://ludorummy.win/?code=UWPKN64A3KD&t=1782648889',
+    downloadUrl: '/go/rummy-ludo',
     faqs: [
       { q: 'Can I play both Rummy and Ludo with the same balance?', a: 'Yes. Rummy Ludo uses a single shared wallet, so your deposited funds can be used at rummy tables, ludo tables or any tournament regardless of game type.' },
       { q: 'What is the cross-game combo tournament?', a: 'Combo tournaments have two stages: a rummy qualifier and a ludo final. Your rummy score decides your ludo starting bonus. The player with the best combined result wins the grand prize.' },
@@ -596,7 +596,7 @@ export const apps: AppData[] = [
       '10-game platform: Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, Roulette',
       'Launched 5 November 2026, 8:00 AM IST',
     ],
-    downloadUrl: 'https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345',
+    downloadUrl: '/go/cash-rummy',
     faqs: [
       { q: 'Is Cash Rummy available to download now?', a: 'Yes — Cash Rummy launched on 5 November 2026. Tap the Download button above to get the official app.' },
       { q: 'What is the welcome bonus on Cash Rummy?', a: 'The app\'s own listing states a ₹50–500 welcome bonus — a range, not a fixed amount. Confirm the real figure inside your own account.' },
@@ -615,7 +615,7 @@ export const apps: AppData[] = [
       'Real-cash rummy gameplay',
       'Launched 16 November 2026, 8:00 AM IST',
     ],
-    downloadUrl: 'https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556',
+    downloadUrl: '/go/123-rummy',
     faqs: [
       { q: 'Is 123Rummy available to download now?', a: 'Yes — 123Rummy launched on 16 November 2026. Tap the Download button above to get the official app.' },
       { q: 'What is the welcome bonus on 123Rummy?', a: 'No welcome bonus has been independently confirmed yet. Check back here as details are verified.' },
@@ -634,7 +634,7 @@ export const apps: AppData[] = [
       'Four game types: Slots, Fishing, Fly, Roulette',
       'Launched 23 November 2026, 8:00 AM IST',
     ],
-    downloadUrl: 'https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331',
+    downloadUrl: '/go/rush-gala',
     faqs: [
       { q: 'Is Rush Gala available to download now?', a: 'Yes — Rush Gala launched on 23 November 2026 at 8:00 AM IST. Tap the Download button above to get the official app.' },
       { q: 'What is the welcome bonus on Rush Gala?', a: "Per the operator's own listing, new signups receive a random bonus between Rs.50 and Rs.500. This has not been independently verified." },
@@ -653,7 +653,7 @@ export const apps: AppData[] = [
       'Real-money app gameplay',
       'Launched 1 December 2026, 8:00 AM IST',
     ],
-    downloadUrl: 'https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073',
+    downloadUrl: '/go/spindost',
     faqs: [
       { q: 'Is Spin Dost available to download now?', a: 'Yes — Spin Dost launched on 1 December 2026 at 8:00 AM IST. Tap the Download button above to get the official app.' },
       { q: 'What is the welcome bonus on Spin Dost?', a: 'No welcome bonus has been independently confirmed yet. Check back here as details are verified.' },
@@ -673,7 +673,7 @@ export const apps: AppData[] = [
       'Slot-reel icon despite the Rummy name; game list unconfirmed',
       'Download page is branded Saga Slots (operator-confirmed link)',
     ],
-    downloadUrl: 'https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392',
+    downloadUrl: '/go/saga-slots',
     faqs: [
       { q: 'Can I download KKK Rummy now?', a: 'Yes. It launched at 8:00 AM IST on 21 December 2026. Use the Download Free button on this page; it goes to the link published at launch.' },
       { q: 'Why does the KKK Rummy link open a Saga Slots page?', a: 'The download page on sagaslots22.com carries the Saga Slots name and its file is called sagaslots. We were not given a reason, but the operator confirmed it is the KKK Rummy link.' },
@@ -699,7 +699,7 @@ export const apps: AppData[] = [
       'Free spins for every daily login',
       'Surprise vouchers and merchandise prizes on select segments',
     ],
-    downloadUrl: 'https://spin101-e.org/?code=Z9BR1AXYMH3&t=1782473000',
+    downloadUrl: '/go/spin-101',
     faqs: [
       { q: 'What prizes can I win on Spin 101?', a: 'Spin 101 offers 101 prize types including instant cash (₹5 to ₹5,000), free spins, 2x multipliers, tournament tickets, and occasional ₹10,000 jackpot segments.' },
       { q: 'How many times can I spin per day on Spin 101?', a: 'Free users get 3 daily spins. Depositing ₹100+ unlocks 10 daily spins. VIP members get unlimited spins on the premium wheel.' },
@@ -741,7 +741,7 @@ export const apps: AppData[] = [
       'Premium Gold Wheel unlocked with 5,000 coins',
       'Daily Gold Raffle for all active spinning players',
     ],
-    downloadUrl: 'https://spingoldvipagent.net/?code=S9VFE5T8JDS&t=1782473990',
+    downloadUrl: '/go/spin-gold',
     faqs: [
       { q: 'How do I convert Gold Coins to cash on Spin Gold?', a: 'Go to Wallet → Gold Coins → Convert. Every 1,000 coins converts to ₹10 real cash that is instantly added to your withdrawable balance.' },
       { q: 'What is the Gold Streak on Spin Gold?', a: 'Spin 7 days in a row to activate the Gold Streak, which gives you 10x coin earnings for the next 7 days. Missing one day resets the streak.' },
@@ -762,7 +762,7 @@ export const apps: AppData[] = [
       'Accumulator mode — save spins for a bigger single spin',
       'Friend referral: earn ₹50 for each friend who spins 10 times',
     ],
-    downloadUrl: 'https://spinwinner-y.com/?code=QVT2P3HKTUZ&t=1782474125',
+    downloadUrl: '/go/spin-winner',
     faqs: [
       { q: 'Is the 70% win rate on Spin Winner accurate?', a: 'We cannot confirm it. The 70% figure is the app\'s own claim, and we have not seen an independent audit of the wheel.' },
       { q: 'What is Accumulator Mode on Spin Winner?', a: 'Instead of spinning one at a time, Accumulator Mode saves your daily free spins and combines them into a single high-value spin with a boosted prize pool.' },
@@ -783,7 +783,7 @@ export const apps: AppData[] = [
       'Weekly yes/no quiz tournament with ₹10,000 prize',
       'Share your daily answer and invite friends for 3 extra spins',
     ],
-    downloadUrl: 'https://www.yesspinmotion.com/?code=47TMD53C9SA&t=1782475635',
+    downloadUrl: '/go/yes-spin',
     faqs: [
       { q: 'What is a Yes Spin?', a: 'A Yes Spin is a bonus spin unlocked by correctly answering the daily yes/no question. The prize on a Yes Spin is double the normal wheel value for that day.' },
       { q: 'What happens if I answer the daily question wrong?', a: 'A wrong answer still gives you your standard daily spin — you just miss the 2x bonus. The question resets the next day with a new topic.' },
@@ -843,7 +843,7 @@ export const apps: AppData[] = [
       'Real-cash spin-and-win gameplay',
       'Launched 30 September 2026',
     ],
-    downloadUrl: 'https://www.jeetspin12.com/?code=SYHPBD5M972&t=1790735445',
+    downloadUrl: '/go/jeet-spin',
     faqs: [
       { q: 'When did Jeet Spin launch?', a: 'Jeet Spin launched on 30 September 2026 and is now live. Download it from jeetspin12.com.' },
       { q: 'What is the welcome bonus on Jeet Spin?', a: 'No welcome bonus has been independently confirmed yet. Check the app itself for current bonus details.' },
@@ -867,7 +867,7 @@ export const apps: AppData[] = [
       'Free spin bonus rounds with expanding wilds',
       'Daily slot challenge with guaranteed ₹1,000 prize',
     ],
-    downloadUrl: 'https://join567slots.com/?code=9UX4YQ28P28&t=1782032755',
+    downloadUrl: '/go/567-slots',
     faqs: [
       { q: 'What does 567 paylines mean in 567 Slots?', a: '567 refers to the total unique payline configurations across all slot machines in the app. Individual machines have between 5 and 243 active paylines.' },
       { q: 'Can I try 567 Slots for free?', a: 'Yes. Every slot machine on 567 Slots has a demo mode where you can play with virtual credits before switching to real money. No registration required for demo.' },
@@ -888,7 +888,7 @@ export const apps: AppData[] = [
       'Bollywood Reels series with film soundtrack integration',
       'Tiger Progressive Jackpot that grows with Indian players nationwide',
     ],
-    downloadUrl: 'https://www.indslotsreferral.com/?code=T2QSBUR7LT4&t=1782362370',
+    downloadUrl: '/go/ind-slots',
     faqs: [
       { q: 'What India-themed slots does Ind Slots offer?', a: 'Ind Slots has 50+ machines themed around Indian culture: Diwali Dhamaka, Holi Jackpot, Bollywood Reels (5 series), Tiger Slots, Curry Rush, Monsoon Wilds and more.' },
       { q: 'Does Ind Slots have a Hindi interface?', a: 'Yes. Switch to Hindi under Settings → Language and the full app interface including game rules, Wallet and Support becomes available in Hindi.' },
@@ -909,7 +909,7 @@ export const apps: AppData[] = [
       'Collectible items found in chapter slots to unlock bonus rounds',
       'Saga leaderboard ranks players by chapters completed',
     ],
-    downloadUrl: 'https://www.sagaslots77.com/?code=0QH9UVHARQU&t=1782458248',
+    downloadUrl: '/go/saga-slots',
     faqs: [
       { q: 'How does the saga story system work?', a: 'Each slot machine in a saga is a chapter. Win the chapter objective (hit a certain payline 3 times) to unlock the next chapter with a harder challenge and bigger prizes.' },
       { q: 'Do I lose progress if I stop playing Saga Slots?', a: 'No. Your chapter progress is saved permanently to your account. You can stop at any chapter and resume from exactly where you left off on any device.' },
@@ -950,7 +950,7 @@ export const apps: AppData[] = [
       'Progressive jackpots on 10 featured machines',
       'No house edge on free spins — full RTP applies',
     ],
-    downloadUrl: 'https://slotswinneragents.com/?code=PGVWTWRNB6F&t=1782470385',
+    downloadUrl: '/go/slots-winner',
     faqs: [
       { q: 'What does 95% RTP mean on Slots Winner?', a: 'A 95% RTP means for every ₹100 wagered across all players, ₹95 is returned as prizes on average. The figure is the app\'s own claim, and we have not seen an audit of it.' },
       { q: 'Are the RTP badges on each game real?', a: 'We cannot confirm them. We have not seen a report from an independent auditing firm for any Slots Winner game.' },
@@ -971,7 +971,7 @@ export const apps: AppData[] = [
       'Daily prize drop at random times — no spin required',
       'Yono Slots leaderboard with ₹2 lakh monthly top prize',
     ],
-    downloadUrl: 'https://www.uonoslot.icu/?code=59YBLQ1756L&t=1782478570',
+    downloadUrl: '/go/yono-slots',
     faqs: [
       { q: 'Can I use my Yono promo codes in Yono Slots?', a: 'Yes. All Yono promo codes work directly inside Yono Slots — just enter them in Wallet → Promo Codes and the bonus is applied to your slots wallet. Get the latest codes from our Promo Codes page.' },
       { q: 'What is the Daily Prize Drop on Yono Slots?', a: 'Once every day (at a random time), Yono Slots credits a cash prize to 100 random players who are currently logged in and playing. No opt-in needed — just be playing when it drops.' },
@@ -992,7 +992,7 @@ export const apps: AppData[] = [
       'Jaiho Loyalty Points earned on every slot spin',
       'Auto-play up to 100 rounds for hands-free sessions',
     ],
-    downloadUrl: 'https://www.jaihoslots23.com/?code=QJSJQQDZDDM&t=1782363832',
+    downloadUrl: '/go/jaiho-slots',
     faqs: [
       { q: 'Can I use Jaiho Rummy balance in Jaiho Slot?', a: 'Yes. Jaiho Slot and Jaiho Rummy share the same wallet. Any balance deposited or won on either app is immediately usable on the other without any transfer.' },
       { q: 'What is the Jaiho Weekly Jackpot?', a: 'Every week, Jaiho pools a jackpot from contributions across Jaiho Slot, Jaiho Spin and Jaiho Rummy. It pays to the single player who hits a special jackpot symbol on any Jaiho game.' },
@@ -1037,7 +1037,7 @@ export const apps: AppData[] = [
       'Must-win meter — jackpot guaranteed to pay before ₹1 crore',
       'Jackpot history archive showing all past winners',
     ],
-    downloadUrl: 'https://join789jackpots1.com/?code=VJJGANTLPWB&t=1782033375',
+    downloadUrl: '/go/789-jackpots',
     faqs: [
       { q: 'How does the 789 three-jackpot system work?', a: 'Three separate progressive jackpots (7, 8, 9) grow simultaneously. Every spin feeds all three. The 7 Jackpot pays most often (small amount), the 9 Jackpot pays rarely (largest amount).' },
       { q: 'What is the must-win meter on 789 Jackpot?', a: 'The must-win meter tracks the maximum cap. The 9 Jackpot is guaranteed to pay before it reaches ₹1 crore. As it nears this cap, trigger probability increases significantly.' },
@@ -1058,7 +1058,7 @@ export const apps: AppData[] = [
       'Hindi customer support via call, WhatsApp and chat',
       'Hindi-language tutorial videos for every game',
     ],
-    downloadUrl: 'https://www.hindi777agent5.com/?code=7LF62XGS8GT&t=1782361149',
+    downloadUrl: '/go/hindi-777',
     faqs: [
       { q: 'Is Hindi777 only available in Hindi?', a: 'Yes — Hindi is the only interface language. This is intentional, making it the go-to platform for players who prefer Hindi in their gaming experience.' },
       { q: 'What games are on Hindi777?', a: 'Hindi777 offers slots (30+), Teen Patti, Andar Bahar, Rummy, and 777-style casino games. All game instructions and rules are in Hindi with voice explanations.' },
@@ -1079,7 +1079,7 @@ export const apps: AppData[] = [
       'Lucky 7 daily cashback — 7% on net daily losses',
       'Old-school arcade aesthetic with modern real-cash payouts',
     ],
-    downloadUrl: 'https://jaiho77790.com/?code=RZPNPWJBVJQ&t=1782362904',
+    downloadUrl: '/go/jaiho-777',
     faqs: [
       { q: 'What is the 777 Bonus Round mode on Jahio 777?', a: 'When you land three 7s on any classic slot, a bonus round triggers with three separate 7-symbol wheels. Matching all three gives you the 777 Grand Prize of up to ₹7,777.' },
       { q: 'What is the 7 AM free spin on Jahio 777?', a: 'Every day at exactly 7 AM IST, all logged-in users receive one free spin on the Daily 7 Wheel. The wheel is active for 7 minutes only — you need to be online to claim it.' },
@@ -1100,7 +1100,7 @@ export const apps: AppData[] = [
       'Snap withdrawal — cash credited within 5 minutes of request',
       'Night mode interface optimised for low-light play',
     ],
-    downloadUrl: 'https://www.y754.com/?code=4SWBALCES8G&t=1782476034',
+    downloadUrl: '/go/yn-777',
     faqs: [
       { q: 'Why are rounds capped at 60 seconds on Yn 777?', a: 'Yn 777 is designed for quick mobile sessions — commutes, breaks, spare moments. The 60-second cap means you can complete 5 games in 5 minutes and close the app.' },
       { q: 'What games are available on Yn 777?', a: 'Yn 777 offers Teen Patti (5 variants), 777 slots (20 machines), Andar Bahar, Dice, and instant lottery-style games — all with 60-second or shorter rounds.' },
@@ -1123,7 +1123,7 @@ export const apps: AppData[] = [
       'Single wallet for all 101 games',
       'Game switch — move between games without closing the app',
     ],
-    downloadUrl: 'https://101z19.com/?code=398FMU1E4UC&t=1781948650',
+    downloadUrl: '/go/101z',
     linkNote: 'Link check, 14 December 2026: the old address, 101zvip2.com, is offline. The Download button now uses 101z19.com, which opened normally.',
     faqs: [
       { q: 'Does 101z really have over 101 games?', a: '101z currently hosts 120 games and adds new ones monthly. The "101" in the name refers to the founding set — the library has grown well beyond that.' },
@@ -1145,7 +1145,7 @@ export const apps: AppData[] = [
       'Arcade Daily Challenge spanning two or more game types',
       'Cross-game Jaiho loyalty points accumulation',
     ],
-    downloadUrl: 'https://www.jaihoarcade39.com/?code=74S26KHLRJD&t=1782363337',
+    downloadUrl: '/go/jaiho-arcade',
     faqs: [
       { q: 'Does Jaiho Arcade replace the individual Jaiho apps?', a: 'Jaiho Arcade gives you access to all Jaiho games in one place. Individual apps still work, but Arcade is more convenient — one download, all games, one wallet.' },
       { q: 'Are there games on Jaiho Arcade not in other Jaiho apps?', a: 'Yes. Arcade-exclusive titles launch here first and may stay exclusive for 30–90 days before getting standalone apps. Watch the "New Games" tab for these.' },
@@ -1166,7 +1166,7 @@ export const apps: AppData[] = [
       'Lifetime win stats and personal records',
       'Auto-withdrawal trigger when wallet hits your target',
     ],
-    downloadUrl: 'https://www.jaihowin11.com/?code=XZDTYJ1RY1Z&t=1782364383',
+    downloadUrl: '/go/jaiho-win',
     faqs: [
       { q: 'What is Jaiho Win used for?', a: 'Jaiho Win is the control centre for your Jaiho experience. Track wins across all Jaiho games, manage bonuses, set withdrawal rules, and view your full gaming history from one screen.' },
       { q: 'Can I auto-withdraw on Jaiho Win?', a: 'Yes. Set an auto-withdrawal trigger in Jaiho Win (e.g., "withdraw when wallet reaches ₹1,000"). The system processes the withdrawal automatically without you needing to manually request it.' },
@@ -1186,7 +1186,7 @@ export const apps: AppData[] = [
       'High-tier Jaiho loyalty points (1.5x vs standard Jaiho apps)',
       'Jaiho91 exclusive weekly tournament: ₹91,000 prize pool',
     ],
-    downloadUrl: 'https://91jaihoapp.com/?code=C4238P5H5G8&t=1782362450',
+    downloadUrl: '/go/jaiho-91',
     faqs: [
       { q: 'What makes Jaiho91 different from Jaiho Arcade?', a: 'Jaiho91 is a curated premium subset: only 91 games vs 120+ in Arcade, and it advertises 91%+ RTP on each. We have not checked that figure. It\'s for players who prioritise payout quality over game variety.' },
       { q: 'What happens to games that fall below 91% RTP on Jaiho91?', a: 'The app says such games are removed and replaced. We have not seen a published audit report that shows it.' },
@@ -1207,7 +1207,7 @@ export const apps: AppData[] = [
       'Classic Indian games: Pachisi, Patte Pe Patta, Tiplu',
       'Maharashtra leaderboard — compete with players from your state',
     ],
-    downloadUrl: 'https://yono-mahagames.com/?code=J245RQFLS2L&t=1782367067',
+    downloadUrl: '/go/maha-games',
     faqs: [
       { q: 'Is Maha Games only for Maharashtra residents?', a: 'No — Maha Games is open to all Indian players. However, its Marathi interface, regional themes and local tournament schedule are primarily designed for the Maharashtra audience.' },
       { q: 'What is the Ganesh Chaturthi tournament on Maha Games?', a: 'During the 11-day Ganesh Chaturthi festival, Maha Games runs special ₹11 lakh guaranteed tournament events daily, with culturally themed tables and exclusive prizes.' },
@@ -1253,7 +1253,7 @@ export const apps: AppData[] = [
       'Exclusive INR Jackpot running daily at ₹1 lakh',
       'INR loyalty tier — earn ₹ directly (not points) as rewards',
     ],
-    downloadUrl: 'https://clubinrvip1.one/?code=WZJMGMZ4U1K&t=1782038302',
+    downloadUrl: '/go/club-inr',
     faqs: [
       { q: 'Why does Club INR focus on Indian Rupees specifically?', a: 'Many gaming platforms quote prizes in USD or crypto and convert to INR at unfavourable rates. Club INR guarantees all prizes and payouts in INR with zero conversion markup.' },
       { q: 'What games are available on Club INR?', a: 'Club INR offers rummy, Teen Patti, slots, spin wheel, and fantasy cricket — all with INR-denominated stakes and prizes, no foreign currency involved at any stage.' },
@@ -1274,7 +1274,7 @@ export const apps: AppData[] = [
       'Club referral system — each friend upgrades your tier',
       'Annual Ind Club Championship with ₹1 crore prize pool',
     ],
-    downloadUrl: 'https://indclub40.com/?code=W23E2SHD7PY&t=1782361758',
+    downloadUrl: '/go/ind-club',
     faqs: [
       { q: 'How do I become a Silver Member on Ind Club?', a: 'Standard members become Silver by successfully referring 5 friends who each make a minimum deposit. Silver status activates immediately once the 5th referral deposits.' },
       { q: 'What exclusive tournaments do Gold Members get on Ind Club?', a: 'Gold Members access the monthly ₹25 lakh Ind Club Gold Series — 8 tournaments per month across rummy, Teen Patti and slots that are invisible to Standard members.' },
@@ -1296,7 +1296,7 @@ export const apps: AppData[] = [
       'Partial cash-out on individual legs of an accumulator',
       'Bet builder — combine bet types within a single match',
     ],
-    downloadUrl: 'https://www.mbmbet14.com/?code=UPHMK55JNJ6&t=1782367306',
+    downloadUrl: '/go/mbm-bet',
     faqs: [
       { q: 'What is the MBM Accumulator?', a: 'The MBM Accumulator lets you combine up to 10 bets where all must win for the combined return. But unlike standard accumulators, you can cash out any single leg early if needed.' },
       { q: 'Can I do partial cash-out on MBM Bet?', a: 'Yes. Partial cash-out lets you settle a portion of any open bet — for example, cash out 50% of a cricket bet while letting the other 50% ride to the end of the match.' },
@@ -1317,7 +1317,7 @@ export const apps: AppData[] = [
       'VIP withdrawal — 30-minute guaranteed processing 24/7',
       'Concierge deposit assistance (UPI, NEFT, crypto support)',
     ],
-    downloadUrl: 'https://www.neta1.vip/?code=DR0D36UVVZX&t=1782371532',
+    downloadUrl: '/go/neta-vip',
     faqs: [
       { q: 'How do I qualify for Neta Vip?', a: 'Neta VIP applications are reviewed individually. Minimum requirements include identity verification, a 90-day gaming history, and average monthly deposit of ₹5,000+.' },
       { q: 'What does a Neta Vip account manager do?', a: 'Your dedicated account manager handles any issue personally — withdrawals, bonus queries, technical problems — bypassing all normal support queues with a direct phone/WhatsApp line.' },
@@ -1338,7 +1338,7 @@ export const apps: AppData[] = [
       'VIP-only tournaments across rummy, slots and 777',
       'Priority withdrawal — all requests processed within 15 minutes',
     ],
-    downloadUrl: 'https://yonovipindia.vip/?code=9U8WLAJJSM5&t=1782481304',
+    downloadUrl: '/go/yono-vip',
     faqs: [
       { q: 'How do I become a Yono Vip member?', a: 'Yono Vip status unlocks automatically when your total lifetime deposits across all Yono products reach ₹10,000. No application needed — the status activates instantly.' },
       { q: 'Does Yono Vip status apply to all Yono games?', a: 'Yes. Yono Vip status and all its benefits apply across every Yono product — Yono Rummy, Yono Slots, Yono 777, Yono Games and any new Yono app that launches.' },
@@ -1361,7 +1361,7 @@ export const apps: AppData[] = [
       'Multi-card play — up to 12 bingo cards per game',
       'Daily Housie special with ₹50,000 full house prize',
     ],
-    downloadUrl: 'https://bingo101.buzz/?code=3WFSBEZLPYL&t=1782037952',
+    downloadUrl: '/go/bingo-101',
     faqs: [
       { q: 'What is 90-ball bingo on Bingo 101?', a: '90-ball bingo uses cards with 27 squares and balls numbered 1–90. Prizes pay for 1-line, 2-line and Full House within each game — three chances to win per ticket.' },
       { q: 'What is the auto-daub feature?', a: 'Auto-daub automatically marks called numbers on all your active bingo cards without you needing to tap each one. Essential when playing 6+ cards simultaneously.' },
@@ -1379,7 +1379,7 @@ export const apps: AppData[] = [
       'Real-cash rummy gameplay',
       'Launched 20 October 2026',
     ],
-    downloadUrl: 'https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153',
+    downloadUrl: '/go/vip-rummy',
     faqs: [
       { q: 'When did VIP Rummy launch?', a: 'VIP Rummy launched on 20 October 2026 and is now live. Download it from viprummy6.com.' },
       { q: 'What is the welcome bonus on VIP Rummy?', a: 'No welcome bonus has been independently confirmed yet. Check the app itself for current bonus details.' },
@@ -1398,7 +1398,7 @@ export const apps: AppData[] = [
       'Real-money rummy gameplay',
       'Live since October 30, 2026',
     ],
-    downloadUrl: 'https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810',
+    downloadUrl: '/go/spin-rummy',
     faqs: [
       { q: 'Is Spin Rummy available to download now?', a: 'Yes — Spin Rummy has been live since October 30, 2026. Tap the Download button above to get the current app link.' },
       { q: 'What is the welcome bonus on Spin Rummy?', a: 'No welcome bonus has been independently confirmed. This page will be updated once bonus details are verified.' },

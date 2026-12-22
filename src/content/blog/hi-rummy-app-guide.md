@@ -35,7 +35,7 @@ Confirmed, per the app's own disclosed figures: the rating, download count, bonu
 ## How to download Hi Rummy
 Hi Rummy isn't distributed through the Play Store — that's consistent with how most apps on this network operate. Our sponsored download link below carries a referral code that should apply automatically on install. As with the other figures above, we can't confirm what this code specifically unlocks beyond standard registration — don't assume it guarantees any particular bonus tier until you see it reflected in your account.
 
-<p><a href="https://joinhirummy.top/?code=RX33WPMEYAX&t=1782361457" target="_blank" rel="sponsored noopener noreferrer">Download Hi Rummy (sponsored link)</a></p>
+<p><a href="/go/hi-rummy" target="_blank" rel="sponsored noopener noreferrer">Download Hi Rummy (sponsored link)</a></p>
 
 ## Lookalike and naming risk
 "Rummy" branding spans a large share of the listings in this directory, and fast-payout claims in particular get copied across lookalike apps. Before installing, compare the package name and signing certificate shown on your device against what's documented on the [Hi Rummy app page](/app/hi-rummy) — the same check we recommend for every rummy app here. See our [APK safety checklist](/blog/win-rummy-apk-safety-checklist) for the full process.

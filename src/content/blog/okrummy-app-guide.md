@@ -56,7 +56,7 @@ Put side by side, a pattern starts to look less like coincidence: every app in t
 
 Like most apps catalogued here, OkRUMMY skips the Play Store entirely and ships as a direct APK. The link below is the sponsored one currently live on this site, with a referral code built in that should apply itself once you install:
 
-<p><a href="https://www.okrummy42.com/?code=H2G24LRWC8L&t=1782450801" target="_blank" rel="sponsored noopener noreferrer">Download OkRUMMY (sponsored link)</a></p>
+<p><a href="/go/ok-rummy" target="_blank" rel="sponsored noopener noreferrer">Download OkRUMMY (sponsored link)</a></p>
 
 The page behind that link shows a "Get 100 Bonus" button and nothing else about rake, fees, or game formats. Treat the ₹100 figure as a starting point to confirm, not a guarantee, once you're inside your own account.
 

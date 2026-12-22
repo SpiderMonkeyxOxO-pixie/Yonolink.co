@@ -49,7 +49,7 @@ The app is distributed as a direct download from the platform's own website, not
 
 ## Download 123Rummy
 
-<a href="https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556" target="_blank" rel="noopener noreferrer sponsored">Download 123Rummy here</a>
+<a href="/go/123-rummy" target="_blank" rel="noopener noreferrer sponsored">Download 123Rummy here</a>
 
 To install:
 
