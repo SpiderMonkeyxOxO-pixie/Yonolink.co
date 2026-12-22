@@ -69,7 +69,7 @@ export const apps: AppData[] = [
     ],
     downloadUrl: '/go/winrummy',
     faqs: [
-      { q: 'Is Win Rummy available to download now?', a: 'Yes — Win Rummy launched on July 29, 2026. Tap the Download button above to get the official APK from winrummy10.com.' },
+      { q: 'Is Win Rummy available to download now?', a: 'Yes — Win Rummy launched on July 29, 2026. Tap the Download button above to get the official APK from winrummy43.com.' },
       { q: 'What is the welcome bonus on Win Rummy?', a: 'New users receive a welcome bonus of ₹150–₹500 on their first deposit. Use the latest Win Rummy promo code from the YonoLink Promo Codes page to maximize your bonus.' },
       { q: 'What is the minimum withdrawal on Win Rummy?', a: 'The minimum withdrawal on Win Rummy is ₹100, processed instantly via UPI after your request is approved.' },
     ],
@@ -360,7 +360,7 @@ export const apps: AppData[] = [
   {
     name: 'Jaiho Rummy', slug: 'jaiho-rummy', logo: '/logos/jaiho-rummy.webp', category: 'Rummy',
     tagline: 'Trusted rummy from the Jaiho gaming family — play with confidence',
-    description: 'Jaiho Rummy is part of the established Jaiho gaming ecosystem, trusted by Indian players across rummy, slots, and spin games. Cross-platform wallet means your balance is shared across all Jaiho apps. Points, Deals and Pool rummy are all available.',
+    description: 'Jaiho Rummy is part of the established Jaiho gaming ecosystem, trusted by Indian players across rummy, slots, and spin games. Cross-platform wallet means your balance is shared across all Jaiho apps. Points, Deals and Pool rummy are all available. Jaiho Rummy now shares its referral link with Rush Gala, so the download button opens the Rush Gala download site (rushgala.club).',
     rating: 4.4, downloads: '900K+', size: '34 MB', minDeposit: '₹100', bonus: '₹75 Welcome Bonus',
     features: [
       'Shared wallet across all Jaiho gaming apps',
@@ -368,7 +368,7 @@ export const apps: AppData[] = [
       'Automated cheat detection system',
       'Regular Jaiho loyalty rewards for active players',
     ],
-    downloadUrl: 'https://jaihorummy.vip/?code=3NPSEJRCPZW&t=1782363623',
+    downloadUrl: '/go/rush-gala',
     faqs: [
       { q: 'Does Jaiho Rummy share balance with other Jaiho apps?', a: 'Yes. If you have a Jaiho account, your wallet balance works across Jaiho Rummy, Jaiho Slot, Jaiho Spin and other Jaiho apps — no separate top-up needed.' },
       { q: 'How do I download Jaiho Rummy?', a: 'Visit the Jaiho official website, click Download for Android, install the APK. Your existing Jaiho login works immediately.' },
@@ -486,7 +486,7 @@ export const apps: AppData[] = [
   {
     name: 'Rummy77', slug: 'rummy77', logo: '/logos/rummy77.webp', category: 'Rummy',
     tagline: '77 rummy variants — the widest game selection in Indian rummy',
-    description: 'Rummy77 lives up to its name by offering the widest variety of rummy formats available on any single platform. Beyond the standard Points, Deals and Pool, you\'ll find Gin Rummy, Contract Rummy, Oklahoma Rummy, and 70+ regional Indian variants collected from across the country. A new variant is added every week.',
+    description: 'Rummy77 lives up to its name by offering the widest variety of rummy formats available on any single platform. Beyond the standard Points, Deals and Pool, you\'ll find Gin Rummy, Contract Rummy, Oklahoma Rummy, and 70+ regional Indian variants collected from across the country. A new variant is added every week. Rummy77 now shares its referral link with Maha Games, so the download button opens the Maha Games download site (mahagames49.com).',
     rating: 4.3, downloads: '650K+', size: '36 MB', minDeposit: '₹100', bonus: '₹77 Welcome Bonus',
     features: [
       '77+ rummy variants including regional Indian formats',
@@ -495,7 +495,7 @@ export const apps: AppData[] = [
       'Regional format discovery mode with rules explanation',
       'Special weekly tournament for each featured variant',
     ],
-    downloadUrl: 'https://rummy77r.net/?code=F3VZY2CL5KV&t=1782648996',
+    downloadUrl: '/go/maha-games',
     faqs: [
       { q: 'How many rummy variants does Rummy77 actually have?', a: 'Rummy77 currently has 77+ variants including all standard formats plus regional games from Gujarat, Tamil Nadu, Maharashtra and Bengal. A new variant is added weekly.' },
       { q: 'What is Oklahoma Rummy on Rummy77?', a: 'Oklahoma Rummy is a variant where the top discard card sets the maximum value of the hand you must achieve to win. It adds a strategic layer not found in standard 13-card rummy.' },
@@ -529,7 +529,7 @@ export const apps: AppData[] = [
   {
     name: 'Top Rummy', slug: 'top-rummy', logo: '/logos/top-rummy.webp', category: 'Rummy',
     tagline: 'Leaderboard-driven rummy — climb the ranks and win daily cash prizes',
-    description: 'Top Rummy puts the competitive spirit front and centre. Every cash game earns Top Points, which update the live national leaderboard in real time. Top 10 players on the daily leaderboard split ₹50,000, the weekly top 50 split ₹5 lakh, and the monthly champion wins a guaranteed ₹1 lakh cash prize.',
+    description: 'Top Rummy puts the competitive spirit front and centre. Every cash game earns Top Points, which update the live national leaderboard in real time. Top 10 players on the daily leaderboard split ₹50,000, the weekly top 50 split ₹5 lakh, and the monthly champion wins a guaranteed ₹1 lakh cash prize. Top Rummy now shares its referral link with Spin Rummy, so the download button opens the Spin Rummy download site (spinrummy.cx).',
     rating: 4.6, downloads: '2M+', size: '40 MB', minDeposit: '₹100', bonus: '₹300 Welcome Bonus',
     features: [
       'Live national leaderboard updated in real time',
@@ -538,7 +538,7 @@ export const apps: AppData[] = [
       'Top Rating system tracks your career progression',
       'Hall of Fame with India\'s all-time top rummy winners',
     ],
-    downloadUrl: 'https://www.toprummy.cc/?code=M4G2WX7PAUF&t=1782475234',
+    downloadUrl: '/go/spin-rummy',
     faqs: [
       { q: 'How does the Top Rummy leaderboard work?', a: 'Every rupee you win in cash games earns Top Points. These update the live leaderboard in real time. Daily, weekly and monthly prizes go to top-ranked players.' },
       { q: 'Can beginners win leaderboard prizes on Top Rummy?', a: 'Daily leaderboard prizes are based purely on points earned that day, so a beginner having a lucky day can win daily cash even without high overall ranking.' },
@@ -795,7 +795,7 @@ export const apps: AppData[] = [
   {
     name: 'Jaiho Spin', slug: 'jaiho-spin', logo: '/logos/jaiho-spin.webp', category: 'Spin',
     tagline: 'Jaiho\'s trusted lucky wheel with shared ecosystem rewards',
-    description: 'Jaiho Spin is the spin-and-win component of the Jaiho gaming ecosystem. Winnings from Jaiho Spin flow directly into your shared Jaiho wallet, usable across Jaiho Rummy, Jaiho Slot and Jaiho Arcade. The Jaiho Mega Wheel event runs every Friday evening with a ₹1 lakh guaranteed prize distributed across 1,000 winners.',
+    description: 'Jaiho Spin is the spin-and-win component of the Jaiho gaming ecosystem. Winnings from Jaiho Spin flow directly into your shared Jaiho wallet, usable across Jaiho Rummy, Jaiho Slot and Jaiho Arcade. The Jaiho Mega Wheel event runs every Friday evening with a ₹1 lakh guaranteed prize distributed across 1,000 winners. Jaiho Spin now shares its referral link with Rummy Zip, so the download button opens the Rummy Zip download site (rummyzip7.com).',
     rating: 4.2, downloads: '700K+', size: '21 MB', minDeposit: '₹100', bonus: '₹100 Welcome Bonus',
     features: [
       'Shared Jaiho wallet — winnings usable on all Jaiho apps',
@@ -804,7 +804,7 @@ export const apps: AppData[] = [
       'Cross-app spin missions (complete rummy + spin tasks for bonus)',
       'Spin history synced across all Jaiho devices',
     ],
-    downloadUrl: 'https://18jaihospingames.com/?code=416GL765W3A&t=1782364119',
+    downloadUrl: '/go/rummy-zip',
     faqs: [
       { q: 'Can I use Jaiho Spin winnings in Jaiho Rummy?', a: 'Yes. The shared Jaiho wallet means any winnings from Jaiho Spin are immediately available to use at Jaiho Rummy tables or Jaiho Slot without any transfer steps.' },
       { q: 'When does the Jaiho Mega Wheel run?', a: 'The Jaiho Mega Wheel event runs every Friday at 8 PM IST. All active Jaiho users are automatically entered for free. Depositing ₹100+ that week earns extra entries.' },

@@ -55,7 +55,9 @@ If a genuinely wide rummy-format library is what you're after, Rummy77 is the on
 
 Rummy77 isn't distributed through the Play Store — consistent with how most apps on this network operate. Our sponsored download link below carries a referral code that should apply automatically on install:
 
-<p><a href="https://rummy77r.net/?code=F3VZY2CL5KV&t=1782648996" target="_blank" rel="sponsored noopener noreferrer">Download Rummy77 (sponsored link)</a></p>
+<p><a href="/go/maha-games" target="_blank" rel="nofollow sponsored noopener noreferrer">Download Rummy77 (sponsored link)</a></p>
+
+<p>Rummy77 now shares its referral link with Maha Games, so this button opens the Maha Games download site (mahagames49.com).</p>
 
 The live page behind this link shows a "199rs Cash" headline and a "Get 100 Bonus" button — neither matches the ₹77 figure in our catalog. Don't assume any of the three numbers until your own account confirms what you actually received.
 

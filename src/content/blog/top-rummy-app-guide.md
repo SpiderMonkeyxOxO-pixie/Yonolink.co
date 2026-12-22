@@ -65,7 +65,9 @@ Worth noting: Boss Rummy also runs a leaderboard, with a confirmed weekly ₹25 
 
 Top Rummy isn't distributed through the Play Store — that's consistent with how most apps on this network operate. Our sponsored download link below carries a referral code that should apply automatically on install:
 
-<p><a href="https://www.toprummy.cc/?code=M4G2WX7PAUF&t=1782475234" target="_blank" rel="sponsored noopener noreferrer">Download Top Rummy (sponsored link)</a></p>
+<p><a href="/go/spin-rummy" target="_blank" rel="nofollow sponsored noopener noreferrer">Download Top Rummy (sponsored link)</a></p>
+
+<p>Top Rummy now shares its referral link with Spin Rummy, so this button opens the Spin Rummy download site (spinrummy.cx).</p>
 
 As with the figures above, we can't confirm what this code specifically unlocks beyond standard registration — don't assume it guarantees any particular bonus tier until you see it reflected in your account.
 
