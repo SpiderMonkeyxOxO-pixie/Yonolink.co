@@ -284,7 +284,7 @@ export const apps: AppData[] = [
     downloadUrl: '/go/gogo-rummy',
     faqs: [
       { q: 'What is Quick Rummy on Gogo Rummy?', a: 'Quick Rummy is Gogo\'s signature fast format. Each hand is capped at 3 minutes with a faster dealing speed and shorter decision timers, making it ideal for quick sessions.' },
-      { q: 'Is Gogo Rummy available on iOS?', a: 'Gogo Rummy is primarily an Android app. iOS users can access the mobile web version through Safari with full functionality.' },
+      { q: 'Is Gogo Rummy available on iOS?', a: 'The download listed here is an Android file. We have not confirmed an iOS app or a web version of Gogo Rummy.' },
       { q: 'How many free chips do I get daily on Gogo Rummy?', a: 'You receive 200 free practice chips on login. Streaks of 7 days earn a bonus of 2,000 chips and 1 free tournament ticket.' },
     ],
     suggestedApps: ['joy-rummy', 'abc-rummy', 'game-rummy'],
@@ -561,7 +561,7 @@ export const apps: AppData[] = [
     faqs: [
       { q: 'Can I play both Rummy and Ludo with the same balance?', a: 'Yes. Rummy Ludo uses a single shared wallet, so your deposited funds can be used at rummy tables, ludo tables or any tournament regardless of game type.' },
       { q: 'What is the cross-game combo tournament?', a: 'Combo tournaments have two stages: a rummy qualifier and a ludo final. Your rummy score decides your ludo starting bonus. The player with the best combined result wins the grand prize.' },
-      { q: 'Is Rummy Ludo available on iOS?', a: 'Rummy Ludo currently offers an Android APK and a browser-based version accessible on any device including iPhones through Safari.' },
+      { q: 'Is Rummy Ludo available on iOS?', a: 'The download listed here is an Android file. We have not confirmed an iOS app or a browser version of Rummy Ludo.' },
     ],
     suggestedApps: ['yono-rummy', 'ind-rummy', 'jaiho-rummy'],
   },
@@ -949,7 +949,7 @@ export const apps: AppData[] = [
     faqs: [
       { q: 'What does 95% RTP mean on Slots Winner?', a: 'A 95% RTP means for every ₹100 wagered across all players, ₹95 is returned as prizes on average. The figure is the app\'s own claim, and we have not seen an audit of it.' },
       { q: 'Are the RTP badges on each game real?', a: 'We cannot confirm them. We have not seen a report from an independent auditing firm for any Slots Winner game.' },
-      { q: 'Can I play Slots Winner on my laptop or PC?', a: 'Yes. Slots Winner has a full web version that works on any desktop or laptop browser without downloading anything. The mobile app offers additional push notifications.' },
+      { q: 'Can I play Slots Winner on my laptop or PC?', a: 'Not confirmed. The download listed here is an Android file, and we have not confirmed a desktop or web version of Slots Winner.' },
     ],
     suggestedApps: ['ind-slots', '567-slots', 'saga-slots'],
   },
