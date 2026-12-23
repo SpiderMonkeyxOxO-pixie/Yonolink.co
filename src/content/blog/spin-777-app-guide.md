@@ -67,9 +67,9 @@ As with the bonus and jackpot figures above, we can't confirm what this code spe
 5. After installing, confirm the welcome bonus, jackpot terms, and VIP club entry rules actually shown in your account — not just the figures quoted above.
 6. Turn the install-from-unknown-sources permission off again once done.
 
-## What to check before you deposit
+## Terms we could not confirm
 
-Confirm the ₹175 welcome bonus terms, the real entry rules for the 777 Mega Jackpot and daily lucky number draw, and the 777 VIP club's enrollment threshold inside your own account after registering, not before. Visit our [Promo Codes page](/blog/yono-promo-codes-guide) for the current welcome code and enter it in the Wallet section to claim it.
+Confirm the ₹175 welcome bonus terms, the real entry rules for the 777 Mega Jackpot and daily lucky number draw, and the 777 VIP club's enrollment threshold inside your own account after registering, not before.
 
 ## Staying in control
 
@@ -77,7 +77,7 @@ Pick a spending limit before you start, independent of the jackpot figure or bon
 
 ## Final word
 
-A 4.3 rating and a 1M+ download count are marketing figures, not a safety review. Confirm the source, check the file, and verify the real jackpot, bonus, and VIP terms inside your own account before you deposit anything.
+A 4.3 rating and a 1M+ download count are marketing figures, not a safety review. Confirm the source, check the file, and verify the real jackpot, bonus, and VIP terms inside your own account.
 
 ## Frequently Asked Questions
 
@@ -85,7 +85,7 @@ A 4.3 rating and a 1M+ download count are marketing figures, not a safety review
 Landing three 7 symbols across the three linked wheels triggers the 777 Mega Jackpot — a guaranteed minimum of ₹77,777, and growing. Per the app's own figures, it triggers on average once every 7,000 spins.
 
 ### What is the Spin 777 welcome bonus?
-New users receive a ₹175 welcome bonus on their first deposit of ₹100 or more. Visit our [Promo Codes page](/blog/yono-promo-codes-guide) for the current welcome code and enter it in the Wallet section to claim it.
+The app's own listing gives a ₹175 welcome bonus for new users. We have not checked it.
 
 ### How do I join the 777 VIP club?
 The 777 VIP Club auto-enrolls players who complete 77 spins per week. VIP members get access to a higher-value private wheel with prizes listed up to ₹7,777 per spin.

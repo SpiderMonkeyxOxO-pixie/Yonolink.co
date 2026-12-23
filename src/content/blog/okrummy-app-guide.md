@@ -73,7 +73,7 @@ Because "OK Rummy" reads as a generic, friendly phrase rather than a distinctive
 5. After it's installed, look inside the app itself for the rake breakdown, the fee policy, and the three rummy formats the catalog mentions — none of the three turned up on the page we checked.
 6. Switch off unknown-sources installation again once you're finished.
 
-## What to check before you deposit
+## Terms we could not confirm
 
 Confirm the real welcome bonus terms inside your own account after registering, even though the headline number matched our catalog this time. If a visible rake percentage and a genuine no-fee structure are the reason you'd pick OkRUMMY over another app, look for that breakdown inside the app itself, since it isn't on the page that brought you here. Check our [Promo Codes page](/blog/yono-promo-codes-guide) for whatever welcome code is currently active.
 

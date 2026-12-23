@@ -74,7 +74,7 @@ Naming an app directly after a number makes that number easy for a copycat to re
 5. Once it's installed, check for Gin Rummy, Contract Rummy, Oklahoma Rummy and the rest of the claimed 77-variant library inside the app itself — the brand name alone isn't proof.
 6. Switch "install from unknown sources" back off when you're done.
 
-## What to check before you deposit
+## Terms we could not confirm
 
 Confirm the actual welcome bonus amount inside your own account after registering — the live page we checked gave two different figures, and neither matched our catalog's ₹77. If the 77-variant claim matters to your decision to play, look for a visible list of formats inside the app itself, not just the number in the brand name. Visit our [Promo Codes page](/blog/yono-promo-codes-guide) for any current welcome code.
 
@@ -94,7 +94,7 @@ That's the claim in our catalog data — Gin Rummy, Contract Rummy, Oklahoma Rum
 
 ### What is the Rummy77 welcome bonus?
 
-Our catalog lists ₹77. The live page behind the current sponsored link shows two different figures instead — a "199rs Cash" headline and a "Get 100 Bonus" button — neither of which matches the catalog amount. Confirm the real figure inside your own account before depositing.
+Our catalog lists ₹77. The live page behind the current sponsored link shows two different figures instead — a "199rs Cash" headline and a "Get 100 Bonus" button — neither of which matches the catalog amount. We have not confirmed the real figure.
 
 ### Is Rummy77 actually a rummy-only app?
 

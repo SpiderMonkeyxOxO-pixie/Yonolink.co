@@ -162,7 +162,6 @@ There is no rule against using both. Many players maintain accounts on one Slots
 
 **Set a session budget before you start.** Decide on a fixed amount to play with in a session and stop when it is used, regardless of whether you are winning or losing. This is the single most effective way to manage your play.
 
-**Claim your welcome bonus before your first deposit.** Visit the [promo codes page](/promo-codes) for an active welcome code for your chosen app. Enter it at the deposit stage — after depositing, the opportunity is gone.
 
 **Start at the minimum bet.** Most apps allow you to adjust your bet size per round. Starting at the minimum gives you more rounds per deposit, which improves your chance of hitting a bonus round before your balance runs out.
 
@@ -205,7 +204,7 @@ Yono Slots apps use random outcome systems for reel and wheel results. As with a
 Minimum bet amounts vary by platform. Most Spin apps allow bets starting from ₹1 to ₹10 per round. Check the in-app game lobby for the stake range on your chosen platform.
 
 **Can I win real money on Yono Slots?**
-Yes. All 13 Slots apps support real-money play with UPI deposits and withdrawals. Winnings are credited to your in-app wallet and can be withdrawn to your UPI ID.
+Online money games, slots included, have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. Slot results are random, so no app can promise winnings.
 
 **Which Spin app gives the best daily bonus?**
 [Spin Gold](/app/spin-gold) and [Spin 777](/app/spin-777) consistently offer the most competitive daily bonus structures in the Spin category. Check the [promo codes page](/promo-codes) for today's active codes across both platforms.
@@ -221,8 +220,6 @@ Open the Wallet section in your app, select Withdraw, enter your UPI ID and the 
 ## Final Thoughts
 
 With 13 Slots apps and 7 Spin apps available across the Yono ecosystem, there is enough variety to suit every type of player. [Yono Slots](/app/yono-slots) and [Spin 777](/app/spin-777) are the strongest starting points in their respective categories. For jackpot-focused play, [789 Jackpot](/app/789-jackpot) stands out. For consistent daily bonuses, [Slots Winner](/app/slots-winner) and [Spin Gold](/app/spin-gold) are worth exploring alongside your primary app.
-
-Download the APK, claim your welcome bonus, and start with the minimum stake while you get a feel for the platform.
 
 - [Browse all 20 Slots and Spin apps](/games)
 - [Get today's Slots and Spin promo codes](/promo-codes)

@@ -59,9 +59,9 @@ After installing, turn off "install from unknown sources" again.
 
 ---
 
-## Money checks before you deposit
+## Money terms shown at launch
 
-At launch the minimum deposit was about ₹50–₹100 and the minimum withdrawal ₹100, with UPI, Paytm and BHIM shown as payment methods and a welcome bonus shown in a ₹50–₹500 range. Read the amounts and the bonus terms inside the app before you add anything, and pay only through the app's own payment screen. Promo codes are released daily, so see our [promo codes page](/promo-codes) for today's status, and read [our promo codes guide](/blog/yono-promo-codes-guide) for how to check a code.
+At launch the minimum deposit was about ₹50–₹100 and the minimum withdrawal ₹100, with UPI, Paytm and BHIM shown as payment methods and a welcome bonus shown in a ₹50–₹500 range. These are launch figures, and we have not rechecked them. If anyone asks you to pay outside the app's own payment screen, treat it as a scam.
 
 ---
 
@@ -91,7 +91,7 @@ The Jaiho family has several apps listed here with their own details, for exampl
 
 ## Legal and safety context
 
-India's 2026 rules, in force since 1 May 2026, distinguish prohibited online money games from permissible social games, and an app that takes deposits and pays withdrawals raises that question. A download link is not permission to play. Set a spending limit before you start.
+Since 1 May 2026, online money games, whether based on skill or chance, are prohibited across India under the Promotion and Regulation of Online Gaming Act, 2025. An app that takes deposits and pays out cash falls under that prohibition. A download link is not permission to play.
 
 ---
 
@@ -113,7 +113,7 @@ The sponsored link above is the only route we know of. It is not an official sto
 
 ### Is the Jaiho Play APK safe?
 
-We cannot say. Safety depends on the specific file and what it asks for, so run the checks above before you deposit anything.
+We cannot say. Safety depends on the specific file and what it asks for, so run the checks above before you install it.
 
 ### What version is Jaiho Play?
 

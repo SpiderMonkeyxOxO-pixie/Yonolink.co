@@ -72,7 +72,7 @@ Stick to the link on this page. Copies of "Rush Gala APK" floating around other 
 
 Rush Gala doesn't quote a single welcome-bonus number. New accounts are assigned somewhere in the Rs.50 to Rs.500 range at signup, and which end of that range you land on appears to come down to chance rather than anything you control during registration. That randomness is worth flagging up front: if you see someone online quoting a flat "Rs.500 bonus," they may just have gotten lucky, not a figure the operator guarantees to everyone.
 
-Minimum deposit sits at Rs.50-100, which is low enough that you can test the app without putting much on the table. Minimum withdrawal is Rs.100. All three figures come straight from how the operator itself lists them, not from independent verification, so treat them as a starting point rather than a guarantee, and check the in-app terms before you deposit anything.
+The listed minimum deposit is Rs.50-100. Minimum withdrawal is Rs.100. All three figures come straight from how the operator itself lists them, not from independent verification, so treat them as a starting point rather than a guarantee.
 
 ---
 
@@ -111,7 +111,7 @@ A fresh launch is exactly when it pays to slow down for a minute before installi
 
 1. **Verify the source** — use the link on this page rather than a forwarded link or a third-party APK mirror
 2. **Check permissions** — look at what the app actually asks for during install and decide whether it's reasonable for a gaming app
-3. **Read the terms** — minimum withdrawal, any wagering requirements, and KYC steps are worth knowing before you deposit
+3. **Read the terms** — minimum withdrawal, any wagering requirements, and KYC steps are set in the app's own terms
 4. **Compare the package name** — once we're able to confirm Rush Gala's verified package name and signer details, we'll add them here so you can cross-check against what's on your device
 
 The same checklist applies to any newly launched app in this network — our [Win Rummy safety checklist](/blog/win-rummy-apk-safety-checklist) covers the reasoning behind each step in more depth.

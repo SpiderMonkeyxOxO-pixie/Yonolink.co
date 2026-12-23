@@ -57,11 +57,10 @@ export const apps: AppData[] = [
 
   {
     name: 'Win Rummy', slug: 'win-rummy', logo: '/logos/win-rummy.png', category: 'Rummy',
-    tagline: 'Win Rummy — now live July 29 2026 with ₹150–₹500 welcome bonus on first deposit',
-    description: 'Win Rummy is a real-cash rummy platform that launched on July 29, 2026. Designed for competitive Indian rummy players, it offers 13-card rummy in Points, Deals and Pool formats with a welcome bonus of ₹150–₹500 on first deposit and a minimum withdrawal of just ₹100 via UPI. Daily promo codes are published on YonoLink.co three times a day.',
+    tagline: 'Win Rummy — rummy app, live since 29 July 2026',
+    description: 'Win Rummy is a real-cash rummy platform that launched on July 29, 2026. It lists 13-card rummy in Points, Deals and Pool formats.',
     rating: 4.5, downloads: 'New', size: 'New', minDeposit: '₹100', bonus: '₹500 Welcome Bonus',
     features: [
-      'Welcome bonus ₹150–₹500 on first deposit',
       'Minimum withdrawal of ₹100 via UPI',
       '13-card rummy — Points, Deals and Pool formats',
       'Instant UPI deposits and withdrawals',
@@ -70,7 +69,7 @@ export const apps: AppData[] = [
     downloadUrl: '/go/winrummy',
     faqs: [
       { q: 'Is Win Rummy available to download now?', a: 'Yes — Win Rummy launched on July 29, 2026. Tap the Download button above to get the official APK from winrummy43.com.' },
-      { q: 'What is the welcome bonus on Win Rummy?', a: 'New users receive a welcome bonus of ₹150–₹500 on their first deposit. Use the latest Win Rummy promo code from the YonoLink Promo Codes page to maximize your bonus.' },
+      { q: 'What is the welcome bonus on Win Rummy?', a: 'This listing records ₹150–₹500 for new users. We have not confirmed the current figure or its terms.' },
       { q: 'What is the minimum withdrawal on Win Rummy?', a: 'The minimum withdrawal on Win Rummy is ₹100, processed instantly via UPI after your request is approved.' },
     ],
     suggestedApps: ['yono-rummy', 'max-rummy', 'boss-rummy'],
@@ -93,7 +92,6 @@ export const apps: AppData[] = [
     faqs: [
       { q: 'Can I use promo codes in Yono 777?', a: 'Yes. All Yono promo codes apply to Yono 777 via the Wallet → Promo Code section. The balance is credited to your shared Yono wallet instantly.' },
       { q: 'What are 777 specialty games on Yono 777?', a: 'These are Yono-exclusive games with 777 themes — Golden 777 Roulette, Triple 7 Baccarat, and 777 Crash — not found on any other platform.' },
-      { q: 'How do I access the VIP tables on Yono 777?', a: 'VIP table access unlocks automatically when you deposit ₹5,000 or more in any single session. The VIP tab appears in your lobby immediately after qualifying.' },
     ],
     suggestedApps: ['yono-slots', 'yono-games', '777game'],
     relatedPost: 'yono-777-app-download-guide',
@@ -101,11 +99,10 @@ export const apps: AppData[] = [
 
   {
     name: 'Dhan Game', slug: 'dhan-game', logo: '/logos/dhan-game.webp', category: 'Slots',
-    tagline: 'India\'s newest slots platform — launched July 23 2026 with ₹175 welcome bonus',
-    description: 'Dhan Game is India\'s newest real-cash slots platform, launched on July 23 2026. Built exclusively for Android players in India, it delivers premium slot machine gameplay with verified high-RTP games, a welcome bonus of ₹80–₹175 on your first deposit, and instant UPI withdrawals from just ₹100. Grab a daily promo code from YonoLink.co to maximize your first-deposit bonus.',
+    tagline: 'Slots app, launched 23 July 2026',
+    description: 'Dhan Game is India\'s newest real-cash slots platform, launched on July 23 2026. Built exclusively for Android players in India, it lists slot games and UPI withdrawals. We have not checked its return rates or bonus terms.',
     rating: 4.5, downloads: 'New', size: '45 MB', minDeposit: '₹100', bonus: '₹175 Welcome Bonus',
     features: [
-      'Welcome bonus ₹80–₹175 on first deposit',
       'Minimum withdrawal of just ₹100',
       'Premium slot machine games with high RTP',
       'Instant UPI deposits and withdrawals',
@@ -113,8 +110,8 @@ export const apps: AppData[] = [
     ],
     downloadUrl: 'https://dhanwinplay.com/?code=L2VRQRRF2UK&t=1784778249',
     faqs: [
-      { q: 'When does Dhan Game launch?', a: 'Dhan Game launches on July 23, 2026 at 8:00 AM IST. Register early to claim the launch-day welcome bonus of ₹80–₹175 on your first deposit.' },
-      { q: 'What is the welcome bonus on Dhan Game?', a: 'New users receive a welcome bonus of ₹80–₹175 on their first deposit. Visit our Promo Codes page for the latest Dhan Game launch code.' },
+      { q: 'When did Dhan Game launch?', a: 'Dhan Game launched on July 23, 2026 at 8:00 AM IST.' },
+      { q: 'What is the welcome bonus on Dhan Game?', a: 'Dhan Game listed ₹80–₹175 for new users at launch. We have not confirmed what it offers now.' },
       { q: 'What is the minimum withdrawal on Dhan Game?', a: 'The minimum withdrawal on Dhan Game is ₹100, processed via UPI instantly after your request is approved.' },
     ],
     suggestedApps: ['yono-slots', 'yono-777', 'slots-winner'],
@@ -137,7 +134,7 @@ export const apps: AppData[] = [
     faqs: [
       { q: 'What makes Max Rummy different from other rummy apps?', a: 'Max Rummy offers the largest daily guaranteed prize pools in the Yono ecosystem — up to ₹5 lakh per day — combined with multi-table support that lets experienced players run up to 4 simultaneous games.' },
       { q: 'How do I download Max Rummy on Android?', a: 'Tap the Download button on this page to get the Max Rummy APK. Enable Unknown Sources in your Android settings, open the downloaded file, and install. The whole process takes under 2 minutes.' },
-      { q: 'Can I claim the welcome bonus as a new user?', a: 'Yes. Register a new account on Max Rummy, make your first deposit of ₹100 or more, and enter your welcome code (from our Promo Codes page) in the Wallet section to claim your ₹500 welcome bonus instantly.' },
+      { q: 'Does Max Rummy have a welcome bonus?', a: 'This listing records ₹500. That is the app\'s own figure; we have not checked it or its terms.' },
     ],
     suggestedApps: ['boss-rummy', 'top-rummy', 'yono-rummy'],
   },
@@ -224,7 +221,7 @@ export const apps: AppData[] = [
     faqs: [
       { q: 'Is ABC Rummy suitable for first-time players?', a: 'Absolutely. ABC Rummy was built for beginners — the tutorial mode and guided play feature make it easy to learn the rules in under 15 minutes.' },
       { q: 'How do I install ABC Rummy on my phone?', a: 'Download the APK from the official website, enable "Install from unknown sources" in your phone settings, and tap the downloaded file to install.' },
-      { q: 'What is the minimum deposit on ABC Rummy?', a: 'The minimum deposit is ₹100. New users also get a ₹75 welcome bonus on their first deposit.' },
+      { q: 'What is the minimum deposit on ABC Rummy?', a: 'The listed minimum deposit is ₹100. We have not checked it inside the app.' },
     ],
     suggestedApps: ['joy-rummy', 'love-rummy', 'gogo-rummy'],
   },
@@ -359,22 +356,23 @@ export const apps: AppData[] = [
 
   {
     name: 'Jaiho Rummy', slug: 'jaiho-rummy', logo: '/logos/jaiho-rummy.webp', category: 'Rummy',
-    tagline: 'Trusted rummy from the Jaiho gaming family — play with confidence',
-    description: 'Jaiho Rummy is part of the established Jaiho gaming ecosystem, trusted by Indian players across rummy, slots, and spin games. Cross-platform wallet means your balance is shared across all Jaiho apps. Points, Deals and Pool rummy are all available. Jaiho Rummy now shares its referral link with Rush Gala, so the download button opens the Rush Gala download site (rushgala.club).',
-    rating: 4.4, downloads: '900K+', size: '34 MB', minDeposit: '₹100', bonus: '₹75 Welcome Bonus',
+    tagline: 'Jaiho-family rummy listing whose download button opens Rush Gala',
+    description: 'Jaiho Rummy is a rummy app listed under the Jaiho name. Since 22 December 2026 it shares its referral link with Rush Gala, so the download button on this page opens the Rush Gala download site (rushgala.club), not a separate Jaiho Rummy site. We have not confirmed whether a Jaiho Rummy account works in the app you get from that link, which rummy formats it offers today, or any bonus or deposit terms.',
+    rating: 4.4, downloads: '900K+', size: 'Not yet confirmed', minDeposit: 'Not yet confirmed', bonus: 'Not yet confirmed',
     features: [
-      'Shared wallet across all Jaiho gaming apps',
-      'Points, Deals and Pool rummy formats',
-      'Automated cheat detection system',
-      'Regular Jaiho loyalty rewards for active players',
+      'Listed under the Jaiho family name',
+      'Download button opens the Rush Gala site (rushgala.club), a shared referral link',
+      'Rummy formats, bonus and deposit terms: not yet confirmed',
     ],
     downloadUrl: '/go/rush-gala',
+    linkNote: 'Link note, 22 December 2026: Jaiho Rummy now shares its referral link with Rush Gala, so this button opens rushgala.club. Do not assume a Jaiho Rummy account or balance carries over.',
     faqs: [
-      { q: 'Does Jaiho Rummy share balance with other Jaiho apps?', a: 'Yes. If you have a Jaiho account, your wallet balance works across Jaiho Rummy, Jaiho Slot, Jaiho Spin and other Jaiho apps — no separate top-up needed.' },
-      { q: 'How do I download Jaiho Rummy?', a: 'Visit the Jaiho official website, click Download for Android, install the APK. Your existing Jaiho login works immediately.' },
+      { q: 'Why does the Jaiho Rummy button open Rush Gala?', a: 'Jaiho Rummy shares its referral link with Rush Gala, so the button goes to the Rush Gala download site at rushgala.club. We have not been given a reason for the shared link.' },
+      { q: 'Is Jaiho Rummy the same app as Rush Gala?', a: 'We have not confirmed that. This directory lists the two names separately, and the shared download link is the only connection we can confirm.' },
       { q: 'Is Jaiho Rummy safe?', a: 'We cannot confirm it. YonoLink.co has not tested Jaiho Rummy\'s encryption, KYC checks or transaction monitoring. Online money games are also prohibited in India since 1 May 2026.' },
     ],
-    suggestedApps: ['jaiho-arcade', 'jaiho-spin', 'jaiho-slot'],
+    suggestedApps: ['rush-gala', 'jaiho-spin', 'jaiho-slot'],
+    relatedPost: 'jaiho-rummy-app-guide',
   },
 
   {
@@ -485,23 +483,23 @@ export const apps: AppData[] = [
 
   {
     name: 'Rummy77', slug: 'rummy77', logo: '/logos/rummy77.webp', category: 'Rummy',
-    tagline: '77 rummy variants — the widest game selection in Indian rummy',
-    description: 'Rummy77 lives up to its name by offering the widest variety of rummy formats available on any single platform. Beyond the standard Points, Deals and Pool, you\'ll find Gin Rummy, Contract Rummy, Oklahoma Rummy, and 70+ regional Indian variants collected from across the country. A new variant is added every week. Rummy77 now shares its referral link with Maha Games, so the download button opens the Maha Games download site (mahagames49.com).',
-    rating: 4.3, downloads: '650K+', size: '36 MB', minDeposit: '₹100', bonus: '₹77 Welcome Bonus',
+    tagline: 'Rummy app; its referral link now opens Maha Games',
+    description: 'Rummy77 is a rummy app listed in this directory. From 22 December 2026 its referral link is the same one Maha Games uses, and the download button opens mahagames49.com. The name suggests 77 rummy variants; we could not confirm how many the app offers, so no number is quoted here. Our Rummy77 guide records what we saw on its live page.',
+    rating: 4.3, downloads: '650K+', size: 'Not yet confirmed', minDeposit: 'Not yet confirmed', bonus: 'Not yet confirmed',
     features: [
-      '77+ rummy variants including regional Indian formats',
-      'New variant added every week by the Rummy77 team',
-      'Gin Rummy, Oklahoma Rummy and Contract Rummy included',
-      'Regional format discovery mode with rules explanation',
-      'Special weekly tournament for each featured variant',
+      'Rummy-category app',
+      'Download button opens the Maha Games site (mahagames49.com), a shared referral link',
+      'Number of rummy variants: not confirmed',
     ],
     downloadUrl: '/go/maha-games',
+    linkNote: 'Link note, 22 December 2026: the Rummy77 button and the Maha Games button now use one referral link, which opens mahagames49.com.',
     faqs: [
-      { q: 'How many rummy variants does Rummy77 actually have?', a: 'Rummy77 currently has 77+ variants including all standard formats plus regional games from Gujarat, Tamil Nadu, Maharashtra and Bengal. A new variant is added weekly.' },
-      { q: 'What is Oklahoma Rummy on Rummy77?', a: 'Oklahoma Rummy is a variant where the top discard card sets the maximum value of the hand you must achieve to win. It adds a strategic layer not found in standard 13-card rummy.' },
-      { q: 'Is Rummy77 available offline?', a: 'Rummy77 requires an internet connection since all games are live multiplayer. However, the app works on 2G with minimal data use (under 5 MB per hour).' },
+      { q: 'Why does the Rummy77 button open Maha Games?', a: 'Since 22 December the Rummy77 listing uses the same referral link as Maha Games. That link opens mahagames49.com. We do not know why the operators set it up this way.' },
+      { q: 'How many rummy variants does Rummy77 have?', a: 'We could not confirm a number. Earlier listings claimed 77 or more, but we found no source for that count.' },
+      { q: 'Is Rummy77 safe?', a: 'We have not reviewed it. Check the file and the permissions it asks for before installing anything. Online money games are also prohibited in India since 1 May 2026.' },
     ],
-    suggestedApps: ['rummy888', 'ind-rummy', 'top-rummy'],
+    suggestedApps: ['maha-games', 'rummy888', 'ind-rummy'],
+    relatedPost: 'rummy77-app-guide',
   },
 
   {
@@ -521,30 +519,30 @@ export const apps: AppData[] = [
     faqs: [
       { q: 'What is the Rummy888 jackpot?', a: 'The 888 Jackpot Pool collects 0.5% of every hand\'s rake and pays it in full to any player who wins with a 13-card Pure Sequence. It can reach ₹10 lakh+ before triggering.' },
       { q: 'How do I qualify for the 8x multiplier tournament?', a: 'The 8x tournament runs on the 8th of every month. Entry is ₹88 and it features an 8x prize multiplier on the normal table win structure.' },
-      { q: 'What is the Rummy888 welcome bonus?', a: 'New users get a ₹150 welcome bonus on their first deposit of ₹100 or more. Visit our Promo Codes page for the current code and enter it in the Wallet section to claim it instantly.' },
+      { q: 'What is the Rummy888 welcome bonus?', a: 'Rummy888\'s listing gives ₹150 for new users. We have not checked the figure or its terms in the app.' },
     ],
     suggestedApps: ['rummy77', 'rumble-rummy', 'yono-rummy'],
   },
 
   {
     name: 'Top Rummy', slug: 'top-rummy', logo: '/logos/top-rummy.webp', category: 'Rummy',
-    tagline: 'Leaderboard-driven rummy — climb the ranks and win daily cash prizes',
-    description: 'Top Rummy puts the competitive spirit front and centre. Every cash game earns Top Points, which update the live national leaderboard in real time. Top 10 players on the daily leaderboard split ₹50,000, the weekly top 50 split ₹5 lakh, and the monthly champion wins a guaranteed ₹1 lakh cash prize. Top Rummy now shares its referral link with Spin Rummy, so the download button opens the Spin Rummy download site (spinrummy.cx).',
-    rating: 4.6, downloads: '2M+', size: '40 MB', minDeposit: '₹100', bonus: '₹300 Welcome Bonus',
+    tagline: 'Rummy app sharing a download link with Spin Rummy',
+    description: 'Top Rummy is a rummy app listed in this directory. Its download button opens spinrummy.cx, the Spin Rummy download site, because the two have shared a referral link since 22 December 2026. Spin Rummy has its own listing here. Earlier versions of this listing described a player leaderboard with daily, weekly and monthly cash prizes. We found no source for those figures and have removed them.',
+    rating: 4.6, downloads: '2M+', size: 'Not yet confirmed', minDeposit: 'Not yet confirmed', bonus: 'Not yet confirmed',
     features: [
-      'Live national leaderboard updated in real time',
-      'Daily top 10 players split ₹50,000 cash',
-      'Monthly champion earns guaranteed ₹1 lakh prize',
-      'Top Rating system tracks your career progression',
-      'Hall of Fame with India\'s all-time top rummy winners',
+      'Rummy-category app',
+      'Download button opens the Spin Rummy site (spinrummy.cx), a shared referral link',
+      'Leaderboard rules and prize amounts: not confirmed',
     ],
     downloadUrl: '/go/spin-rummy',
+    linkNote: 'Link note, 22 December 2026: Top Rummy\'s button opens spinrummy.cx, the Spin Rummy download site, since the two now share a referral link.',
     faqs: [
-      { q: 'How does the Top Rummy leaderboard work?', a: 'Every rupee you win in cash games earns Top Points. These update the live leaderboard in real time. Daily, weekly and monthly prizes go to top-ranked players.' },
-      { q: 'Can beginners win leaderboard prizes on Top Rummy?', a: 'Daily leaderboard prizes are based purely on points earned that day, so a beginner having a lucky day can win daily cash even without high overall ranking.' },
-      { q: 'How do I download Top Rummy on Android?', a: 'Visit the Top Rummy website, download the APK, enable Unknown Sources in Android Security settings, and install. The app is 40 MB and works on Android 5.0+.' },
+      { q: 'Why does the Top Rummy button open Spin Rummy?', a: 'Its referral link is now the one Spin Rummy uses, which opens spinrummy.cx. Nobody has told us the reason.' },
+      { q: 'Is Top Rummy the same app as Spin Rummy?', a: 'We have not confirmed that. Both names have their own listing in this directory, and the shared download link is the only connection we can confirm.' },
+      { q: 'Does Top Rummy pay leaderboard prizes?', a: 'We could not confirm any leaderboard or prize amount, so this page no longer quotes one.' },
     ],
-    suggestedApps: ['boss-rummy', 'hi-rummy', 'yono-rummy'],
+    suggestedApps: ['spin-rummy', 'boss-rummy', 'hi-rummy'],
+    relatedPost: 'top-rummy-app-guide',
   },
 
   {
@@ -723,7 +721,7 @@ export const apps: AppData[] = [
     downloadUrl: 'https://spin777-t.com/?code=YLWAEF9UZ9W&t=1782473441',
     faqs: [
       { q: 'What is the Spin 777 Mega Jackpot?', a: 'Landing three 7 symbols across the three linked wheels triggers the 777 Mega Jackpot — minimum ₹77,777, and growing. It triggers on average once every 7,000 spins.' },
-      { q: 'What is the Spin 777 welcome bonus?', a: 'New users receive a ₹175 welcome bonus on their first deposit of ₹100 or more. Visit our Promo Codes page for the current welcome code and enter it in the Wallet section to claim it.' },
+      { q: 'What is the Spin 777 welcome bonus?', a: 'Spin 777 lists ₹175 for new users. That figure is the app\'s own, not one we have checked.' },
       { q: 'How do I join the 777 VIP club?', a: 'The 777 VIP Club auto-enrolls players who complete 77 spins per week. VIP members get access to a higher-value private wheel with prizes up to ₹7,777 per spin.' },
     ],
     suggestedApps: ['spin-gold', 'spin-winner', 'yes-spin'],
@@ -766,7 +764,6 @@ export const apps: AppData[] = [
     faqs: [
       { q: 'Is the 70% win rate on Spin Winner accurate?', a: 'We cannot confirm it. The 70% figure is the app\'s own claim, and we have not seen an independent audit of the wheel.' },
       { q: 'What is Accumulator Mode on Spin Winner?', a: 'Instead of spinning one at a time, Accumulator Mode saves your daily free spins and combines them into a single high-value spin with a boosted prize pool.' },
-      { q: 'How do I refer friends on Spin Winner?', a: 'Share your unique referral link from Profile → Refer & Earn. You earn ₹50 for each friend who makes their first deposit and completes 10 spins.' },
     ],
     suggestedApps: ['spin-777', 'slot-spin'],
   },
@@ -794,21 +791,20 @@ export const apps: AppData[] = [
 
   {
     name: 'Jaiho Spin', slug: 'jaiho-spin', logo: '/logos/jaiho-spin.webp', category: 'Spin',
-    tagline: 'Jaiho\'s trusted lucky wheel with shared ecosystem rewards',
-    description: 'Jaiho Spin is the spin-and-win component of the Jaiho gaming ecosystem. Winnings from Jaiho Spin flow directly into your shared Jaiho wallet, usable across Jaiho Rummy, Jaiho Slot and Jaiho Arcade. The Jaiho Mega Wheel event runs every Friday evening with a ₹1 lakh guaranteed prize distributed across 1,000 winners. Jaiho Spin now shares its referral link with Rummy Zip, so the download button opens the Rummy Zip download site (rummyzip7.com).',
-    rating: 4.2, downloads: '700K+', size: '21 MB', minDeposit: '₹100', bonus: '₹100 Welcome Bonus',
+    tagline: 'Spin-wheel app from the Jaiho family; link now shared with Rummy Zip',
+    description: 'Jaiho Spin is a spin-wheel app listed under the Jaiho name. Its download button now leads to rummyzip7.com, the Rummy Zip download site: since 22 December 2026 the two names share a referral link. Rummy Zip has no listing of its own in this directory yet. Which games that download contains, whether a Jaiho account works there, and any prize event or bonus under either name are all unconfirmed.',
+    rating: 4.2, downloads: '700K+', size: 'Not yet confirmed', minDeposit: 'Not yet confirmed', bonus: 'Not yet confirmed',
     features: [
-      'Shared Jaiho wallet — winnings usable on all Jaiho apps',
-      'Friday Mega Wheel: ₹1 lakh prize, 1,000 winners guaranteed',
-      'Jaiho loyalty points earned on every spin',
-      'Cross-app spin missions (complete rummy + spin tasks for bonus)',
-      'Spin history synced across all Jaiho devices',
+      'Listed under the Jaiho family name',
+      'Download button opens the Rummy Zip site (rummyzip7.com), a shared referral link',
+      'Games, prize events and bonus: not yet confirmed',
     ],
     downloadUrl: '/go/rummy-zip',
+    linkNote: 'Link note, 22 December 2026: this button now opens rummyzip7.com, the Rummy Zip download site, because Jaiho Spin shares its referral link with Rummy Zip. A Jaiho Spin account or balance may not work there.',
     faqs: [
-      { q: 'Can I use Jaiho Spin winnings in Jaiho Rummy?', a: 'Yes. The shared Jaiho wallet means any winnings from Jaiho Spin are immediately available to use at Jaiho Rummy tables or Jaiho Slot without any transfer steps.' },
-      { q: 'When does the Jaiho Mega Wheel run?', a: 'The Jaiho Mega Wheel event runs every Friday at 8 PM IST. All active Jaiho users are automatically entered for free. Depositing ₹100+ that week earns extra entries.' },
-      { q: 'How do I get started with Jaiho Spin?', a: 'If you already have a Jaiho account, just log in and you\'re ready. New users can register on any Jaiho app and the same account works on Jaiho Spin instantly.' },
+      { q: 'Why does the Jaiho Spin button open Rummy Zip?', a: 'The two names now use one referral link, and it leads to rummyzip7.com, the Rummy Zip download site. No reason for the change was given to us.' },
+      { q: 'Does Jaiho Spin share a wallet with other Jaiho apps?', a: 'We have not confirmed that. An earlier version of this page said it did, without a source, and the button now opens a different brand\'s site.' },
+      { q: 'Is Jaiho Spin safe?', a: 'We cannot say. YonoLink.co has not tested the app or the file behind this link. Online money games are also prohibited in India since 1 May 2026.' },
     ],
     suggestedApps: ['jaiho-rummy', 'jaiho-slot', 'jaiho-arcade'],
   },
@@ -871,7 +867,6 @@ export const apps: AppData[] = [
     faqs: [
       { q: 'What does 567 paylines mean in 567 Slots?', a: '567 refers to the total unique payline configurations across all slot machines in the app. Individual machines have between 5 and 243 active paylines.' },
       { q: 'Can I try 567 Slots for free?', a: 'Yes. Every slot machine on 567 Slots has a demo mode where you can play with virtual credits before switching to real money. No registration required for demo.' },
-      { q: 'How do I claim the 50 free spins on 567 Slots?', a: 'Register a new account and make your first deposit of ₹100+. The 50 free spins are instantly credited to your chosen slot machine in the app.' },
     ],
     suggestedApps: ['saga-slots', 'slots-winner', 'ind-slots'],
   },
@@ -899,23 +894,23 @@ export const apps: AppData[] = [
 
   {
     name: 'Saga Slots', slug: 'saga-slots', logo: '/logos/saga-slots.webp', category: 'Slots',
-    tagline: 'Epic narrative slot adventures — unlock new chapters as you win',
-    description: 'Saga Slots turns slot gaming into a story-driven adventure. Each machine is a chapter in an ongoing saga — win on a machine to unlock the next chapter with better prizes and richer storylines. Three epic sagas are currently available: The Golden Empire, Ocean Treasure, and Mythic India. New chapters drop every two weeks.',
-    rating: 4.4, downloads: '600K+', size: '60 MB', minDeposit: '₹100', bonus: '₹400 Welcome Bonus',
+    tagline: 'Slots listing that shares its download link with KKK Rummy',
+    description: 'Saga Slots is a slots app listed in this directory. Its download button opens sagaslots22.com, a page branded Saga Slots. Since 21 December 2026 the same link is also the one listed for KKK Rummy; the operator confirmed it is the KKK Rummy link. We have not confirmed which games the current download contains, so this listing no longer describes specific slot machines or story modes.',
+    rating: 4.4, downloads: '600K+', size: 'Not yet confirmed', minDeposit: 'Not yet confirmed', bonus: 'Not yet confirmed',
     features: [
-      'Story-driven slot machines where wins unlock new chapters',
-      'Three epic sagas: Golden Empire, Ocean Treasure, Mythic India',
-      'New saga chapters released every two weeks',
-      'Collectible items found in chapter slots to unlock bonus rounds',
-      'Saga leaderboard ranks players by chapters completed',
+      'Slots-category app',
+      'Download page on sagaslots22.com is branded Saga Slots',
+      'Same download link as KKK Rummy (operator-confirmed)',
+      'Game list: not yet confirmed',
     ],
     downloadUrl: '/go/saga-slots',
+    linkNote: 'Link note, 23 December 2026: this button uses the same link as KKK Rummy and opens sagaslots22.com.',
     faqs: [
-      { q: 'How does the saga story system work?', a: 'Each slot machine in a saga is a chapter. Win the chapter objective (hit a certain payline 3 times) to unlock the next chapter with a harder challenge and bigger prizes.' },
-      { q: 'Do I lose progress if I stop playing Saga Slots?', a: 'No. Your chapter progress is saved permanently to your account. You can stop at any chapter and resume from exactly where you left off on any device.' },
-      { q: 'How large is the Saga Slots app download?', a: 'The initial download is 60 MB. Additional saga content (graphics and audio) downloads in background as you unlock new chapters, so there\'s no upfront large install.' },
+      { q: 'Why does KKK Rummy use the Saga Slots link?', a: 'The operator confirmed that the sagaslots22.com link is the KKK Rummy link. We were not given a reason. Both listings on this site send you to the same page.' },
+      { q: 'What games does Saga Slots have?', a: 'We have not confirmed the current game list. An earlier version of this page described story-based slot chapters; we found no source for that and removed it.' },
+      { q: 'Is Saga Slots safe?', a: 'We cannot say. YonoLink.co has not tested the file behind this link. Online money games are also prohibited in India since 1 May 2026.' },
     ],
-    suggestedApps: ['567-slots', 'slots-winner', 'yono-slots'],
+    suggestedApps: ['kkk-rummy', '567-slots', 'slots-winner'],
   },
 
   {

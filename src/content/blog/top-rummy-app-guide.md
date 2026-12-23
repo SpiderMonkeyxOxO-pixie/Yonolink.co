@@ -84,9 +84,9 @@ As with the figures above, we can't confirm what this code specifically unlocks 
 5. After installing, confirm the welcome bonus, leaderboard eligibility, and prize-payout terms actually shown in your account — not just the figures quoted above.
 6. Turn the install-from-unknown-sources permission off again once done.
 
-## What to check before you deposit
+## Terms we could not confirm
 
-Confirm the ₹300 welcome bonus terms, how Top Points are actually calculated for your games, and the current daily, weekly and monthly leaderboard rules inside your own account after registering, not before. Visit our [Promo Codes page](/blog/yono-promo-codes-guide) for the current welcome code and enter it in the Wallet section to claim it.
+Confirm the ₹300 welcome bonus terms, how Top Points are actually calculated for your games, and the current daily, weekly and monthly leaderboard rules inside your own account after registering, not before.
 
 ## Staying in control
 
@@ -94,7 +94,7 @@ Pick a spending limit before you start, independent of the leaderboard prizes ad
 
 ## Final word
 
-A 4.6 rating and a 2M+ download count are marketing figures, not a safety review. Confirm the source, check the file, and verify the real leaderboard rules, bonus terms, and prize payouts inside your own account before you deposit anything.
+A 4.6 rating and a 2M+ download count are marketing figures, not a safety review. Confirm the source, check the file, and verify the real leaderboard rules, bonus terms, and prize payouts inside your own account.
 
 ## Frequently Asked Questions
 

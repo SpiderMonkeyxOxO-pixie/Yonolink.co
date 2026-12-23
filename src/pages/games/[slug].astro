@@ -59,10 +59,8 @@ const howToPlay: Record<string, { steps: string[]; tip: string }> = {
   },
   'Slots': {
     steps: [
-      'Set your bet amount — start small to understand the game\'s pattern',
       'Watch the action and decide when to bet higher or hold back',
       'Cash out at a safe multiplier rather than waiting for a big one',
-      'Track 10–15 rounds to spot patterns before increasing your stake',
     ],
     tip: 'Set a daily loss limit before you start and never chase losses.',
   },
@@ -189,11 +187,11 @@ const gameSchema = {
 
         <!-- CTA box -->
         <div class="bg-gradient-to-r from-yellow-400/10 to-orange-500/10 border border-yellow-400/20 rounded-2xl p-6 text-center">
-          <h3 class="text-xl font-black text-white mb-2">Ready to play {title}?</h3>
-          <p class="text-gray-400 text-sm mb-4">Grab your welcome bonus code before your first deposit — new users get a bonus on every Yono app.</p>
+          <h3 class="text-xl font-black text-white mb-2">Looking for a promo code?</h3>
+          <p class="text-gray-400 text-sm mb-4">Codes are posted by app. We cannot confirm that each listed code still works.</p>
           <div class="flex flex-col gap-2">
             <a href="/promo-codes" class="inline-block bg-gradient-to-r from-yellow-400 to-orange-500 text-gray-950 font-black px-8 py-3 rounded-xl hover:opacity-90 transition-opacity">
-              Get Your Bonus Code
+              See Promo Codes
             </a>
             <a href={playUrl && playUrl !== '#' ? playUrl : '#'} class="inline-block bg-gray-800 border border-gray-700 text-white font-semibold px-8 py-2.5 rounded-xl hover:bg-gray-700 transition-colors text-sm">
               Play {title}
@@ -261,9 +259,9 @@ const gameSchema = {
             </div>
           ) : (
             <div class="text-sm text-gray-400">
-              <p class="mb-3">New users get a welcome bonus on first deposit.</p>
+              <p class="mb-3">Codes are listed by app on our promo codes page.</p>
               <a href="/promo-codes" class="block text-center bg-yellow-400/10 border border-yellow-400/20 text-yellow-400 font-bold text-sm py-2.5 rounded-xl hover:bg-yellow-400/20 transition-colors">
-                Get Bonus Code →
+                See Promo Codes →
               </a>
             </div>
           )}

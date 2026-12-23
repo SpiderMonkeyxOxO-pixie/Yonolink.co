@@ -31,7 +31,7 @@ Confirmed, per the app's own disclosed figures: 1.8M+ downloads, a daily ₹5 la
 5. After installing, confirm the jackpot and withdrawal terms actually shown in your account — not the marketing figures quoted above.
 6. Turn the install-from-unknown-sources permission off again once done.
 
-## What to check before you deposit
+## Terms we could not confirm
 
 Confirm the jackpot eligibility rules and UPI withdrawal terms inside your own account after registering, not before. The "guaranteed" jackpot figure describes the prize pool structure, not a guaranteed personal outcome — check how it's actually awarded before assuming anything about your own odds.
 
@@ -41,7 +41,7 @@ Pick a spending limit before you start, independent of the jackpot figure advert
 
 ## Final word
 
-A high download count and a large advertised jackpot are marketing figures, not a safety review. Confirm the source, check the file, and verify the real terms inside your own account before you deposit anything.
+A high download count and a large advertised jackpot are marketing figures, not a safety review. Confirm the source, check the file, and verify the real terms inside your own account.
 
 ## Frequently Asked Questions
 
@@ -55,7 +55,7 @@ No — it's a direct APK download, consistent with most apps on this network.
 No, that figure comes from the app's own disclosed marketing claims; we have not independently verified it.
 
 ### Is Max Rummy safe to play?
-We haven't completed an independent safety review. Check KYC and withdrawal terms inside the app before depositing.
+We haven't completed an independent safety review.
 
 ---
 

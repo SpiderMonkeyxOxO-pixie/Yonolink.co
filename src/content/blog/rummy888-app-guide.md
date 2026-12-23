@@ -50,7 +50,7 @@ We haven't independently verified the rake-tracking mechanism behind the jackpot
 
 ## How Rummy888 Compares
 
-"Jackpot," "tournament," and "bonus" language gets used loosely across this directory, and it's worth knowing which mechanic you're actually playing before you deposit:
+"Jackpot," "tournament," and "bonus" language gets used loosely across this directory, and it's worth knowing which mechanic a listing actually describes:
 
 - **Rummy888's jackpot pool** — a progressive prize built from 0.5% of ordinary table rake across the whole app, paid in full the instant anyone hits a 13-card Pure Sequence anywhere. There's no bracket, no buy-in event, and no points tally — you trigger it by playing normal hands, and it can hit at any table, any time.
 - **Rumble Rummy's tournaments** — a confirmed ₹50 lakh distributed monthly, but across 200+ discrete tournaments with their own buy-ins, from micro ₹5 events to ₹5,000 championship qualifiers, with a satellite system to ladder up from a small stake. You win by placing in a specific bracket, not by hitting a particular hand in ordinary play. See our [Rumble Rummy guide](/blog/rumble-rummy-app-guide) for the full breakdown.
@@ -79,9 +79,9 @@ As with the figures above, we can't confirm what this code specifically unlocks 
 5. After installing, confirm the welcome bonus, current jackpot pool size, Lucky 8 table availability, and 8x tournament dates actually shown in your account — not just the figures quoted above.
 6. Turn the install-from-unknown-sources permission off again once done.
 
-## What to check before you deposit
+## Terms we could not confirm
 
-Confirm the ₹150 welcome bonus terms, the current jackpot pool size, and the Lucky 8 table and 8x tournament schedule inside your own account after registering, not before. Visit our [Promo Codes page](/blog/yono-promo-codes-guide) for the current welcome code and enter it in the Wallet section to claim it.
+Confirm the ₹150 welcome bonus terms, the current jackpot pool size, and the Lucky 8 table and 8x tournament schedule inside your own account after registering, not before.
 
 ## Staying in control
 
@@ -89,7 +89,7 @@ Pick a spending limit before you start, independent of the jackpot figure advert
 
 ## Final word
 
-A 4.4 rating and a 700K+ download count are marketing figures, not a safety review. Confirm the source, check the file, and verify the real jackpot size, bonus terms, and tournament schedule inside your own account before you deposit anything.
+A 4.4 rating and a 700K+ download count are marketing figures, not a safety review. Confirm the source, check the file, and verify the real jackpot size, bonus terms, and tournament schedule inside your own account.
 
 ## Frequently Asked Questions
 
@@ -103,7 +103,7 @@ The 8x tournament runs on the 8th of every month. Per the app's own FAQ, entry i
 
 ### What is the Rummy888 welcome bonus?
 
-Per the app's own listing, new users get a ₹150 welcome bonus on their first deposit of ₹100 or more. Visit our [Promo Codes page](/blog/yono-promo-codes-guide) for the current code and enter it in the Wallet section to claim it.
+Per the app's own listing, new users get a ₹150 welcome bonus on their first deposit of ₹100 or more.
 
 ### What's different about the Lucky 8 table format?
 

@@ -73,7 +73,7 @@ Jackpot-themed branding is easy to copy, and a stated payout ceiling like "guara
 5. After installing, look for the three named jackpots, the must-win meter, and the jackpot history archive actually inside the app — not just in this description.
 6. Turn the install-from-unknown-sources permission off again once done.
 
-## What to check before you deposit
+## Terms we could not confirm
 
 Confirm the actual welcome bonus amount and terms inside your own account after registering — the live page we checked showed no figure at all. If the three-jackpot structure and must-win ceiling matter to your decision to play, look for them referenced inside the app itself, not just in third-party catalog descriptions like this one. Visit our [Promo Codes page](/blog/yono-promo-codes-guide) for any current welcome code.
 
@@ -97,7 +97,7 @@ That's the claim in our catalog data — a 7, 8 and 9 Jackpot growing simultaneo
 
 ### What is the 789 Jackpot welcome bonus?
 
-Our catalog lists ₹200. The live page behind the current sponsored link shows a "Get 100 Bonus" button with no currency symbol or terms given. Confirm the real figure inside your own account before depositing.
+Our catalog lists ₹200. The live page behind the current sponsored link shows a "Get 100 Bonus" button with no currency symbol or terms given. We have not confirmed the real figure.
 
 ### Is 789 Jackpot on the Play Store?
 

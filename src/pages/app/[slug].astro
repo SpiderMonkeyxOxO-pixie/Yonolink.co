@@ -291,7 +291,6 @@ const faqSchema = {
               { step: 'Go to Settings → Security → Enable Unknown Sources (one-time setup)', note: 'On Android 8+, allow your browser to install apps when prompted' },
               { step: 'Open the downloaded APK file and tap Install', note: '' },
               { step: `Register with your mobile number and complete OTP verification`, note: '' },
-              { step: `Go to Wallet → Promo Code, enter your welcome code, and claim your ${bonus}`, note: 'Get the code from our Promo Codes page. Minimum deposit ₹100 required.' },
             ].map((item, i) => (
               <li class="flex gap-4">
                 <span class="shrink-0 w-7 h-7 rounded-full bg-yellow-400/10 border border-yellow-400/30 text-yellow-400 text-xs font-black flex items-center justify-center">{i + 1}</span>
@@ -362,10 +361,10 @@ const faqSchema = {
           <!-- Promo code box -->
           <div class="bg-gray-900 border border-gray-800 rounded-2xl p-5 text-center">
             <Icon name="gift" class="w-7 h-7 text-yellow-400 mx-auto mb-2" />
-            <p class="text-white font-bold text-sm mb-1">Welcome Bonus Available</p>
-            <p class="text-xs text-gray-400 mb-4">New users get a welcome bonus on first deposit. Get the code before you register.</p>
+            <p class="text-white font-bold text-sm mb-1">Promo Codes</p>
+            <p class="text-xs text-gray-400 mb-4">Codes posted for Yono apps. We cannot confirm that a listed code still works.</p>
             <a href="/promo-codes" class="block bg-gradient-to-r from-yellow-400 to-orange-500 text-gray-950 font-black text-sm py-2.5 rounded-xl hover:opacity-90 transition-opacity">
-              Get Bonus Code
+              See Promo Codes
             </a>
           </div>
 

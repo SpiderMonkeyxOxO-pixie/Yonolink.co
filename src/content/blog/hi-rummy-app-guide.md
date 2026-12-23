@@ -48,14 +48,14 @@ Hi Rummy isn't distributed through the Play Store — that's consistent with how
 5. After installing, confirm the welcome bonus, jackpot entry terms, and withdrawal cutoff actually shown in your account — not the figures quoted above.
 6. Turn the install-from-unknown-sources permission off again once done.
 
-## What to check before you deposit
+## Terms we could not confirm
 Confirm the ₹200 welcome bonus terms and the jackpot's actual entry and eligibility rules inside your own account after registering, not before. The same-day withdrawal guarantee describes a submission cutoff (before 11 PM IST), not a guaranteed processing speed. The "AI matchmaking" claim describes how opponents are paired, not an edge in the games themselves.
 
 ## Staying in control
 Pick a spending limit before you start, independent of the jackpot figure or bonus advertised. Keep sessions short. Never chase losses, and never borrow to play. See our [gambling awareness page](/gambling-awareness) if you need support.
 
 ## Final word
-A 4.6 rating and a 1.5M+ download count are marketing figures, not a safety review. Confirm the source, check the file, and verify the real jackpot, bonus, and withdrawal terms inside your own account before you deposit anything.
+A 4.6 rating and a 1.5M+ download count are marketing figures, not a safety review. Confirm the source, check the file, and verify the real jackpot, bonus, and withdrawal terms inside your own account.
 
 ## Frequently Asked Questions
 

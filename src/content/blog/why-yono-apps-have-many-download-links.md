@@ -14,7 +14,7 @@ faqs:
   - q: "Do old Yono download links still work?"
     a: "Most did in our test. On 14 December 2026, 138 of 142 recorded addresses opened and 4 had no DNS record."
   - q: "Why does my Yono link open a different app?"
-    a: "The address may have been redirected. In our test, both recorded 777 Game addresses opened the 123 Rummy site."
+    a: "The address may have been redirected. In our 14 December test, both recorded 777 Game addresses opened the 123 Rummy site. Since 22 December, some apps also share one referral link with another brand, and their app pages here say so."
   - q: "Is a Yono link safe if the page opens?"
     a: "Not necessarily. A page that loads shows only that the server is running. It does not show who owns it or whether the file is safe."
 ---
@@ -53,7 +53,9 @@ This was the more surprising part.
 | Yes Spin | Page says Yes Spin, browser title says DhanGame |
 | Jaiho Spin | Page says Jaiho Spin, browser title says Rummy Zip |
 
-Only 777 Game actually sends you to another site. The rest may be shared page templates or the start of a rename. We do not know which, and we found no announcement.
+On 14 December, only 777 Game actually sent you to another site. The rest may have been shared page templates or the start of a rename. We did not know which, and we found no announcement.
+
+**Update, 23 December 2026:** since 22 December, the download buttons on this site for [Jaiho Rummy](/app/jaiho-rummy/), [Jaiho Spin](/app/jaiho-spin/), [Rummy77](/app/rummy77/) and [Top Rummy](/app/top-rummy/) open other brands' sites: Rush Gala (rushgala.club), Rummy Zip (rummyzip7.com), Maha Games (mahagames49.com) and Spin Rummy (spinrummy.cx). Each of these apps now shares its referral link with that brand. [KKK Rummy](/app/kkk-rummy/) and [Saga Slots](/app/saga-slots/) share one link, sagaslots22.com. Each app page says where its button goes.
 
 Jaiho Play showed how quickly this can move. Its recorded address forwarded us to one website, and later the same day it forwarded us to another.
 
@@ -70,4 +72,4 @@ We have not seen an operator explain it. The addresses themselves give some clue
 
 If you already have an account, use the app on your phone. A new link is not a reason to register again.
 
-These are 18+ apps, and India has prohibited online money games since the Online Gaming Act, 2025.
+These are 18+ apps. Online money games have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025.

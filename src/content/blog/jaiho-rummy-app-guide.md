@@ -24,14 +24,14 @@ Confirmed, per the app's own disclosed figures as published across the network: 
 
 ## Pre-install checklist
 
-1. Download only from the link listed on the Jaiho Rummy profile.
+1. Download only from the link listed on the Jaiho Rummy profile. Since 22 December 2026 that link opens the Rush Gala download site (rushgala.club), because Jaiho Rummy shares its referral link with Rush Gala.
 2. Check the file size is plausible before installing.
 3. Review the permissions requested at install time — a rummy app has no legitimate reason to ask for SMS or contacts access.
 4. Keep Play Protect on.
 5. After installing, confirm the ₹150 bonus and ₹100 withdrawal terms actually shown in your account — not the figures quoted above.
 6. Turn the install-from-unknown-sources permission off again once done.
 
-## What to check before you deposit
+## Terms we could not confirm
 
 Confirm the sign-up bonus eligibility and withdrawal terms inside your own account after registering, not before. A ₹150 figure quoted on a network listing describes the operator's stated offer, not a guarantee of what you'll see — check how it's actually credited before assuming anything about your own terms.
 
@@ -41,7 +41,7 @@ Pick a spending limit before you start, independent of the bonus figure advertis
 
 ## Final word
 
-A shared family name and a quoted bonus figure are marketing points, not a safety review. Confirm the source, check the file, and verify the real terms inside your own account before you deposit anything.
+A shared family name and a quoted bonus figure are marketing points, not a safety review. Confirm the source, check the file, and verify the real terms inside your own account.
 
 ## Frequently Asked Questions
 
@@ -59,7 +59,7 @@ No. It shares a family name and a familiar interface with other Jaiho apps, but 
 
 ### Is Jaiho Rummy safe to play?
 
-We haven't completed an independent safety review. Check KYC and withdrawal terms inside the app before depositing.
+We haven't completed an independent safety review.
 
 ---
 

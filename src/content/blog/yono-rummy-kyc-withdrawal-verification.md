@@ -12,7 +12,7 @@ You've seen the phrase "KYC required before withdrawal" on almost every rummy ap
 
 ## Quick Answer
 
-**KYC (Know Your Customer) is identity verification that real-money rummy apps run before releasing a withdrawal — not before you sign up or deposit.** It typically involves confirming who you are through documents and sometimes a photo, so the app can legally pay winnings to a verified individual rather than an anonymous account. Exact documents, thresholds and steps vary by app and are not independently verified here — always confirm the current requirement inside your own account before you rely on it.
+**KYC (Know Your Customer) is identity verification that real-money rummy apps run before releasing a withdrawal — not before you sign up or deposit.** It typically involves confirming who you are through documents and sometimes a photo, so the app can pay winnings to a verified individual rather than an anonymous account. Exact documents, thresholds and steps vary by app and are not independently verified here — always confirm the current requirement inside your own account before you rely on it.
 
 ## What KYC Means on a Rummy App
 
@@ -34,7 +34,7 @@ We have not independently verified the exact document list for any specific Yono
 - A selfie or live photo taken through the app, matched against the ID
 - Bank account or UPI details the withdrawal will be paid to
 
-Do not treat this as a confirmed list for any particular app. Before you deposit anything you'd mind losing access to, check the specific app's own KYC or withdrawal-terms section — the requirement, and what counts as acceptable proof, is set by that platform, not by this directory.
+Do not treat this as a confirmed list for any particular app. The requirement, and what counts as acceptable proof, is set by each platform in its own KYC or withdrawal terms, not by this directory.
 
 ## The Camera Permission Connection
 

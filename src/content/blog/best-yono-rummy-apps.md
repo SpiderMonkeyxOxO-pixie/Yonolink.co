@@ -135,25 +135,12 @@ Steps to install:
 2. Open your Android Settings and enable **Install from unknown sources**
 3. Locate the downloaded APK file in your Downloads folder
 4. Tap to install and follow the on-screen prompts
-5. Open the app, register, and claim your welcome bonus
+5. Open the app and register
 
 For a detailed walkthrough with every step, see the [APK download guide](/blog/how-to-download-yono-game-apk).
 
 ---
 
-## How to Claim Your Welcome Bonus
-
-Most Yono Rummy apps offer a welcome bonus on your first deposit. General steps:
-
-1. Register a new account
-2. Navigate to the Wallet or Add Cash section
-3. Make your first deposit (minimum amount varies by app)
-4. The bonus is typically credited automatically or via a promo code at checkout
-5. Check the promotions section within the app for any active bonus codes
-
-To find active codes before depositing, check the [daily promo codes page](/promo-codes), updated three times a day. For a full guide on using promo codes, read [how to use Yono promo codes](/blog/yono-promo-codes-guide).
-
----
 
 ## Tips for Playing Yono Rummy
 

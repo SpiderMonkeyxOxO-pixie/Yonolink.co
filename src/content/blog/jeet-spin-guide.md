@@ -86,7 +86,7 @@ No welcome bonus amount has been confirmed. Based on patterns across similar spi
 - **First deposit match:** Often 100–200% on the first top-up
 - **Referral rewards:** Per-invite bonuses are standard
 
-These are educated guesses based on similar apps, not confirmed Jeet Spin offers. Verify the actual amounts on the in-app offers screen before depositing.
+These are educated guesses based on similar apps, not confirmed Jeet Spin offers.
 
 ---
 
@@ -131,7 +131,7 @@ We have not independently tested Jeet Spin's safety ourselves. Until we have, we
 
 1. **Verify the source** — download only from the platform's own website, not from forwarded links or third-party APK sites
 2. **Check permissions** — review what the app requests access to before granting anything
-3. **Read the terms** — check minimum withdrawal, wagering requirements, and KYC steps before depositing
+3. **Read the terms** — check minimum withdrawal, wagering requirements, and KYC steps in the app's own terms
 4. **Compare the package name** — once we publish Jeet Spin's verified package name, confirm it matches what's on your device
 
 For a detailed safety walkthrough, see our [Win Rummy safety checklist](/blog/win-rummy-apk-safety-checklist) — the same checks apply to any new app.

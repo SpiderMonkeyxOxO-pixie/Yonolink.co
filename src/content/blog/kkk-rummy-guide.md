@@ -71,10 +71,10 @@ First time sideloading an app? Our [APK download guide](/blog/how-to-download-yo
 
 ---
 
-## Before you deposit
+## Before you install
 
 - **Use one source.** Take the APK from the link on this page or the [KKK Rummy app page](/app/kkk-rummy). Files passed around in chats can be modified copies, launch or no launch.
-- **Read the in-app terms.** Minimum withdrawal, wagering rules and KYC steps are not confirmed here, so check them inside the app before you add money.
+- **Read the in-app terms.** Minimum withdrawal, wagering rules and KYC steps are not confirmed here.
 - **Never share an OTP, UPI PIN or password** with anyone offering a "bonus" or "code" for KKK Rummy.
 
 The [Win Rummy APK safety checklist](/blog/win-rummy-apk-safety-checklist) goes into more detail, and it applies to any new app.

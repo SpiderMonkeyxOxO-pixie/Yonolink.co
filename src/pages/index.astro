@@ -71,7 +71,7 @@ const faqs = [
   },
   {
     q: 'Which All Yono Game is best for winning real money?',
-    a: 'Yono Rummy, Boss Rummy, and Top Rummy are the most skill-based and offer the highest consistent payouts. For casual play, Spin 777 and Slot Spin offer easy wins. Visit our Promo Codes page to claim your welcome bonus before your first deposit.',
+    a: 'We cannot name one. We have no payout records for any app, card and slot results involve chance, and online money games are prohibited in India (see the legal question below).',
   },
   {
     q: 'Are Yono promo codes free to use?',
@@ -84,10 +84,6 @@ const faqs = [
   {
     q: 'Is all Yono game safe and legal in India?',
     a: 'No. Since 1 May 2026, online money games are prohibited across India under the Promotion and Regulation of Online Gaming Act, 2025, whether they are based on skill or chance. The Act also prohibits advertising or promoting them. Yono apps that take deposits and pay out cash fall under this prohibition. YonoLink.co has not checked the encryption or payment setup of any app, and a download link on this site is not permission to play.',
-  },
-  {
-    q: 'What is the minimum deposit to start playing Yono games?',
-    a: 'All Yono apps have a minimum deposit of ₹100. New users can claim a welcome bonus on their first deposit — visit our Promo Codes page to get the current code before you deposit.',
   },
   {
     q: 'Can I play multiple Yono games on the same account?',
@@ -159,7 +155,7 @@ const itemListSchema = {
       <!-- Headline -->
       <h1 class="font-display font-black leading-[1.05] tracking-tight mb-6">
         <span class="block text-4xl sm:text-5xl lg:text-6xl text-white mb-0.5">All <span class="text-gold">Yono Game</span></span>
-        <span class="block text-xl sm:text-2xl lg:text-3xl text-gray-400 font-bold mt-2">Download, Play &amp; Win Real Cash</span>
+        <span class="block text-xl sm:text-2xl lg:text-3xl text-gray-400 font-bold mt-2">Download Links, Listings &amp; Link Checks</span>
       </h1>
 
       <!-- Subtitle -->
@@ -866,8 +862,8 @@ const itemListSchema = {
         },
         {
           step: '03',
-          title: 'Claim the Promo Code & Win',
-          desc: 'Grab the latest promo code from our daily codes page, enter it in the Wallet section, make your first deposit, and start playing for real cash prizes.',
+          title: 'Check the Promo Codes',
+          desc: 'See which promo codes are posted for each app. We cannot confirm that a listed code still works.',
           cta: 'Get Promo Code',
           href: '/promo-codes',
           color: 'text-emerald-400',
@@ -1166,7 +1162,7 @@ const itemListSchema = {
             Beyond card games, the <strong class="text-white">all Yono game</strong> portfolio covers slots ({apps.filter(a => a.category === 'Slots').length} apps), arcade &amp; multi-game platforms ({apps.filter(a => a.category === 'Arcade').length} apps), spin wheels ({apps.filter(a => a.category === 'Spin').length} apps), and VIP lounges ({apps.filter(a => a.category === 'VIP').length} apps) — ensuring every type of player finds their game.
           </p>
           <p>
-            All apps are available as <strong class="text-white">free Android APK downloads</strong>. New users on every app can claim a welcome bonus on their first deposit — visit the <a href="/promo-codes" class="text-yellow-400 hover:underline font-semibold">Promo Codes page</a> for the current code.
+            All apps are available as <strong class="text-white">free Android APK downloads</strong>. Codes posted for each app are on the <a href="/promo-codes" class="text-yellow-400 hover:underline font-semibold">Promo Codes page</a>.
           </p>
         </div>
         <a href="/app" class="inline-flex items-center gap-2 mt-6 text-yellow-400 font-semibold hover:underline text-sm">
@@ -1224,7 +1220,7 @@ const itemListSchema = {
         { icon: 'sparkles',    title: `All ${apps.length} Apps Covered`,    desc: `We track every single Yono app across all ${categories.length} categories. If it's in the Yono ecosystem, it's on YonoLink.co.`,       color: 'text-blue-400',   bg: 'bg-blue-400/10 border-blue-400/20'   },
         { icon: 'newspaper',   title: 'Daily Code Updates',     desc: 'Promo codes are updated up to 3× per day — morning, afternoon, and evening — as platforms release them.',            color: 'text-green-400',  bg: 'bg-green-400/10 border-green-400/20' },
         { icon: 'lightbulb',   title: 'Expert Game Guides',     desc: 'Strategy guides, tips, and reviews written for real players — not marketing copy. Learn to play and win more.',      color: 'text-purple-400', bg: 'bg-purple-400/10 border-purple-400/20'},
-        { icon: 'gift',        title: 'Welcome Bonus Offers',    desc: 'New users on every Yono app get a welcome bonus on their first deposit. Grab the code from our Promo Codes page before you register.',  color: 'text-orange-400', bg: 'bg-orange-400/10 border-orange-400/20'},
+        { icon: 'gift',        title: 'Promo Code Listings',    desc: 'Codes posted for each app, gathered in one place. A listed code is not a promise that it still works.',  color: 'text-orange-400', bg: 'bg-orange-400/10 border-orange-400/20'},
         { icon: 'arrow-right', title: 'Free APK Downloads',     desc: `All ${apps.length} Yono apps are free to download as Android APKs — no Play Store required. Install in under 2 minutes.`,       color: 'text-teal-400',   bg: 'bg-teal-400/10 border-teal-400/20'   },
       ].map(item => (
         <div class={`glow-card glass border rounded-2xl p-6 hover:border-white/10 transition-all group`} style={`border-color: rgba(255,255,255,0.05)`}>
@@ -1531,11 +1527,11 @@ const itemListSchema = {
 
       <div class="relative">
         <div class="hot-badge inline-flex items-center gap-2 mb-5 text-sm px-4 py-2 rounded-full animate-pulse-glow">
-          Welcome Bonus Available Now
+          All Yono Game Directory
         </div>
-        <h2 class="font-display font-black text-2xl sm:text-4xl text-white mb-3">Ready to Play All Yono Game?</h2>
+        <h2 class="font-display font-black text-2xl sm:text-4xl text-white mb-3">Browse All Yono Game</h2>
         <p class="text-gray-400 text-sm sm:text-base mb-8 max-w-xl mx-auto">
-          Download any of the {apps.length} Yono apps and claim up to <strong class="text-gold">₹500 welcome bonus</strong> on your first deposit — get the code from our Promo Codes page before you register.
+          Browse all {apps.length} Yono apps by category, with each download link and what we have and have not confirmed about it.
         </p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/app" class="btn-shimmer btn-glow w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-yellow-400 via-amber-400 to-orange-500 text-gray-950 font-black px-8 py-4 rounded-2xl text-base">

@@ -32,4 +32,4 @@ All 56 apps in this directory are free to download, with no upfront purchase pri
 
 Marketing language across this app category sometimes blurs "free" (the download) with "free money" (a bonus or reward) in ways that can be misleading if you're not reading carefully. Downloading costs nothing; what you choose to deposit afterward is an entirely separate decision, with its own terms specific to that platform.
 
-For what to check before depositing anything, see our [Yono promo codes guide](/blog/yono-promo-codes-guide), or browse the [full directory](/app) to compare apps before choosing one.
+To compare apps, browse the [full directory](/app).

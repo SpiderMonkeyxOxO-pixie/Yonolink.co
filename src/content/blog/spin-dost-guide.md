@@ -94,7 +94,7 @@ Launch dates and categories above reflect what each app's own listing stated at 
 
 1. **Verify the source** — download only from the link on this page or the platform's own website, not from forwarded links or third-party APK sites
 2. **Check permissions** — review what the app requests access to before granting anything
-3. **Read the terms** — check minimum withdrawal, wagering requirements, and KYC steps before depositing, using the operator's own in-app terms rather than secondhand summaries
+3. **Read the terms** — check minimum withdrawal, wagering requirements, and KYC steps in the operator's own in-app terms rather than secondhand summaries
 4. **Compare the package name** — once we publish Spin Dost's verified package name, confirm it matches what's on your device
 
 For a more detailed safety walkthrough, see our [Win Rummy safety checklist](/blog/win-rummy-apk-safety-checklist) — the same general checks apply regardless of game type.
@@ -139,7 +139,7 @@ No Google Play listing has been found. Distribution is via sideloaded APK from t
 
 ### Is Spin Dost safe to use?
 
-Safety cannot be fully assessed until we've reviewed the live app directly. Follow the safety checks above — verify the source, check permissions, and read the in-app terms before depositing.
+Safety cannot be fully assessed until we've reviewed the live app directly. Follow the safety checks above — verify the source, check permissions, and read the in-app terms.
 
 ---
 

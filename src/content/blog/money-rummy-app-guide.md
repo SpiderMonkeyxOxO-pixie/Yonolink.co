@@ -47,9 +47,9 @@ Money Rummy has been reported to be the 57th platform released on the Yono netwo
 5. After installing, confirm the welcome bonus and deposit terms actually shown in your account — not a figure quoted elsewhere.
 6. Turn the install-from-unknown-sources permission off again once done.
 
-## What to check before you deposit
+## Terms we could not confirm
 
-Before putting real money into Money Rummy: confirm the welcome bonus and any deposit-matching terms inside your own account after registering (not before), check the minimum withdrawal threshold the app displays once you're logged in, and verify KYC requirements if you plan to withdraw. These details tend to only become clear after signup, which is itself a sign of how new this specific app still is.
+Money Rummy's welcome bonus, deposit-matching terms, minimum withdrawal and KYC rules only show inside the app after signup, and we have not confirmed any of them. That alone says how new this app still is.
 
 ## Staying in control
 
@@ -83,7 +83,7 @@ No — it's a direct APK download, consistent with most apps on this network.
 9 September 2026.
 
 ### Is Money Rummy safe to play?
-We haven't completed an independent safety review. Check KYC and withdrawal terms inside the app before depositing.
+We haven't completed an independent safety review.
 
 ---
 

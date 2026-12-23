@@ -73,9 +73,9 @@ As with the figures above, we can't confirm what this code specifically unlocks 
 5. After installing, look for the audit report or RTP disclosure actually inside the app or on its site — don't take the 91% figure on faith from this page or any other.
 6. Turn the install-from-unknown-sources permission off again once done.
 
-## What to check before you deposit
+## Terms we could not confirm
 
-Confirm the ₹91 welcome bonus terms inside your own account after registering, not before. Visit our [Promo Codes page](/blog/yono-promo-codes-guide) for the current welcome code and enter it in the Wallet section to claim it. If the audited-RTP claim matters to your decision to play, look for the named auditor and a report you can actually open — not just the words "independently audited" on a marketing page.
+Confirm the ₹91 welcome bonus terms inside your own account after registering, not before. If the audited-RTP claim matters to your decision to play, look for the named auditor and a report you can actually open — not just the words "independently audited" on a marketing page.
 
 ## Staying in control
 
@@ -94,7 +94,7 @@ Per the app's own claim, 91% RTP means that for every ₹100 wagered across all 
 We can't confirm it either way. The app's own description calls it "independently audited" with a "monthly audit report published on the website," but we were blocked by a bot-protection challenge when we tried to verify it ourselves. Treat the claim as unverified until you can view a real report.
 
 ### What is the Rummy 91 welcome bonus?
-Per the app's own listing, new users get a ₹91 welcome bonus on a minimum ₹100 deposit. Visit our [Promo Codes page](/blog/yono-promo-codes-guide) for the current code.
+Per the app's own listing, new users get a ₹91 welcome bonus on a minimum ₹100 deposit.
 
 ### Is Rummy 91 on the Play Store?
 No — it's a direct APK download, consistent with most apps on this network.

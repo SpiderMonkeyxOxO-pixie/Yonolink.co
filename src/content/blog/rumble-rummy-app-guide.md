@@ -49,7 +49,7 @@ We haven't independently verified how satellite seat values are priced relative 
 
 ## How Rumble Rummy Compares
 
-Most tournament-adjacent language in this directory actually describes one of two different mechanics, and it's worth knowing which one you're playing before you deposit:
+Most tournament-adjacent language in this directory actually describes one of two different mechanics, and it's worth knowing which one a listing means:
 
 - **Rumble Rummy's tournaments** — a confirmed ₹50 lakh distributed monthly, but across 200+ discrete tournaments with their own buy-ins, from micro ₹5 events to ₹5,000 championship qualifiers. You win by placing in a specific tournament bracket, with satellites letting you ladder up from a small stake. There's no ongoing points tally — each tournament is its own self-contained contest.
 - **Leaderboard accumulation (e.g. [Top Rummy](/blog/top-rummy-app-guide))** — Top Rummy's Top Points build continuously from every ordinary cash game you play, feeding daily, weekly and monthly leaderboard cycles. There's no tournament buy-in and no bracket — your regular table play is what counts, and prizes go to whoever has accumulated the most points in a given window.
@@ -78,9 +78,9 @@ As with the figures above, we can't confirm what this code specifically unlocks 
 5. After installing, confirm the welcome bonus, current tournament schedule, satellite seat values, and bounty terms actually shown in your account — not just the figures quoted above.
 6. Turn the install-from-unknown-sources permission off again once done.
 
-## What to check before you deposit
+## Terms we could not confirm
 
-Confirm the ₹250 welcome bonus terms, the live tournament calendar (stakes, start times, and satellite qualifiers currently running), and the bounty table rules inside your own account after registering, not before. Visit our [Promo Codes page](/blog/yono-promo-codes-guide) for the current welcome code and enter it in the Wallet section to claim it.
+Confirm the ₹250 welcome bonus terms, the live tournament calendar (stakes, start times, and satellite qualifiers currently running), and the bounty table rules inside your own account after registering, not before.
 
 ## Staying in control
 
@@ -88,7 +88,7 @@ Pick a spending limit before you start, independent of the prize pool figures ad
 
 ## Final word
 
-A 4.5 rating and a 1.1M+ download count are marketing figures, not a safety review. Confirm the source, check the file, and verify the real tournament schedule, satellite terms, and bonus terms inside your own account before you deposit anything.
+A 4.5 rating and a 1.1M+ download count are marketing figures, not a safety review. Confirm the source, check the file, and verify the real tournament schedule, satellite terms, and bonus terms inside your own account.
 
 ## Frequently Asked Questions
 
