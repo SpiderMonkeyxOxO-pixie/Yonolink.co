@@ -28,7 +28,7 @@ One page saying "launched this week" proves nothing. Look for at least two unrel
 
 ## Step 3: Check the package details
 
-On Android, an installed app has a package name and a signing certificate. Two "different" apps that share the same package details are the same product. You can compare these with a free app-info viewer after installing, or from the APK details page. Our [APK safety checklist](/blog/win-rummy-apk-safety-checklist) walks through this in detail.
+On Android, an installed app has a package name and a signing certificate. Two "different" apps with the same package name are the same product. A shared certificate is weaker evidence: all 57 Yono-style app files we checked on 24 December 2026 had the same one. You can compare these with a free app-info viewer after installing, or from the APK details page. Our [APK safety checklist](/blog/win-rummy-apk-safety-checklist) walks through this in detail.
 
 ## Step 4: Read what is and isn't confirmed
 

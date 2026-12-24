@@ -46,7 +46,7 @@ A name match is not an app match. We opened three of these pages, and none of th
 | A second "Yono Rummy on PC" page | A 2048-style number-merging puzzle, package `com.linesyonologic.YonoRummy` |
 | A "Yono Arcade on PC" page | An offline casual card game that says it has no real money in any form |
 
-Each is a separate app with its own developer, and it happens to use a familiar name. Someone who installs one expecting the app listed here gets something else entirely. One of the pages even showed two different package names, which is a good reason not to trust any single label.
+Each is a separate app, and it happens to use a familiar name. Someone who installs one expecting the app listed here gets something else entirely. One of the pages even showed two different package names, which is a good reason not to trust any single label.
 
 This is the same kind of name confusion we cover in [Yono or Yuno?](/blog/yono-or-yuno-game-spelling-explained). One word can be used by many unrelated apps.
 

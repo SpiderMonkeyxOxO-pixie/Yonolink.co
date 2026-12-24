@@ -12,7 +12,7 @@ featured: false
 
 ## Where it sits
 
-[Jaiho Rummy](/app/jaiho-rummy) is part of the larger Jaiho family of apps within the Yono network, built on points rummy for quick hands and deals rummy for extended sessions. It's positioned alongside names like [Max Rummy](/blog/max-rummy-app-guide), [Gold Rummy](/blog/gold-rummy-app-listings-explained), and [Win Rummy](/blog/win-rummy-apk-safety-checklist) — each independently operated, despite the shared network branding and the familiar Jaiho interface it shares with other Jaiho-branded platforms.
+[Jaiho Rummy](/app/jaiho-rummy) is part of the larger Jaiho family of apps within the Yono network, built on points rummy for quick hands and deals rummy for extended sessions. It's positioned alongside names like [Max Rummy](/blog/max-rummy-app-guide), [Gold Rummy](/blog/gold-rummy-app-listings-explained), and [Win Rummy](/blog/win-rummy-apk-safety-checklist) — each a separate app, despite the shared network branding and the familiar Jaiho interface it shares with other Jaiho-branded platforms.
 
 ## What is and isn't confirmed
 
@@ -55,7 +55,7 @@ No — it's a direct APK download, consistent with most apps on this network.
 
 ### Is Jaiho Rummy the same as other Jaiho-branded apps?
 
-No. It shares a family name and a familiar interface with other Jaiho apps, but each is independently operated with its own terms.
+No. It shares a family name and a familiar interface with other Jaiho apps, but each is a separate app with its own terms.
 
 ### Is Jaiho Rummy safe to play?
 

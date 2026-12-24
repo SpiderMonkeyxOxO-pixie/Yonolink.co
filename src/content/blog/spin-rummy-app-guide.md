@@ -71,7 +71,7 @@ Not yet confirmed. We'll update this page once it's independently verified.
 No — it's a direct APK download, consistent with most apps on this network.
 
 ### Is Spin Rummy related to other spin-branded apps on this network?
-Not confirmed. A shared visual style is a naming convention used across this app category, not evidence of shared ownership.
+Partly. The Spin Rummy, Spin Dost, Spin Gold and Spin Winner files we checked on 24 December 2026 carried the same signing certificate, so they were signed with the same key. Who owns each brand isn't confirmed.
 
 ### Is Spin Rummy safe to play?
 We haven't completed an independent safety review.

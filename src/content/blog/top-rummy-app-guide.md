@@ -12,7 +12,7 @@ featured: false
 
 ## Where it sits
 
-[Top Rummy](/app/top-rummy) is catalogued under Rummy on this network, with the tagline "Leaderboard-driven rummy — climb the ranks and win daily cash prizes." That positions it differently from tournament-format apps like [Rumble Rummy](/app/rumble-rummy) and jackpot-format apps like [Rummy888](/app/rummy888) — both covered below. It also sits alongside [Boss Rummy](/blog/boss-rummy-yono-app-guide), [Hi Rummy](/blog/hi-rummy-app-guide), and [Yono Rummy](/app/yono-rummy), each independently operated despite the shared network branding.
+[Top Rummy](/app/top-rummy) is catalogued under Rummy on this network, with the tagline "Leaderboard-driven rummy — climb the ranks and win daily cash prizes." That positions it differently from tournament-format apps like [Rumble Rummy](/app/rumble-rummy) and jackpot-format apps like [Rummy888](/app/rummy888) — both covered below. It also sits alongside [Boss Rummy](/blog/boss-rummy-yono-app-guide), [Hi Rummy](/blog/hi-rummy-app-guide), and [Yono Rummy](/app/yono-rummy), each a separate app despite the shared network branding.
 
 ## What is and isn't confirmed
 

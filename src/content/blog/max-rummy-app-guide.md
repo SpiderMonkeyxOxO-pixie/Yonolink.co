@@ -12,7 +12,7 @@ featured: false
 
 ## Where it sits
 
-[Max Rummy](/app/max-rummy) is catalogued as a featured app on this network, with multi-table play (up to four tables at once) and advanced opponent-stats tools called out as its main differentiators. It's positioned alongside names like [Gold Rummy](/blog/gold-rummy-app-listings-explained), Money Rummy, and [Win Rummy](/blog/win-rummy-apk-safety-checklist) — each independently operated, despite the shared network branding.
+[Max Rummy](/app/max-rummy) is catalogued as a featured app on this network, with multi-table play (up to four tables at once) and advanced opponent-stats tools called out as its main differentiators. It's positioned alongside names like [Gold Rummy](/blog/gold-rummy-app-listings-explained), Money Rummy, and [Win Rummy](/blog/win-rummy-apk-safety-checklist) — each a separate app, despite the shared network branding.
 
 ## What is and isn't confirmed
 

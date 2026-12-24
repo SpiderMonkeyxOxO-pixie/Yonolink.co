@@ -1078,7 +1078,7 @@ export const apps: AppData[] = [
     faqs: [
       { q: 'What is the 777 Bonus Round mode on Jahio 777?', a: 'When you land three 7s on any classic slot, a bonus round triggers with three separate 7-symbol wheels. Matching all three gives you the 777 Grand Prize of up to ₹7,777.' },
       { q: 'What is the 7 AM free spin on Jahio 777?', a: 'Every day at exactly 7 AM IST, all logged-in users receive one free spin on the Daily 7 Wheel. The wheel is active for 7 minutes only — you need to be online to claim it.' },
-      { q: 'Is Jahio 777 the same as Jaiho from other apps?', a: 'Jahio 777 is a separate brand from the Jaiho ecosystem. They are different platforms with different owners, despite the similar-sounding name.' },
+      { q: 'Is Jahio 777 the same as Jaiho from other apps?', a: 'Jahio 777 is listed as a separate app from the other Jaiho titles. Its file carried the same signing certificate as Jaiho Play, Jaiho Arcade and Jaiho Spin when we checked on 24 December 2026, but who owns each brand isn\'t confirmed.' },
     ],
     suggestedApps: ['yono-777', '777game', 'yn-777'],
   },

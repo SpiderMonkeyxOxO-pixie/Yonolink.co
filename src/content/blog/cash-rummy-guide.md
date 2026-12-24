@@ -14,7 +14,7 @@ featured: true
 
 ## Where It Sits
 
-A newly-launched, independently-operated platform with no connection to other apps catalogued here beyond shared branding conventions. Its ten-game lineup places it closer to directory-style apps than single-game rummy titles like [Money Rummy](/app/money-rummy), [Win Rummy](/app/win-rummy), [Gold Rummy](/app/gold-rummy), or [Max Rummy](/app/max-rummy).
+A newly-launched, separate app. Its file carries the same signing certificate as other Yono-style apps we checked on 24 December 2026, which doesn't show who owns it. Its ten-game lineup places it closer to directory-style apps than single-game rummy titles like [Money Rummy](/app/money-rummy), [Win Rummy](/app/win-rummy), [Gold Rummy](/app/gold-rummy), or [Max Rummy](/app/max-rummy).
 
 ---
 

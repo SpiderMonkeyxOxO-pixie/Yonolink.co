@@ -11,7 +11,7 @@ featured: false
 **Hi Rummy is one of the more established names in this directory, reported with 1.5M+ downloads and a 4.6 rating, and built around three specific claims: AI matchmaking that pairs you with an opponent of equal skill in under 10 seconds, a same-day withdrawal guarantee for requests placed before 11 PM IST, and a live ₹5 lakh daily jackpot tournament. Despite that, it has never had its own dedicated guide here — only a mention alongside other apps in this network. Here's what's actually confirmed about it, separate from the marketing copy.**
 
 ## Where it sits
-[Hi Rummy](/app/hi-rummy) is catalogued under Rummy on this network, positioned as a fast-table, high-intensity option — its own tagline calls it "high-intensity rummy tables with the fastest payouts in India." It sits alongside names like [Boss Rummy](/blog/boss-rummy-yono-app-guide), [Top Rummy](/app/top-rummy), and [Rumble Rummy](/app/rumble-rummy) — each independently operated, despite the shared network branding.
+[Hi Rummy](/app/hi-rummy) is catalogued under Rummy on this network, positioned as a fast-table, high-intensity option — its own tagline calls it "high-intensity rummy tables with the fastest payouts in India." It sits alongside names like [Boss Rummy](/blog/boss-rummy-yono-app-guide), [Top Rummy](/app/top-rummy), and [Rumble Rummy](/app/rumble-rummy) — each a separate app, despite the shared network branding.
 
 ## What is and isn't confirmed
 | Detail | Status |

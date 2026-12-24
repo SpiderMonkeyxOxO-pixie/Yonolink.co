@@ -72,7 +72,7 @@ Jaiho Arcade, at ₹250.
 Jaiho Win, at ₹50.
 
 **Is Jaiho the same company as Yono?**
-No. Jaiho apps are a separate family with their own developer, accounts and download links. Some Jaiho apps happen to sit in the same site category ("Arcade") as Yono-branded apps, but that's a classification, not a shared operator.
+We can't confirm that. Jaiho apps have their own names, accounts and download links. But the Jaiho Play, Jaiho Arcade and Jaiho Spin files we checked on 24 December 2026 carried the same signing certificate as the Yono-branded ones. They were signed with the same key, which doesn't show who owns each brand.
 
 **Can I use one Jaiho login on all seven apps?**
 Yes, for the six with a confirmed shared wallet. Jaiho91 and Jaiho Win also work as standalone registrations if you'd rather not use an existing Jaiho account.

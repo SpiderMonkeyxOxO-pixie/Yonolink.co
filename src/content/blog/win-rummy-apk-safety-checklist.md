@@ -89,7 +89,11 @@ In addition to Play Protect, upload the APK to **VirusTotal** (virustotal.com). 
 
 ### 6. Check the Digital Signature
 
-Every APK is signed by its developer using a certificate. You can verify the certificate using a tool like **APK Signature Verifier** (available on Play Store). The developer name on the certificate should match the company behind Win Rummy. Avoid any APK signed by an unknown or generic certificate.
+Every APK is signed with a certificate. A certificate viewer app can show you its fingerprint. We checked the Win Rummy file on 24 December 2026: the package name was `com.winrmy.joy.games` and the certificate names "lamislot", not Win Rummy.
+
+That same certificate was on all 57 Yono-style app files we checked, so a match doesn't prove you have Win Rummy. Compare the package name as well. If either one differs, don't install the file.
+
+The certificate doesn't tell you which company runs the app, and a match doesn't mean the app is safe.
 
 ### 7. Review Requested Permissions
 
