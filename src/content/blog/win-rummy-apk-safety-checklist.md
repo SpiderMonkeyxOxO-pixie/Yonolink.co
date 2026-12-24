@@ -36,9 +36,9 @@ This checklist helps you verify any APK file claiming to be Win Rummy before you
 |---|---|
 | APK Released | Yes — launched July 29, 2026 |
 | Official Website | winrummy43.com (live) |
-| Package ID | Verify at install — not published in advance |
+| Package ID | `com.winrmy.joy.games` in the file we checked on 24 December 2026 |
 | File Size | Not officially published — check the installer before installing |
-| Signing Certificate | Verify at install using a signature-checking tool |
+| Signing Certificate | Names "lamislot"; shared with other Yono-style apps (see step 6) |
 | Play Protect Scan | Run before installing (see checklist below) |
 | Welcome Bonus | ₹150–₹500 on first deposit |
 | Minimum Withdrawal | ₹100 via UPI |
@@ -68,7 +68,7 @@ Only download from the link published on **winrummy43.com** or from a trusted di
 
 ### 2. Check the Package ID
 
-Every Android app has a unique package identifier (e.g., `com.winrummy.app`). When you install an APK, your device shows the package ID. Compare it to the package ID listed on the official Win Rummy website. A mismatch means the file is not the legitimate app.
+Every Android app has a package identifier. The Win Rummy file we checked on 24 December 2026, version 1.0.5 from winrummy43.com, uses `com.winrmy.joy.games`. An app-info viewer can show you the package ID of your file. If it is different, don't install it.
 
 ### 3. Verify the File Size
 
@@ -186,7 +186,7 @@ Yes. Win Rummy launched on July 29, 2026, and the APK is available from winrummy
 
 ### What is the Win Rummy package ID?
 
-Compare the package ID shown on your device during installation to the one listed on the official Win Rummy website before completing installation.
+It was `com.winrmy.joy.games` in the file we checked on 24 December 2026 (version 1.0.5, from winrummy43.com). Compare your file's package ID with that before you install.
 
 ### How large is the Win Rummy APK file?
 
