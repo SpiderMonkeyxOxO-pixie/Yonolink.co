@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Icon from '../components/Icon.astro';
 import GameCard from '../components/GameCard.astro';
+import UpcomingGameCountdown from '../components/UpcomingGameCountdown.astro';
 import { getCollection } from 'astro:content';
 import { isPublished } from '../lib/published';
 import { apps } from '../data/apps';
@@ -200,6 +201,24 @@ const itemListSchema = {
         ))}
       </div>
     </div>
+  </section>
+
+  <!-- ── UPCOMING PLATFORM ─────────────────────────────────────────────────── -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12" aria-labelledby="upcoming-glow-rummy-heading">
+    <div class="flex items-center justify-between mb-5">
+      <h2 id="upcoming-glow-rummy-heading" class="font-display font-black text-xl sm:text-2xl text-white">Upcoming Platform</h2>
+      <span class="bg-gray-900 border border-gray-700 rounded-lg px-3 py-1 text-gray-300 text-xs">Coming Soon</span>
+    </div>
+
+    <UpcomingGameCountdown
+      name="Glow Rummy"
+      image="/logos/glow-rummy.webp"
+      releaseIso="2027-01-04T08:00:00+05:30"
+      releaseLabel="4 Jan 2027, 8:00 AM IST"
+      heading="Glow Rummy opens on 4 January"
+      description="YonoLink will add the Glow Rummy download button here after launch. Pages using this name already exist, so be careful: we have not confirmed a link, and its games, bonus and operator are unknown to us."
+      platformLabel="Game list not yet confirmed"
+    />
   </section>
 
   <!-- ── JUST LAUNCHED ─────────────────────────────────────────────────── -->
